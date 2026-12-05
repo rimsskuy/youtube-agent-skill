@@ -61,3 +61,47 @@ cerita viral. View-nya sekitar 1–15 ribu per video dan memakai mood malam ungu
 
 Sampel hanya 9 video dan condong ke yang sudah viral. Hook di niche ini berganti cepat,
 jadi riset sebaiknya diulang berkala.
+
+## Tambahan: teknik grafik & cahaya (riset web, 6 Desember 2026)
+
+### A. Cara kreator membuatnya
+
+- **Roblox Studio** (gratis) untuk membangun set dan karakter. Ada kreator yang menyambungkan **Claude Code ke Roblox Studio lewat MCP**, sehingga Claude bisa menaruh part dan menjalankan script.
+- Alur kerja: buat versi abu-abu sederhana dulu untuk mengecek layout, baru setelah itu detailnya.
+- Animasi karakter memakai **Moon Animator** (plugin Roblox Studio berbasis timeline). Efek seperti depth of field harus diatur di Lighting, lalu direkam saat playtest dengan grafik level 8–10.
+- Suara: Google AI Studio (gratis) atau **ElevenLabs**, yang lebih natural.
+- Editing: menyelaraskan rekaman dengan naskah, lalu menambah caption dan efek suara. Kualitas editing berpengaruh langsung ke retensi.
+
+### B. Grafik & cahaya
+
+- **Lighting Mode "Future"** di Roblox Studio dengan EnvironmentSpecularScale = 1, untuk pantulan dan specular yang realistis, plus material **PBR**.
+- **Sudut matahari rendah** untuk bayangan dramatis.
+- Untuk render GFX, kreator Roblox biasanya memakai **Blender**: HDRI sebagai cahaya utama, ditambah key, fill, dan rim light. Eevee untuk tampilan lembut atau kartun, Cycles untuk realisme. Cahaya oranye hangat terasa nyaman atau senja, sedangkan biru dingin terasa misterius.
+- Dari video referensi milik pemilik repo (TikTok @inthisworldrobloxgame), ciri-ciri yang terlihat:
+  - Avatar R6 klasik dengan kulit krem, baju bertekstur (rompi bersaku, jeans, sepatu), dan kepala membulat.
+  - Lingkungan bertekstur: rumput detail, pohon pinus berlapis, gunung, rumah Tudor, langit realistis.
+  - Kamera close-up dan sudut rendah, dengan cut setiap ±1,5–2,5 detik.
+  - **Caption satu kata di tengah layar**, putih tebal dengan bayangan.
+
+### C. Cara kita meniru tanpa Roblox Studio
+
+Ditulis langsung dalam kode di `scene.js`. Detailnya ada di STYLE_GUIDE §2–6.
+
+| Roblox / Blender | Padanan di renderer ini |
+|---|---|
+| Future lighting + PBR | MeshStandardMaterial + env map PMREM dari langit |
+| Atmosphere / Sky | three.js `Sky` (Rayleigh/Mie), matahari 6–10° |
+| Shadows | DirectionalLight, shadow map 4096, PCF soft |
+| Bloom | UnrealBloomPass, threshold 0,93 |
+| DepthOfField | BokehPass, fokus = jarak kamera→subjek |
+| ColorCorrection | Shader grade: saturasi, kontras, warm, vignette |
+| Moon Animator | Pose & kurva ease per adegan di `scene.js` |
+
+### Sumber riset teknis
+
+- Virlo — Roblox Storytelling trend report: https://virlo.ai/agents/roblox-storytelling-cg2spb
+- How to Make Viral "In This Town" Roblox Shorts Using Claude (ringkasan): https://videohighlight.com/v/qGhhl_mp5Pk
+- Realistic Roblox Lighting (DevForum): https://devforum.roblox.com/t/realistic-roblox-lighting/3144291
+- Help with Moon Animator — DOF & graphics (DevForum): https://devforum.roblox.com/t/help-with-moon-animator/3066796
+- Easy Roblox GFX Lighting Tutorial: https://roblox-gfx-lighting-tutorial.pages.dev
+- Roblox rant hooks 2026 (GhostShorts): https://ghostshorts.com/blog/roblox-rant-hooks-that-stop-the-scroll-2026
