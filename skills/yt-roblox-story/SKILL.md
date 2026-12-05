@@ -24,6 +24,16 @@ Non-negotiables from that research:
   default to the moonlit-horror preset. Light follows the emotional arc.
 - Story beats views more than graphics: never trade a sharper script for prettier frames.
 
+Tempo targets from `roblox-ai-story/DEEP_RESEARCH.md` (measured on 11–101M-view videos).
+The first remake felt weak mainly because it missed these:
+- 230–270 words per 60 s; 3.8–4.5 words/s while speaking; voice covers ≥ 90% of runtime.
+- ElevenLabs voice sped up ~1.3× with a slight pitch lift; flat, deadpan delivery; no "..." pauses.
+- Average shot 1.0–1.4 s (horror up to 1.5 s). Never 2.4 s.
+- One signature sound or word repeated 3–4 times; rhythmic beat music at about −10 dB that
+  drops out for the one silent beat after the win or twist.
+- End on a last-line twist, a callback, or a cut mid-sentence; no tidy resolution.
+- Check every script against these numbers before recording the voice.
+
 ## Steps
 
 1. **Script.** Follow the hook structure in STYLE_GUIDE §1: a world rule in the first 3

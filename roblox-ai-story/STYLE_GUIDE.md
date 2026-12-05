@@ -35,7 +35,14 @@ Catatan durasi:
 - Sweet spot **70–140 detik**. Video sampai 180 detik tetap bisa viral (Bellhollow 11,4 jt).
 - Shorts / Reels pendek: minimal 60 detik. Untuk seri atau Part 2 boleh 2,5–3 menit.
 
-Narasi: orang pertama, kalimat pendek, jeda dramatis ("..."). Suara dari ElevenLabs model `eleven_v4` dengan tag emosi, misalnya `[whispering]` dan `[sad]`.
+**Tempo wajib (diukur dari video 11–101 juta view, lihat `DEEP_RESEARCH.md`):**
+- 230–270 kata per 60 detik; 3,8–4,5 kata/detik saat bicara; suara mengisi ≥ 90% durasi.
+- **Tanpa jeda dramatis "..."**. Satu-satunya hening yang boleh: tepat setelah kemenangan atau twist (musik ikut berhenti).
+- Kalimat 4–10 kata. Delivery datar/deadpan; humor dari nada tenang melawan isi absurd.
+- Satu kata atau suara khas yang diulang 3–4 kali sepanjang video (seperti "huss, huss, huss").
+- Ending: twist kalimat terakhir, callback ke detail awal, atau **dipotong di tengah kalimat**. Jangan menutup dengan resolusi yang tuntas.
+
+Narasi: orang pertama, kalimat pendek. Suara dari ElevenLabs model `eleven_v4`, lalu dipercepat ±1,3× (atempo) dengan pitch sedikit naik, meniru gaya tren. Tag emosi seperti `[whispering]` dan `[sad]` hanya untuk satu-dua kalimat kunci.
 - Narator anak muda: **Leo** (`TLC61WvtioR7PrhxZ1RH`)
 - Nenek: **Nan** (`jVMsZEw3hfmEAe9OUUtS`)
 
@@ -82,7 +89,9 @@ Proporsi avatar Roblox klasik (R6):
 
 ## 5. Kamera & editing
 
-- **Ganti shot setiap ±2,4 detik**: wide → push-in close-up → wide. Kamera jangan diam.
+- **Ganti shot setiap 1,0–1,4 detik** (horor maksimal 1,5). Video top terukur 0,75–1,47 detik per shot. Angka lama 2,4 detik terbukti terlalu lambat. Variasi: wide → close-up → sudut rendah → over-the-shoulder → wide. Kamera jangan diam.
+- Karakter selalu bergerak. Isi frame dengan banyak karakter (kerumunan, warga) supaya dunia terasa hidup.
+- Tokoh utama punya **kostum maskot** yang sama di setiap episode.
 - Sudut rendah dan close-up wajah untuk emosi. Kamera tracking untuk aksi.
 - Kamera sedikit bergoyang seperti handheld (amplitudo ±0,05).
 - **Shot pembuka selalu establishing**: drone fly-in di atas kota, atau dolly menyusuri jalan. Punchline visual muncul di detik ke-3.
@@ -100,7 +109,7 @@ Proporsi avatar Roblox klasik (R6):
 
 ## 7. Audio
 
-- Narasi sebagai suara utama. Musik pad lembut di-*duck* (sidechain) saat ada narasi.
+- Narasi sebagai suara utama. Musik **beat ritmis** bertipe "Numbers" (TEMPOREX), bukan pad lembut, sekitar −10 dB di bawah suara, dan **berhenti total** di momen hening setelah kemenangan atau twist.
 - Efek suara: lonceng di awal, denting saat kubus mendarat, bass boom saat twist.
 
 ## 8. Pipeline teknis (repo ini)
