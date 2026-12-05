@@ -12,7 +12,17 @@ description: >-
 The renderer, the style guide and the first finished story live in this repo at
 `roblox-ai-story/`. Read `roblox-ai-story/STYLE_GUIDE.md` **before** writing a script or
 touching the scene, because it records the look the owner approved: graphics, lighting,
-3D models, camera rhythm, captions and audio.
+3D models, camera rhythm, captions and audio. `roblox-ai-story/RESEARCH.md` holds the
+evidence behind it: nine viral TikTok Roblox stories (Dec 2026) with views, hooks, twist
+types and visual presets.
+
+Non-negotiables from that research:
+- Hook = impossible world rule + three quick examples + "…except me", inside 5 seconds.
+- Child narrator (7–16) who states name and age; specific numbers; a twist seeded early.
+- Climax at night; twist on the last line; end on a cliffhanger and "Part 2".
+- Pick the lighting preset by genre (STYLE_GUIDE §4). Death, horror and mystery stories
+  default to the moonlit-horror preset. Light follows the emotional arc.
+- Story beats views more than graphics: never trade a sharper script for prettier frames.
 
 ## Steps
 

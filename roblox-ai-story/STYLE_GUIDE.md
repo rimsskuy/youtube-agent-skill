@@ -10,18 +10,30 @@ Disusun dari video referensi milik pemilik repo dan riset format Roblox story ya
 **Hook utama: "In this world / In this town..."** Satu aturan aneh yang mengubah kehidupan normal.
 Contoh: *"In my village, you get to die twice."*
 
+Data dan contoh lengkap ada di `RESEARCH.md` (riset 9 video viral, 6 Desember 2026).
+
+**Rumus hook (5 detik pertama):** aturan dunia yang mustahil, lalu **tiga contoh kilat**, lalu **"…except me"**.
+Variasi seram: tambahkan **aturan peringatan** yang pasti dilanggar ("If you're awake, pretend.", "Never follow them.").
+
 Struktur yang terbukti:
 1. **Aturan dunia** di 0–3 detik pertama, diucapkan dan ditulis di layar.
-2. **Kehidupan di bawah aturan itu**: 2–3 contoh visual yang cepat.
-3. **Tokoh unik** dengan masalah pribadi akibat aturan tersebut.
-4. **Konflik / pencarian**: montase aksi yang cepat.
-5. **Twist emosional**: aturan ternyata berarti lain dari dugaan.
-6. **Cliffhanger**: satu kalimat yang mengancam ("I already used my wake-up.").
-7. **CTA pertanyaan** di layar penutup ("Which half would YOU keep?").
+2. **Kehidupan di bawah aturan itu**: tiga contoh visual cepat, sebaiknya dengan angka spesifik (11 bulu, 144 lantai, 400 orang).
+3. **Narator anak 7–16 tahun** yang menyebut nama dan umurnya ("I'm Pip. I'm 10."), dengan masalah pribadi akibat aturan tersebut.
+4. **Benih twist ditanam di awal**: satu detail aneh yang tampak sepele (sarung tangan, selfie yang "berkedip", orang tua yang "kerja" tiap tengah malam).
+5. **Konflik / pencarian**: montase cepat. Klimaks di **malam hari**, saat aturan dilanggar.
+6. **Twist di kalimat terakhir.** Pilih satu tipe:
+   - narator ternyata sudah mati,
+   - orang terdekat ternyata monsternya,
+   - ancaman ternyata pelindung (dan ada ancaman yang lebih besar),
+   - dunianya palsu,
+   - narator polos tidak paham, penonton paham duluan.
+7. **Cliffhanger dan "Part 2"**, plus **CTA pertanyaan** di layar penutup ("Which half would YOU keep?").
+
+Tokoh atau kata khas yang muncul berulang di tiap episode membangun rasa serial.
 
 Catatan durasi:
-- Shorts / Reels pendek: 60–75 detik.
-- Video Roblox story yang sedang tren lebih panjang, sekitar 2,5–3 menit, untuk menaikkan watch time. Gunakan durasi ini untuk seri atau Part 2.
+- Sweet spot **70–140 detik**. Video sampai 180 detik tetap bisa viral (Bellhollow 11,4 jt).
+- Shorts / Reels pendek: minimal 60 detik. Untuk seri atau Part 2 boleh 2,5–3 menit.
 
 Narasi: orang pertama, kalimat pendek, jeda dramatis ("..."). Suara dari ElevenLabs model `eleven_v4` dengan tag emosi, misalnya `[whispering]` dan `[sad]`.
 - Narator anak muda: **Leo** (`TLC61WvtioR7PrhxZ1RH`)
@@ -54,12 +66,27 @@ Proporsi avatar Roblox klasik (R6):
 - **Color grade**: saturasi ×1,12, kontras ×1,08, warm tint ±0,03 (malam dingin −0,03), vignette 0,32.
 - Tone mapping ACES, exposure 0,82.
 - Mood per adegan: dawn (oranye-merah muda) untuk kebangkitan, day untuk eksposisi, golden hour untuk aksi dan emosi, interior hangat oranye, malam biru tua dengan bintang dan bulan.
+- **Cahaya mengikuti emosi cerita**: setup terang, titik terendah tokoh di malam ungu, momen tekad atau terungkapnya rahasia memakai spotlight di ruang gelap.
+
+### Preset visual per genre (dari riset)
+
+| Genre | Preset | Ciri |
+|---|---|---|
+| Komedi / drama keluarga | **Senja suburban** (Neyro) | Matahari rendah, langit lavender, rim light hangat, rumput hijau saturasi tinggi |
+| Horor / misteri / kematian | **Horor bulan purnama** (Bellhollow) | Cahaya bulan biru-teal, jalan basah memantulkan cahaya, jendela dan lentera oranye hangat, kain bertekstur. Paling realistis. |
+| Supernatural | **Neon malam** (Jexario) | Gelap dengan objek emissive yang menyala, bokeh lampu jalan, mata merah |
+| Monster | **Kabut desaturasi** (Sailor Blox) | Abu-abu biru, kabut tebal, siluet raksasa untuk skala |
+| Aturan berbasis warna | **Kode warna** (Redvelvix) | Dunia kusam, hanya satu warna yang menyala |
+
+**Default untuk cerita kematian/desa ("The Village Where You Die Twice"): Horor bulan purnama.**
 
 ## 5. Kamera & editing
 
 - **Ganti shot setiap ±2,4 detik**: wide → push-in close-up → wide. Kamera jangan diam.
 - Sudut rendah dan close-up wajah untuk emosi. Kamera tracking untuk aksi.
 - Kamera sedikit bergoyang seperti handheld (amplitudo ±0,05).
+- **Shot pembuka selalu establishing**: drone fly-in di atas kota, atau dolly menyusuri jalan. Punchline visual muncul di detik ke-3.
+- Close-up ekstrem (mata, pintu, jendela) untuk momen tegang. Speed lines putih saat punchline komedi.
 - Hindari objek menutupi subjek. Selalu cek still di setiap adegan sebelum render penuh.
 
 ## 6. Caption
@@ -68,6 +95,7 @@ Proporsi avatar Roblox klasik (R6):
 - Kata kunci berwarna **kuning** `#FFD700`. Dialog karakter lain memakai warna sendiri (Nenek: pink).
 - Animasi pop: skala 75% → 108% → 100% dalam 140 ms.
 - Hook ditaruh di bagian atas ("IN THIS WORLD...") selama 3 detik pertama.
+- Gaya alternatif untuk horor (Bellhollow): 2–3 kata HURUF KAPITAL dengan kata kunci kuning, misalnya "IN **THIS** TOWN".
 - Kartu penutup: layar digelapkan 60%, pertanyaan CTA, dan "PART 2?".
 
 ## 7. Audio
