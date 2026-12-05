@@ -1,0 +1,38 @@
+---
+name: yt-roblox-story
+description: >-
+  Make a Roblox-style AI story video ("In this world..." / "In this town..." format)
+  for TikTok, Reels and Shorts, rendered with code (Three.js + ffmpeg) in the owner's
+  established look. Use for "make a roblox story", "video cerita roblox", "AI roblox
+  story", "in this world video", or a Part 2 of an earlier Roblox story.
+---
+
+# yt-roblox-story
+
+The renderer, the style guide and the first finished story live in this repo at
+`roblox-ai-story/`. Read `roblox-ai-story/STYLE_GUIDE.md` **before** writing a script or
+touching the scene, because it records the look the owner approved: graphics, lighting,
+3D models, camera rhythm, captions and audio.
+
+## Steps
+
+1. **Script.** Follow the hook structure in STYLE_GUIDE §1: a world rule in the first 3
+   seconds, life under that rule, the character, the conflict, the twist, a cliffhanger,
+   and a question as the CTA. Write a scene table with time, visual, narration and
+   on-screen word.
+2. **Voice.** Use ElevenLabs `eleven_v4` with emotion tags. Keep the word timings the
+   tool returns, because `build.py` turns them into captions and scene cuts.
+3. **Scene.** Copy `roblox-ai-story/` to a working folder. Add or adjust scene
+   functions in `scene.js`, reusing `makeChar`, the texture helpers and the lighting
+   presets. Do not drop back to sharp-edged boxes, flat colours, or a missing
+   sky, shadows, DOF or grade.
+4. **Check stills** for every scene with `node render.mjs stills 24 "t1,t2,..." tl.json`
+   and fix any shot where an object hides the subject.
+5. **Render and build** with `python3 build.py <take> narration.mp3 second-voice.mp3 out.mp4`.
+6. Deliver the MP4 directly to the owner. He does not want to go looking for files.
+
+## Notes
+
+- ElevenLabs file URLs cannot be fetched from the cloud workspace. Get the audio files
+  through the owner's computer, or ask him to attach them.
+- A full render takes about 0.7 s per frame on 2 CPUs. Run it in the background and poll it.
