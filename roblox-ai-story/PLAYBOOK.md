@@ -3,7 +3,7 @@
 *Riset 6 Desember 2026. Gabungan dari `RESEARCH.md`, `DEEP_RESEARCH.md`, dan riset ketiga: 4 video referensi
 pilihan user + profil kreator top di TikTok dan Instagram.*
 
-**Baca file ini PERTAMA setiap kali diminta membuat video cerita Roblox.** Pilih sub-genre, isi template naskah,
+**Baca file ini PERTAMA setiap kali diminta membuat video cerita Roblox.** Maskot channel **BIMO** (`MASCOT.md`, `mascot.js`) wajib muncul di setiap video sebagai narator "aku", dengan kostum terkunci. Pilih sub-genre, isi template naskah,
 cek angka tempo, lalu pilih jalur produksi. `STYLE_GUIDE.md` berisi detail teknis renderer.
 
 ---

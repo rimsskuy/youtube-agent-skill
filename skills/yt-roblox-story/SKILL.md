@@ -24,6 +24,8 @@ Non-negotiables from that research:
   default to the moonlit-horror preset. Light follows the emotional arc.
 - Story beats views more than graphics: never trade a sharper script for prettier frames.
 
+**The channel mascot BIMO stars in every video** as the narrator ("me"): load him with `makeBimo()` from `roblox-ai-story/mascot.js` and follow `roblox-ai-story/MASCOT.md` (locked costume, catchphrase "Totally normal." once per video, hat-tug gesture, AI-video prompt block). Change the story around him, never his look.
+
 **Start with `roblox-ai-story/PLAYBOOK.md`.** It merges all research into five proven
 sub-genres (epic/monster "In this town", absurd-comedy "In this town", secret identity at
 school, crush-POV IG shorts, "In this world" romance series with A/B choices), a hook bank,
