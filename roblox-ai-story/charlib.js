@@ -46,6 +46,16 @@ function faceTex(expr, opts = {}) {
     g.fillStyle = opts.skin || SKIN; g.fillRect(0, 0, w, h);
     g.fillStyle = '#111'; g.strokeStyle = '#111'; g.lineCap = 'round';
     const ey = 105, ex1 = 88, ex2 = 168;
+    if (opts.monster) {
+      // void face: near-black skin, two glowing eyes, dark mouth (bigger when yawning)
+      g.fillStyle = '#0b0b12'; g.fillRect(0, 0, w, h);
+      g.shadowColor = '#fff3a0'; g.shadowBlur = 24; g.fillStyle = '#fff6c8';
+      [ex1, ex2].forEach(x => { g.beginPath(); g.ellipse(x, ey, 15, expr === 'closed' ? 3 : 19, 0, 0, Math.PI * 2); g.fill(); });
+      g.shadowBlur = 0; g.fillStyle = '#2a0610';
+      if (expr === 'yawn' || expr === 'surprised') { g.beginPath(); g.ellipse(128, 190, 26, 34, 0, 0, Math.PI * 2); g.fill(); }
+      else { g.fillRect(104, 182, 48, 8); }
+      return;
+    }
     if (opts.freckles) {
       g.fillStyle = 'rgba(150,80,40,0.55)';
       [[62, 150], [74, 162], [52, 164], [194, 150], [182, 162], [204, 164]].forEach(([x, y]) => { g.beginPath(); g.arc(x, y, 4, 0, 7); g.fill(); });
@@ -57,7 +67,7 @@ function faceTex(expr, opts = {}) {
       g.fillStyle = opts.skin || SKIN; [ex1, ex2].forEach(x => g.fillRect(x - 20, ey - 30, 40, 30));
       g.fillStyle = '#111'; g.lineWidth = 8; [ex1, ex2].forEach(x => { g.beginPath(); g.moveTo(x - 19, ey); g.lineTo(x + 19, ey); g.stroke(); });
       g.fillStyle = '#fff'; [ex1, ex2].forEach(x => { g.beginPath(); g.arc(x + 4, ey + 4, 4, 0, Math.PI * 2); g.fill(); }); g.fillStyle = '#111';
-    } else if (expr === 'closed') {
+    } else if (expr === 'closed' || expr === 'yawn') {
       g.lineWidth = 9;
       [ex1, ex2].forEach(x => { g.beginPath(); g.arc(x, ey, 16, 0.15 * Math.PI, 0.85 * Math.PI); g.stroke(); });
     } else {
@@ -69,7 +79,7 @@ function faceTex(expr, opts = {}) {
     }
     if (opts.brows) {
       // thick expressive brows: [inner y offset, outer y offset] per expression
-      const B = { smile: [-40, -42], neutral: [-38, -38], deadpan: [-30, -30], sad: [-44, -32], worried: [-46, -34], surprised: [-54, -50],
+      const B = { yawn: [-46, -36], smile: [-40, -42], neutral: [-38, -38], deadpan: [-30, -30], sad: [-44, -32], worried: [-46, -34], surprised: [-54, -50],
         closed: [-38, -40], smirk: [-36, -46], embarrassed: [-44, -34], determined: [-28, -42] }[expr] || [-38, -38];
       g.lineWidth = 12; g.lineCap = 'round'; g.strokeStyle = opts.browColor || '#2a160a';
       g.beginPath(); g.moveTo(ex1 + 18, ey + B[0]); g.lineTo(ex1 - 22, ey + B[1]); g.stroke();
@@ -83,6 +93,7 @@ function faceTex(expr, opts = {}) {
     g.lineWidth = 9;
     if (expr === 'embarrassed') { g.fillStyle = 'rgba(255,90,90,0.5)'; [62, 194].forEach(x => { g.beginPath(); g.ellipse(x, 158, 22, 12, 0, 0, 7); g.fill(); }); g.fillStyle = '#111';
       g.beginPath(); g.moveTo(100, 182); for (let i = 0; i <= 4; i++) g.lineTo(100 + i * 14, 182 + (i % 2 ? -8 : 0)); g.stroke(); }
+    else if (expr === 'yawn') { g.fillStyle = '#3a1010'; g.beginPath(); g.ellipse(128, 188, 22, 30, 0, 0, Math.PI * 2); g.fill(); g.fillStyle = '#111'; }
     else if (expr === 'smirk') { g.beginPath(); g.moveTo(104, 182); g.quadraticCurveTo(140, 186, 160, 166); g.stroke(); }
     else if (expr === 'determined') { g.beginPath(); g.moveTo(104, 182); g.lineTo(152, 178); g.stroke(); }
     else if (expr === 'deadpan') { g.beginPath(); g.moveTo(110, 182); g.lineTo(146, 182); g.stroke(); }
@@ -138,6 +149,11 @@ function frontTex(base, kind) {
       g.beginPath(); g.moveTo(104, 144); g.lineTo(96, 164); g.lineTo(122, 146); g.fill();
       g.fillStyle = '#ff6a2b'; [108, 128, 148].forEach(x => { g.beginPath(); g.arc(x, 120, 7, 0, 7); g.fill(); });
     }
+    if (kind === 'pj') {
+      g.fillStyle = 'rgba(255,255,255,0.55)'; for (let x = 8; x < 256; x += 40) g.fillRect(x, 0, 14, 256);
+      g.fillStyle = '#f4f1ea'; [80, 150, 220].forEach(y => { g.beginPath(); g.arc(128, y, 7, 0, 7); g.fill(); });
+    }
+    if (kind === 'pjpants') { g.fillStyle = 'rgba(255,255,255,0.55)'; for (let x = 8; x < 256; x += 40) g.fillRect(x, 0, 14, 256); }
     if (kind === 'cargo') {
       g.strokeStyle = 'rgba(0,0,0,0.3)'; g.lineWidth = 4;
       g.beginPath(); g.roundRect(18, 120, 60, 70, 8); g.stroke(); g.beginPath(); g.roundRect(178, 120, 60, 70, 8); g.stroke();
@@ -170,7 +186,7 @@ function makeChar(cfg) {
   [armL, armR].forEach(a => { const hnd = new THREE.Mesh(RB(0.92, 0.5, 0.92, 0.2), skinM); hnd.position.set(0, -1.85, 0); a.add(hnd); });
   const headPiv = new THREE.Group(); headPiv.position.set(0, 4, 0); body.add(headPiv);
   const faceMats = {};
-  for (const e of ['smile', 'neutral', 'sad', 'surprised', 'closed', 'worried', 'deadpan', 'smirk', 'embarrassed', 'determined']) faceMats[e] = new THREE.MeshStandardMaterial({ map: faceTex(e, { skin: cfg.skin, ...(cfg.faceOpts || {}) }), roughness: 0.6 });
+  for (const e of ['smile', 'neutral', 'sad', 'surprised', 'closed', 'worried', 'deadpan', 'smirk', 'embarrassed', 'determined', 'yawn']) faceMats[e] = new THREE.MeshStandardMaterial({ map: faceTex(e, { skin: cfg.skin, ...(cfg.faceOpts || {}) }), roughness: 0.6 });
   faceMats['cry'] = new THREE.MeshStandardMaterial({ map: faceTex('sad', { skin: cfg.skin, ...(cfg.faceOpts || {}), tear: true }), roughness: 0.6 });
   const headMats = [skinM, skinM, skinM, skinM, faceMats.smile, skinM];
   const head = new THREE.Mesh(RB(1.32, 1.3, 1.32, 0.38), headMats); head.position.set(0, 0.68, 0);
