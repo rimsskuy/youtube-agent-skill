@@ -24,6 +24,12 @@ Non-negotiables from that research:
   default to the moonlit-horror preset. Light follows the emotional arc.
 - Story beats views more than graphics: never trade a sharper script for prettier frames.
 
+**Start with `roblox-ai-story/PLAYBOOK.md`.** It merges all research into five proven
+sub-genres (epic/monster "In this town", absurd-comedy "In this town", secret identity at
+school, crush-POV IG shorts, "In this world" romance series with A/B choices), a hook bank,
+a fill-in script template, tempo numbers per sub-genre, recurring visual devices and three
+production routes. Pick the sub-genre first, then fill the template.
+
 Tempo targets from `roblox-ai-story/DEEP_RESEARCH.md` (measured on 11–101M-view videos).
 The first remake felt weak mainly because it missed these:
 - 230–270 words per 60 s; 3.8–4.5 words/s while speaking; voice covers ≥ 90% of runtime.
