@@ -1,0 +1,89 @@
+# QUALITY_SETTINGS — Roblox 3D story video (riset Des 2026)
+
+Sumber: 351 Shorts 1 juta+ view di 17 channel, frame asli 17 video, 7 tutorial YouTube, plus bedah cerita 20 video (2,8–29 jt view).
+Melengkapi baseline skill roblox-3d-video (1080x1920 60fps, motion blur, SMAA, GTAO, bloom, grade, vignette, grain). Jangan turunkan kualitas.
+
+## Kualitas unggahan
+- Master unggah 4K 60fps (2160x3840). 38 dari 50 video teratas 4K60; median 4,7 jt vs 2,4 jt untuk 720p.
+- Render asli 4K kalau mesin kuat, kalau tidak upscale frame 1080 dengan lanczos.
+
+## Tiga look cahaya (pilih sesuai mood; warna ikut emosi: sedih/tegang ke biru, senang ke hangat)
+```js
+export const LOOKS = {
+  cerah: { exposure: 1.15, toneMapping: 'ACESFilmic',
+    sun: { color: '#FFE2B5', intensity: 3.0, elevationDeg: 50 },
+    hemi: { sky: '#CFE3FF', ground: '#8C7AA0', intensity: 0.8 },
+    shadowMapSize: 4096, fog: null,
+    bloom: { strength: 0.3, radius: 0.5, threshold: 0.9 }, dof: false,
+    grade: { contrast: 0.05, saturation: 0.05, lift: 0.12, tint: '#E6E0FF' },
+    vignette: 0.25, grain: 0.03, chromaticAberration: 0 },
+  hangat: { exposure: 1.0, toneMapping: 'ACESFilmic',
+    sun: { color: '#FFB070', intensity: 3.5, elevationDeg: 18 },
+    hemi: { sky: '#FFD9A8', ground: '#5A3A2A', intensity: 0.5 },
+    shadowMapSize: 4096, fog: { color: '#E8B888', density: 0.008 },
+    bloom: { strength: 1.0, radius: 0.7, threshold: 0.8 },
+    dof: { closeUpOnly: true, aperture: 0.004, maxblur: 0.008 },
+    grade: { contrast: 0.1, saturation: 0.2, lift: 0.02, tint: '#FFE6C8' },
+    particles: 'dust', vignette: 0.35, grain: 0.04, chromaticAberration: 0 },
+  malam: { exposure: 0.75, toneMapping: 'ACESFilmic',
+    moon: { color: '#9DB7FF', intensity: 0.8, elevationDeg: 35 },
+    hemi: { sky: '#1B2A55', ground: '#0B0F1E', intensity: 0.35 },
+    practicals: { color: '#FFB46B', intensity: 6, distance: 8 },
+    fog: { color: '#0E1B3A', density: 0.02 },
+    bloom: { strength: 1.6, radius: 0.8, threshold: 0.7 },
+    dof: { aperture: 0.006, maxblur: 0.012 },
+    grade: { contrast: 0.15, saturation: 0.3, lift: 0.0, tint: '#B8C8FF' },
+    vignette: 0.5, grain: 0.05, chromaticAberration: 0.0015 }, // CA hanya horor
+};
+export const CAMERA = {
+  normal:  { fov: 55, heightM: 1.0 },
+  closeUp: { fov: 38, dof: true },
+  horor:   { fov: 95, heightM: 0.4, motionBlurSubframes: 4 },
+  shotLengthSec: [0.9, 1.6], firstFaceBySec: 1.0,
+};
+```
+
+## Kamera, karakter, efek
+- Kamera setinggi pinggang/mata kaki, lensa lebar. Horor: ultra-wide + motion blur berat. Close-up: latar blur.
+- Satu shot per kalimat (rata-rata 1,27 dtk).
+- Wajah besar wajib muncul di detik pertama (2,5 dtk sudah telat).
+- Avatar R6 kotak, baju bertekstur (flanel, denim), rambut layered ala anime, wajah decal; 1 atlas per karakter ~35 ekspresi, ganti per shot.
+- Efek: debu bercahaya, hujan, salju, asap tumbukan, bloom di benda menyala, lantai mengkilap.
+
+## Bahan Blender (Principled BSDF) sebelum ekspor GLB
+```python
+PLASTIK = dict(roughness=0.35, specular=0.5)       # kulit, rambut, sepatu
+KAIN    = dict(roughness=0.85, normal_strength=0.6) # flanel, denim
+LANTAI_KILAP = dict(roughness=0.12)                 # koridor sekolah
+BATU_PBR = dict(roughness=0.9, normal_strength=1.0) # tebing, jalan batu
+```
+
+## Teks Remotion
+```tsx
+const CAPTION = { fontFamily: 'Montserrat', fontWeight: 900, fontSize: 120,
+  color: '#FFFFFF', keywordColor: '#FFD400',
+  stroke: '10px #000', shadow: '0 6px 0 rgba(0,0,0,.55)',
+  topPct: 66, /* horor: 18 */ wordsPerCard: 1 };
+```
+
+## Suara dan master 4K60
+```bash
+ffmpeg -i voice.wav -af "asetrate=48000*1.12,aresample=48000,atempo=1.07" voice_rbx.wav
+ffmpeg -framerate 60 -i frames/%05d.png -i mix.wav -vf "scale=2160:3840:flags=lanczos" \
+  -c:v libx264 -preset slow -crf 16 -pix_fmt yuv420p -g 120 \
+  -c:a aac -b:a 320k -movflags +faststart out_4k60.mp4
+```
+- ElevenLabs: pakai Auto Tag untuk isyarat emosi (bisik, tawa kecil).
+- Sebelum render penuh, jejerkan sampel 4 detik dengan video viral referensi.
+
+## Rumus cerita (7 langkah)
+1. Detik 0–3: satu aturan dunia yang aneh, tanpa salam/intro (kata-kata sendiri, bukan "In this town").
+2. 2–6 contoh absurd di 15 detik pertama.
+3. Satu tokoh beda dari semua orang ("semua begini, kecuali aku").
+4. Detail kecil ditanam di awal, jadi kunci di akhir.
+5. Titik balik di 40–60% durasi ("until one day..."), musik/bass naik.
+6. Twist membalik arti aturan.
+7. Penutup mengulang awal: video pendek berhenti di kalimat twist; video panjang ditutup lelucon atau ajakan subscribe yang nyambung.
+- Narasi ~242 kata/menit (188–281). Durasi menang: 40–59 dtk (1 twist) atau 131–173 dtk (2–3 twist + lelucon).
+- Subgenre terbukti: horor/twist pahit, haru/moral, komedi, detektif/keadilan, cliffhanger part 2.
+- Pemicu komentar: penonton membayangkan dirinya, pertanyaan moral di akhir, cliffhanger, nada berubah drastis, suara TTS khas.

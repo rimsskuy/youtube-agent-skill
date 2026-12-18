@@ -6,6 +6,10 @@ pilihan user + profil kreator top di TikTok dan Instagram.*
 **Baca file ini PERTAMA setiap kali diminta membuat video cerita Roblox.** Maskot channel **BIMO** (`MASCOT.md`, `mascot.js`) wajib muncul di setiap video sebagai narator "aku", dengan kostum terkunci. Pilih sub-genre, isi template naskah,
 cek angka tempo, lalu pilih jalur produksi. `STYLE_GUIDE.md` berisi detail teknis renderer.
 
+**Wajib baca juga: `QUALITY_SETTINGS.md`** (riset Des 2026) sebagai tampilan default: master 4K60, tiga look cahaya
+(cerah, hangat, malam), wajah di detik pertama, caption, pitch suara, dan rumus cerita 7 langkah. Kalau berbeda dengan aturan
+lama di sini, keduanya tetap berlaku; yang di `QUALITY_SETTINGS.md` lebih baru. Tabel perbedaannya ada di `STYLE_GUIDE.md` §0.
+
 ---
 
 ## 0. Video referensi user (wajib dijadikan patokan)
