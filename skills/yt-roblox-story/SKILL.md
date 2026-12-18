@@ -9,6 +9,13 @@ description: >-
 
 # yt-roblox-story
 
+**Required reading, and the default look for every new video:** `roblox-ai-story/QUALITY_SETTINGS.md`
+(Dec 2026 research, 351 Shorts with 1M+ views): 4K60 master (2160x3840), three lighting looks
+(`cerah`, `hangat`, `malam`), a big face on screen within the first second, Montserrat 900 captions,
+voice pitch `asetrate=48000*1.12` then `atempo=1.07`, and the 7-step story formula. Where it differs from
+an older rule, both stay valid as options and QUALITY_SETTINGS.md is the newer one (comparison table in
+`STYLE_GUIDE.md` §0).
+
 The renderer, the style guide and the first finished story live in this repo at
 `roblox-ai-story/`. Read `roblox-ai-story/STYLE_GUIDE.md` **before** writing a script or
 touching the scene, because it records the look the owner approved: graphics, lighting,

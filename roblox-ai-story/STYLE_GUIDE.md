@@ -5,6 +5,33 @@ Disusun dari video referensi milik pemilik repo dan riset format Roblox story ya
 
 ---
 
+## 0. Wajib baca: `QUALITY_SETTINGS.md` (riset Des 2026, tampilan default)
+
+Sebelum menulis naskah atau menyentuh scene, baca **`QUALITY_SETTINGS.md`** di folder ini. File itu adalah
+tampilan default untuk setiap video baru (riset 351 Shorts 1 juta+ view, 18 Desember 2026):
+
+- **Master unggah 4K 60fps** (2160x3840). Render asli 4K, atau upscale frame 1080 dengan lanczos.
+- **Tiga look cahaya**: `cerah`, `hangat`, `malam` (nilai lengkap di `LOOKS`). Warna ikut emosi: sedih/tegang ke biru, senang ke hangat.
+- **Wajah besar muncul di detik pertama** (2,5 detik sudah telat). Satu shot per kalimat, 0,9–1,6 detik.
+- **Caption** Montserrat 900, 120 px, putih dengan kata kunci `#FFD400`, satu kata per kartu, posisi 66% (horor 18%).
+- **Suara**: pitch naik `asetrate=48000*1.12` lalu `atempo=1.07`.
+- **Rumus cerita 7 langkah** dan tempo ±242 kata/menit.
+
+Kalau ada aturan lama di bawah yang berbeda, **keduanya tetap berlaku sebagai pilihan**, dan yang di
+`QUALITY_SETTINGS.md` adalah yang lebih baru (riset Desember 2026). Perbedaan yang perlu diingat:
+
+| Hal | Aturan lama (file ini) | Riset Des 2026 (`QUALITY_SETTINGS.md`) |
+|---|---|---|
+| Resolusi | 1080x1920 | Master 4K60 2160x3840 |
+| Hook | "In this world / In this town..." | Aturan dunia dengan kata-kata sendiri, tanpa salam |
+| Durasi | 70–140 detik | 40–59 detik (1 twist) atau 131–173 detik (2–3 twist) |
+| Ganti shot | 1,0–1,4 detik | 0,9–1,6 detik, satu shot per kalimat |
+| Caption | Archivo Black 76 pt, kuning `#FFD700` | Montserrat 900 120 px, kuning `#FFD400` |
+| Suara | atempo ±1,3× | asetrate ×1,12 lalu atempo 1,07 |
+| Cahaya | Preset per genre (§4), exposure 0,82 | Tiga look `cerah` / `hangat` / `malam` |
+
+---
+
 ## 1. Format cerita (hook & struktur)
 
 **Hook utama: "In this world / In this town..."** Satu aturan aneh yang mengubah kehidupan normal.
