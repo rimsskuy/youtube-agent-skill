@@ -1,72 +1,160 @@
-// BIMO: the channel mascot. Appears in every video as the narrator ("except me").
-// Look is locked: change the story around him, never his costume. See MASCOT.md.
+// BIMO v2: the channel mascot. Appears in every video as the narrator ("except me").
+// Look is locked: change the story around him, never his look. See MASCOT.md.
 import * as THREE from 'three';
-import { at, rm, box, tmat, makeChar } from './charlib.js';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { canvasTex } from './charlib.js';
 
 export const BIMO = {
   name: 'Bimo',
-  age: 12,
+  age: 15,
   colors: {
-    skin: '#e0a578',
-    hoodie: '#ff6a2b',     // tomato orange: reads in day and night scenes
-    hoodieDark: '#d9521c',
-    hat: '#1d2742',        // navy bucket hat
-    hatBand: '#ff6a2b',
-    pants: '#22304f',
-    shoes: '#f4f1ea',
-    hair: '#2a1a10',
-    emblem: '#ffffff',
+    skin: '#d99a6c',       // warm tan
+    top: '#3b3d44',        // dark heather-grey crewneck sweatshirt, tone-on-tone chest mark
+    pants: '#1c1d22',      // black cargo
+    shoes: '#f2efe8',      // white sneakers, grey accents
+    hair: '#1b110b',       // near-black brown
+    iris: '#4a2a14',
   },
   catchphrase: 'Totally normal.',
 };
 
 const C = BIMO.colors;
 
-function bimoExtras(p) {
-  const hm = tmat(C.hair, { amt: 22, spots: 700 });
-  // hair tufts under the hat: back, sides, side-swept fringe
-  p.head.add(at(rm(1.44, 0.9, 0.38, 0.14, hm), 0, 0.2, -0.56));
-  [-1, 1].forEach(s => p.head.add(at(rm(0.3, 0.62, 1.1, 0.1, hm), s * 0.6, 0.22, -0.06)));
-  const fr = at(rm(0.62, 0.22, 0.26, 0.08, hm), 0.34, 0.5, 0.6); fr.rotation.z = -0.35; p.head.add(fr);
+// ---------- face: almond eyes with iris, angular brows, nose shade ----------
+// expression -> [lid open 0..1, brow inner dy, brow outer dy, mouth]
+const EXPR = {
+  deadpan: [0.74, 6, 0, 'flat'], neutral: [0.95, 0, 0, 'flat'], smile: [0.85, -4, -6, 'smile'],
+  smirk: [0.9, 0, -12, 'smirk'], surprised: [1.2, -26, -18, 'o'], worried: [1.0, -20, 6, 'wobble'],
+  sad: [0.85, -18, 10, 'frown'], embarrassed: [0.8, -14, 6, 'wobble'], determined: [0.82, 16, -10, 'tight'],
+  closed: [0, 0, 0, 'smile'], yawn: [0, -10, -4, 'yawn'], cool: [0.95, 6, -6, 'smirk'],
+};
 
-  // bucket hat: crown, orange band, sloped brim, front pin
-  const hatM = tmat(C.hat, { amt: 16, spots: 600 });
-  const hat = new THREE.Group(); hat.position.set(0, 0.74, 0.02); p.head.add(hat);
-  hat.add(at(rm(1.46, 0.5, 1.46, 0.2, hatM), 0, 0.12, 0));
-  hat.add(at(rm(1.5, 0.15, 1.5, 0.06, tmat(C.hatBand, { amt: 10 })), 0, -0.06, 0));
-  const brim = new THREE.Mesh(new THREE.CylinderGeometry(1.02, 1.32, 0.18, 4, 1, true), hatM);
-  brim.material = hatM.clone(); brim.material.side = THREE.DoubleSide;
-  brim.rotation.y = Math.PI / 4; brim.position.y = -0.2; hat.add(brim);
-  const pin = new THREE.Group(); pin.position.set(0.42, 0.12, 0.74); hat.add(pin);
-  pin.add(at(box(0.3, 0.22, 0.05, '#ffffff'), 0, 0, 0));
-  pin.add(at(box(0.07, 0.07, 0.03, C.hoodie), -0.08, 0, 0.03));
-  pin.add(at(box(0.07, 0.07, 0.03, C.hoodie), 0.0, 0, 0.03));
-  pin.add(at(box(0.07, 0.07, 0.03, C.hoodie), 0.08, 0, 0.03));
-  p.hat = hat;
+export function bimoFace(expr, opts = {}) {
+  const [open, bi, bo, mouth] = EXPR[expr] || EXPR.neutral;
+  return canvasTex(512, 512, (g, w, h) => {
+    g.lineCap = 'round'; g.lineJoin = 'round';
+    const ey = 236, EX = [168, 344];
 
-  // hood rolled behind the neck
-  p.torso.add(at(rm(1.8, 0.55, 0.6, 0.22, tmat(C.hoodieDark, { amt: 14 })), 0, 1.02, -0.38));
-  // white shoe stripe + orange heel tab (signature sneakers)
-  [p.legL, p.legR].forEach(l => {
-    l.add(at(box(1.1, 0.12, 0.9, C.hoodie), 0, -1.68, 0.06));
+    EX.forEach((x, i) => {
+      const s = i ? 1 : -1;                         // outer corner side
+      const ew = 62, eh = 40 * open;
+      // brow: thick tapered wedge, outer end flicks down slightly
+      g.fillStyle = C.hair; g.beginPath();
+      g.moveTo(x - s * 40, ey - 62 + bi);           // inner top
+      g.lineTo(x + s * 50, ey - 66 + bo);           // outer top
+      g.lineTo(x + s * 56, ey - 56 + bo);           // outer tip
+      g.lineTo(x - s * 38, ey - 46 + bi);           // inner bottom
+      g.closePath(); g.fill();
+      if (open <= 0.01) {                           // closed: curved lash line
+        g.strokeStyle = '#120a06'; g.lineWidth = 9;
+        g.beginPath(); g.moveTo(x - ew, ey); g.quadraticCurveTo(x, ey + 16, x + ew, ey - 2); g.stroke();
+        return;
+      }
+      // almond eye shape (outer corner lifted)
+      const eye = new Path2D();
+      eye.moveTo(x - s * ew, ey + 4);
+      eye.quadraticCurveTo(x, ey - eh * 1.55, x + s * ew, ey - 2);
+      eye.quadraticCurveTo(x, ey + eh * 1.3, x - s * ew, ey + 4);
+      g.fillStyle = '#fbf7f2'; g.fill(eye);
+      g.save(); g.clip(eye);
+      const ir = 31, ix = x - s * 2, iy = ey - 2;
+      const ig = g.createRadialGradient(ix, iy + 6, 4, ix, iy, ir);
+      ig.addColorStop(0, '#8a5530'); ig.addColorStop(0.7, C.iris); ig.addColorStop(1, '#1a0d05');
+      g.fillStyle = ig; g.beginPath(); g.arc(ix, iy, ir, 0, 7); g.fill();
+      g.fillStyle = '#0a0503'; g.beginPath(); g.arc(ix, iy, 13, 0, 7); g.fill();
+      g.fillStyle = 'rgba(0,0,0,0.18)'; g.fillRect(x - 70, ey - 70, 140, 48 - eh * 0.5); // lid shadow
+      g.restore();
+      g.fillStyle = '#fff'; g.beginPath(); g.arc(ix + 9, iy - 10, 7, 0, 7); g.fill();
+      g.beginPath(); g.arc(ix - 7, iy + 8, 2.6, 0, 7); g.fill();
+      // heavy upper lash line with outer flick, thin lower line
+      g.strokeStyle = '#120a06'; g.lineWidth = 9;
+      g.beginPath(); g.moveTo(x - s * ew, ey + 4); g.quadraticCurveTo(x, ey - eh * 1.55, x + s * ew, ey - 2); g.lineTo(x + s * (ew + 8), ey - 8); g.stroke();
+      g.lineWidth = 3; g.strokeStyle = 'rgba(40,18,8,0.6)';
+      g.beginPath(); g.moveTo(x - s * (ew - 10), ey + 8); g.quadraticCurveTo(x, ey + eh * 1.3 + 2, x + s * (ew - 4), ey + 2); g.stroke();
+    });
+
+    // nose: soft side shadow + tip
+    g.strokeStyle = 'rgba(110,50,25,0.55)'; g.lineWidth = 5;
+    g.beginPath(); g.moveTo(262, 262); g.quadraticCurveTo(270, 300, 256, 318); g.stroke();
+    g.fillStyle = 'rgba(110,50,25,0.35)'; g.beginPath(); g.ellipse(250, 320, 12, 5, 0, 0, 7); g.fill();
+
+    if (expr === 'embarrassed') { g.fillStyle = 'rgba(230,70,60,0.35)'; [140, 372].forEach(x => { g.beginPath(); g.ellipse(x, 300, 40, 16, 0, 0, 7); g.fill(); }); }
+
+    // mouth
+    g.strokeStyle = '#3a160c'; g.fillStyle = '#3a160c'; g.lineWidth = 7;
+    const my = 372;
+    if (mouth === 'flat') { g.beginPath(); g.moveTo(224, my); g.lineTo(288, my - 2); g.stroke(); }
+    else if (mouth === 'smile') { g.beginPath(); g.moveTo(210, my - 8); g.quadraticCurveTo(256, my + 26, 302, my - 10); g.stroke(); }
+    else if (mouth === 'smirk') { g.beginPath(); g.moveTo(222, my + 2); g.quadraticCurveTo(272, my + 6, 300, my - 16); g.stroke(); }
+    else if (mouth === 'tight') { g.beginPath(); g.moveTo(222, my); g.lineTo(290, my - 4); g.stroke(); g.lineWidth = 3; g.beginPath(); g.moveTo(286, my - 10); g.lineTo(296, my - 2); g.stroke(); }
+    else if (mouth === 'frown') { g.beginPath(); g.moveTo(214, my + 10); g.quadraticCurveTo(256, my - 14, 298, my + 10); g.stroke(); }
+    else if (mouth === 'wobble') { g.beginPath(); g.moveTo(214, my); for (let i = 1; i <= 6; i++) g.lineTo(214 + i * 14, my + (i % 2 ? -7 : 0)); g.stroke(); }
+    else if (mouth === 'o') { g.beginPath(); g.ellipse(256, my + 4, 20, 26, 0, 0, 7); g.fill(); }
+    else if (mouth === 'yawn') { g.beginPath(); g.ellipse(256, my + 6, 30, 38, 0, 0, 7); g.fill(); }
+    if (opts.tear) { g.fillStyle = 'rgba(120,210,255,0.9)'; g.beginPath(); g.ellipse(344, 290, 9, 15, 0, 0, 7); g.fill(); }
   });
 }
 
-export function makeBimo() {
-  const ch = makeChar({
-    skin: C.skin, shirt: C.hoodie, sleeve: C.hoodie, pants: C.pants, shoes: C.shoes,
-    top: 'bimo-hoodie', bottom: 'cargo', extras: [bimoExtras],
-    faceOpts: { brows: true, freckles: true, browColor: C.hair },
+// ---------- fabric normal map (twill weave) ----------
+let _fabricN;
+function fabricNormal() {
+  if (_fabricN) return _fabricN;
+  const S = 128, hgt = new Float32Array(S * S);
+  for (let y = 0; y < S; y++) for (let x = 0; x < S; x++) hgt[y * S + x] = Math.sin((x + y) * 0.9) * 0.5 + Math.sin(x * 2.1) * 0.15 + Math.sin(y * 1.7 + x * 0.3) * 0.15;
+  _fabricN = canvasTex(S, S, (g) => {
+    const im = g.createImageData(S, S);
+    for (let y = 0; y < S; y++) for (let x = 0; x < S; x++) {
+      const dx = hgt[y * S + (x + 1) % S] - hgt[y * S + (x + S - 1) % S];
+      const dy = hgt[((y + 1) % S) * S + x] - hgt[((y + S - 1) % S) * S + x];
+      const k = (y * S + x) * 4;
+      im.data[k] = 128 - dx * 60; im.data[k + 1] = 128 - dy * 60; im.data[k + 2] = 255; im.data[k + 3] = 255;
+    }
+    g.putImageData(im, 0, 0);
   });
-  ch.name = 'Bimo';
-  ch.setFace('deadpan');
-  return ch;
+  _fabricN.colorSpace = THREE.NoColorSpace;
+  _fabricN.wrapS = _fabricN.wrapT = THREE.RepeatWrapping; _fabricN.repeat.set(6, 6);
+  return _fabricN;
 }
 
-// Signature gesture: tugs the hat brim down with the right hand (embarrassed / "totally normal").
+export const FACES = Object.keys(EXPR).concat('cry');
+
+// ---------- model: built in Blender (build-bimo.py) -> mascot/bimo.glb ----------
+const GLB = new URL('./mascot/bimo.glb', import.meta.url).href;
+let _gltf;
+
+// async because the Blender model is a file: `const bimo = await makeBimo();`
+export async function makeBimo() {
+  _gltf ??= await new GLTFLoader().loadAsync(GLB);
+  const root = _gltf.scene.clone(true);
+  const g = n => root.getObjectByName(n);
+  const p = { root, body: g('body'), legL: g('legL'), legR: g('legR'), armL: g('armL'), armR: g('armR'),
+    torso: g('torso'), headPiv: g('headPiv'), head: g('head'), hair: g('hair'), face: g('face') };
+  for (const [k, v] of Object.entries(p)) if (!v) throw new Error(`bimo.glb is missing node "${k}"`);
+  // expression decals: one material per face, swapped on the decal plane
+  const base = p.face.material;
+  p.faceMats = {};
+  for (const e of FACES) {
+    const t = bimoFace(e === 'cry' ? 'sad' : e, { tear: e === 'cry' }); t.flipY = false; // glTF UV convention
+    const m = base.clone(); m.map = t; m.transparent = true; m.depthWrite = false; p.faceMats[e] = m;
+  }
+  // fabric weave on cloth (Blender's procedural bump does not export)
+  const n = fabricNormal();
+  root.traverse(o => {
+    if (!o.isMesh) return;
+    o.castShadow = o.receiveShadow = o !== p.face;
+    if (['sweatshirt', 'cargo', 'rib'].includes(o.material.name)) { o.material.normalMap = n; o.material.normalScale = new THREE.Vector2(0.08, 0.08); }
+  });
+  root.userData = p;
+  root.setFace = e => { p.face.material = p.faceMats[e] || p.faceMats.neutral; };
+  root.name = 'Bimo';
+  root.setFace('cool');
+  return root;
+}
+
+// Signature gesture: runs his right hand through the fringe (embarrassed / "totally normal").
 export const BIMO_POSES = {
-  idle: { face: 'deadpan' },
-  hatTug: { face: 'embarrassed', armR: -2.55, armRz: -0.75, headX: 0.14, headY: -0.15 },
+  idle: { face: 'cool' },
+  hairSwipe: { face: 'smirk', armR: -2.85, armRz: -0.55, headX: -0.08, headY: -0.12, headZ: 0.06 },
   wave: { face: 'smile', armR: -2.7, armRz: 0.5 },
   shrug: { face: 'deadpan', armL: -1.1, armR: -1.1, armLz: -0.4, armRz: 0.4, headZ: 0.12 },
   point: { face: 'determined', armR: -1.55 },

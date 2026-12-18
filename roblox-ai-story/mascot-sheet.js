@@ -35,7 +35,7 @@ const fill = new THREE.DirectionalLight('#ffe2cc', 0.6); fill.position.set(-6, 4
 const floor = new THREE.Mesh(new THREE.PlaneGeometry(60, 60), new THREE.ShadowMaterial({ opacity: 0.22 }));
 floor.rotation.x = -Math.PI / 2; floor.receiveShadow = true; scene.add(floor);
 
-const bimo = makeBimo(); scene.add(bimo);
+const bimo = await makeBimo(); scene.add(bimo);
 bimo.traverse(o => { if (o.isMesh) { o.castShadow = true; o.receiveShadow = true; } });
 
 window.shot = ({ rot = 0, face = 'deadpan', poseName = 'idle', frame = 'full', transparent = false } = {}) => {

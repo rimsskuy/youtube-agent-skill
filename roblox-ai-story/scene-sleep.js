@@ -233,7 +233,7 @@ const tophat = p => { p.head.add(at(rm(2.0, 0.12, 2.0, 0.05, '#111'), 0, 0.68, 0
 const chef = p => { p.head.add(at(rm(1.4, 0.4, 1.4, 0.15, '#ffffff'), 0, 0.68, 0)); const c = new THREE.Mesh(new THREE.SphereGeometry(0.85, 16, 12), new THREE.MeshStandardMaterial({ color: '#fff' })); c.position.y = 1.35; c.scale.y = 0.8; p.head.add(c); };
 const nightcap = p => { const c = new THREE.Mesh(new THREE.ConeGeometry(0.8, 2.2, 12), tmat('#3d73d6')); c.position.set(0.15, 1.4, -0.1); c.rotation.z = -0.5; p.head.add(c); p.head.add(at(new THREE.Mesh(new THREE.SphereGeometry(0.28, 10, 8), new THREE.MeshStandardMaterial({ color: '#fff' })), 0.95, 1.9, -0.1)); };
 
-const bimo = makeBimo();
+const bimo = await makeBimo();
 const gran = makeChar({ shirt: '#7b4fa3', pants: '#4b3a5e', top: 'cardigan', bottom: 'plain', shoes: '#5a3a2a', extras: [hairGran], faceOpts: { glasses: true, blush: true } });
 const max = makeChar({ shirt: '#2f9e57', pants: '#3a3a44', top: 'tee', skin: '#c68a5e', extras: [cap('#e8c23a')], faceOpts: { brows: true } });
 const kim = makeChar({ shirt: '#c94f9b', pants: '#333', top: 'cardigan', skin: '#f5d1b0', extras: [bob('#141414')], faceOpts: { brows: true } });

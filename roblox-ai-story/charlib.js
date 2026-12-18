@@ -137,17 +137,20 @@ function frontTex(base, kind) {
       for (let x = 0; x < 256; x += 40) { g.beginPath(); g.moveTo(x, 0); g.lineTo(x, 256); g.stroke(); g.beginPath(); g.moveTo(0, x); g.lineTo(256, x); g.stroke(); }
     }
     if (kind === 'bimo-hoodie') {
-      // kangaroo pocket
-      g.fillStyle = 'rgba(0,0,0,0.16)'; g.beginPath(); g.roundRect(46, 168, 164, 70, 16); g.fill();
-      g.strokeStyle = 'rgba(0,0,0,0.28)'; g.lineWidth = 4; g.stroke();
-      // drawstrings
-      g.strokeStyle = '#f4efe6'; g.lineWidth = 7; g.lineCap = 'round';
-      g.beginPath(); g.moveTo(104, 6); g.lineTo(100, 78); g.moveTo(152, 6); g.lineTo(156, 78); g.stroke();
-      g.fillStyle = '#f4efe6'; [100, 156].forEach(x => { g.beginPath(); g.arc(x, 82, 6, 0, 7); g.fill(); });
-      // chest emblem: white speech bubble with three dots ("..." = storyteller)
-      g.fillStyle = '#ffffff'; g.beginPath(); g.roundRect(84, 92, 88, 56, 18); g.fill();
-      g.beginPath(); g.moveTo(104, 144); g.lineTo(96, 164); g.lineTo(122, 146); g.fill();
-      g.fillStyle = '#ff6a2b'; [108, 128, 148].forEach(x => { g.beginPath(); g.arc(x, 120, 7, 0, 7); g.fill(); });
+      // v2: black tee peeking at the neck, small chest emblem, drawstrings, kangaroo pocket, ribbed hem
+      g.fillStyle = '#16171c'; g.beginPath(); g.moveTo(96, 0); g.lineTo(128, 34); g.lineTo(160, 0); g.fill();
+      g.strokeStyle = 'rgba(0,0,0,0.35)'; g.lineWidth = 5; g.beginPath(); g.moveTo(88, 0); g.quadraticCurveTo(128, 52, 168, 0); g.stroke();
+      g.strokeStyle = '#f4efe6'; g.lineWidth = 6; g.lineCap = 'round';
+      g.beginPath(); g.moveTo(106, 18); g.lineTo(102, 92); g.moveTo(150, 18); g.lineTo(154, 84); g.stroke();
+      g.fillStyle = '#d8d4cc'; [[102, 98], [154, 90]].forEach(([x, y]) => g.fillRect(x - 4, y - 6, 8, 12));
+      g.fillStyle = '#ffffff'; g.beginPath(); g.roundRect(176, 62, 40, 26, 9); g.fill();
+      g.beginPath(); g.moveTo(186, 86); g.lineTo(182, 96); g.lineTo(196, 87); g.fill();
+      g.fillStyle = '#ff6a2b'; [187, 196, 205].forEach(x => { g.beginPath(); g.arc(x, 75, 3.4, 0, 7); g.fill(); });
+      g.fillStyle = 'rgba(0,0,0,0.14)'; g.beginPath(); g.roundRect(50, 150, 156, 66, 14); g.fill();
+      g.strokeStyle = 'rgba(0,0,0,0.3)'; g.lineWidth = 3; g.stroke();
+      g.fillStyle = 'rgba(0,0,0,0.2)'; g.fillRect(0, 228, 256, 28);
+      g.strokeStyle = 'rgba(0,0,0,0.18)'; g.lineWidth = 2; for (let x = 4; x < 256; x += 8) { g.beginPath(); g.moveTo(x, 230); g.lineTo(x, 256); g.stroke(); }
+      g.strokeStyle = 'rgba(0,0,0,0.12)'; g.lineWidth = 3; [[70, 20, 60, 140], [186, 20, 196, 140]].forEach(([a, b, c, d]) => { g.beginPath(); g.moveTo(a, b); g.quadraticCurveTo((a + c) / 2 + 8, (b + d) / 2, c, d); g.stroke(); });
     }
     if (kind === 'pj') {
       g.fillStyle = 'rgba(255,255,255,0.55)'; for (let x = 8; x < 256; x += 40) g.fillRect(x, 0, 14, 256);
@@ -186,8 +189,8 @@ function makeChar(cfg) {
   [armL, armR].forEach(a => { const hnd = new THREE.Mesh(RB(0.92, 0.5, 0.92, 0.2), skinM); hnd.position.set(0, -1.85, 0); a.add(hnd); });
   const headPiv = new THREE.Group(); headPiv.position.set(0, 4, 0); body.add(headPiv);
   const faceMats = {};
-  for (const e of ['smile', 'neutral', 'sad', 'surprised', 'closed', 'worried', 'deadpan', 'smirk', 'embarrassed', 'determined', 'yawn']) faceMats[e] = new THREE.MeshStandardMaterial({ map: faceTex(e, { skin: cfg.skin, ...(cfg.faceOpts || {}) }), roughness: 0.6 });
-  faceMats['cry'] = new THREE.MeshStandardMaterial({ map: faceTex('sad', { skin: cfg.skin, ...(cfg.faceOpts || {}), tear: true }), roughness: 0.6 });
+  for (const e of ['smile', 'neutral', 'sad', 'surprised', 'closed', 'worried', 'deadpan', 'smirk', 'embarrassed', 'determined', 'yawn', ...(cfg.faceExtra || [])]) faceMats[e] = new THREE.MeshStandardMaterial({ map: (cfg.faceFn || faceTex)(e, { skin: cfg.skin, ...(cfg.faceOpts || {}) }), roughness: 0.6 });
+  faceMats['cry'] = new THREE.MeshStandardMaterial({ map: (cfg.faceFn || faceTex)('sad', { skin: cfg.skin, ...(cfg.faceOpts || {}), tear: true }), roughness: 0.6 });
   const headMats = [skinM, skinM, skinM, skinM, faceMats.smile, skinM];
   const head = new THREE.Mesh(RB(1.32, 1.3, 1.32, 0.38), headMats); head.position.set(0, 0.68, 0);
   headPiv.add(head);
