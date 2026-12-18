@@ -1,5 +1,7 @@
 # BIMO: maskot channel (character bible)
 
+> Usulan MC pengganti (18 Des 2026, belum dikunci): **Arka**, lihat `MC-ARKA.md` dan folder `mc-arka/`.
+
 Bimo muncul di **setiap video** sebagai narator dan tokoh utama ("aku"). Ceritanya, kotanya, aturan
 dunianya, dan pemain lainnya berganti setiap video, tapi **Bimo tidak pernah berubah**. Konsistensi inilah
 yang membuat penonton mengenali channel dalam satu detik, sama seperti tokoh berkostum tetap milik
