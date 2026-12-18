@@ -37,7 +37,7 @@ export function bimoFace(expr, opts = {}) {
 
     EX.forEach((x, i) => {
       const s = i ? 1 : -1;                         // outer corner side
-      const ew = 62, eh = 40 * open;
+      const ew = 62, eh = 44 * open;
       // brow: thick tapered wedge, outer end flicks down slightly
       g.fillStyle = C.hair; g.beginPath();
       g.moveTo(x - s * 40, ey - 62 + bi);           // inner top
@@ -57,7 +57,7 @@ export function bimoFace(expr, opts = {}) {
       eye.quadraticCurveTo(x, ey + eh * 1.3, x - s * ew, ey + 4);
       g.fillStyle = '#fbf7f2'; g.fill(eye);
       g.save(); g.clip(eye);
-      const ir = 31, ix = x - s * 2, iy = ey - 2;
+      const ir = 32, ix = x - s * 2, iy = ey - 2;
       const ig = g.createRadialGradient(ix, iy + 6, 4, ix, iy, ir);
       ig.addColorStop(0, '#8a5530'); ig.addColorStop(0.7, C.iris); ig.addColorStop(1, '#1a0d05');
       g.fillStyle = ig; g.beginPath(); g.arc(ix, iy, ir, 0, 7); g.fill();

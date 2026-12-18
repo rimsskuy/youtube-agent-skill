@@ -5,35 +5,37 @@ dunianya, dan pemain lainnya berganti setiap video, tapi **Bimo tidak pernah ber
 yang membuat penonton mengenali channel dalam satu detik, sama seperti tokoh berkostum tetap milik
 @synelite1 atau tokoh "Huss" milik @neyroblox23 (lihat `PLAYBOOK.md`).
 
-- Kode: `mascot.js` (`makeBimo()`, `BIMO`, `BIMO_POSES`), dibangun di atas `charlib.js`.
-- Lembar karakter: `node render-mascot.mjs mascot` → PNG tampak 360°, pose, 8 ekspresi, hero transparan.
-- Referensi gambar: folder `mascot/`.
+- Model 3D: dibangun di **Blender** oleh `build-bimo.py` → `mascot/bimo.glb` (dipakai semua video).
+- Kode: `mascot.js` (`await makeBimo()`, `BIMO`, `BIMO_POSES`, `bimoFace`). Ekspresi = decal wajah transparan yang diganti per shot.
+- Bangun ulang: `node render-faces.mjs && python3 build-bimo.py --render` (render Blender tampak 360° + close-up), lalu `node render-mascot.mjs` (pose + ekspresi three.js ke `mascot/three/`).
+- Referensi gambar: folder `mascot/` (render Blender) dan `mascot/three/` (pose/ekspresi).
 
 ## Identitas
 
 | | |
 |---|---|
 | Nama | **Bimo** (mudah diucapkan di Indonesia dan internasional) |
-| Umur | 12 tahun |
+| Umur | 15 tahun |
 | Peran | Narator "aku" di setiap cerita; si "...except me" di kota yang aneh |
 | Kepribadian | Tenang, datar (deadpan), penasaran, baik hati, diam-diam berani |
 | Kalimat khas | **"Totally normal."**, diucapkan datar setelah kekacauan, sekali per video |
-| Gestur khas | Menarik pinggiran topi ke bawah saat malu atau kacau (`BIMO_POSES.hatTug`) |
-| Wajah default | `deadpan`; ekspresi besar disimpan untuk twist dan klimaks |
+| Gestur khas | Menyibak poni dengan tangan kanan saat malu atau kacau (`BIMO_POSES.hairSwipe`) |
+| Wajah default | `cool` (senyum tipis percaya diri); ekspresi besar disimpan untuk twist dan klimaks |
 
-## Tampilan (TERKUNCI)
+## Tampilan v2 (TERKUNCI sejak 18 Des 2026)
 
 | Bagian | Detail | Warna |
 |---|---|---|
-| Topi | Bucket hat navy, pita oranye, pin putih dengan tiga titik oranye | #1d2742 / #ff6a2b |
-| Rambut | Coklat gelap, jumbai pendek di bawah topi, poni miring ke kanan | #2a1a10 |
-| Wajah | Kulit sawo matang hangat, bintik halus, alis tebal ekspresif | #e0a578 |
-| Hoodie | Oranye tomat besar, tali putih, lambang **gelembung bicara "…"** di dada, kantong depan, tudung tergulung di leher | #ff6a2b / #d9521c |
-| Celana | Cargo navy dengan kantong samping | #22304f |
-| Sepatu | Sneakers putih tebal dengan garis oranye | #f4f1ea |
+| Rambut | Messy-fluffy bervolume, banyak helaian tipis ujung tumpul; poni jatuh menyamping sampai di atas alis, sisi menutupi telinga, siluet bulat mengembang | coklat-hitam #1b110b |
+| Wajah | Kulit sawo matang hangat, rahang sedikit meruncing, mata almond besar (tidak sipit) dengan iris coklat dan dua kilau, alis tegas | #d99a6c / iris #4a2a14 |
+| Atasan | Sweatshirt crewneck abu tua polos, kerah dan manset rib, lambang kecil gelembung "…" senada di dada kiri | #3b3d44 |
+| Lapisan | Kaus panjang abu muda mengintip di bawah sweatshirt | #9e9a92 |
+| Celana | Cargo hitam dengan kantong samping dan manset di mata kaki | #1c1d22 |
+| Sepatu | Sneakers putih tebal, aksen abu di tumit dan ujung | #f2efe8 |
 
-Oranye tomat sengaja dipilih supaya Bimo tetap menonjol di semua preset cahaya: siang, senja, malam,
-dan horor bulan purnama.
+Tidak ada topi dan tidak ada warna mencolok. Rambut adalah ciri utamanya. Rambut terinspirasi gaya anime
+messy, tapi sengaja dibuat berbeda dari karakter anime terkenal: bukan putih/perak, mata coklat (bukan biru),
+dan bukan kerah tinggi hitam.
 
 ## Aturan pemakaian di cerita
 
@@ -42,29 +44,31 @@ dan horor bulan purnama.
    narator dan tokoh lain jadi pusat konflik.
 3. Hook tetap mengikuti PLAYBOOK; Bimo muncul di frame dalam 3 detik pertama.
 4. "Totally normal." dipakai sekali per video, tepat setelah momen paling kacau.
-5. Gestur tarik topi minimal sekali per video.
+5. Gestur menyibak poni minimal sekali per video.
 6. Pemeran pendukung berganti tiap episode, kecuali kalau user ingin tokoh berulang.
 
 ## Prompt konsisten untuk jalur video AI (Kling / Seedance / Veo)
 
 ```
-Bimo, a 12-year-old blocky Roblox-style boy, warm tan skin, light freckles, thick dark eyebrows,
-short dark-brown hair. Navy bucket hat with an orange band and a small white pin with three orange
-dots. Oversized tomato-orange hoodie (#ff6a2b) with white drawstrings, a white speech-bubble emblem
-with three dots on the chest, kangaroo pocket. Navy cargo pants, chunky white sneakers with an orange
-stripe. Calm, deadpan expression.
+Bimo, a 15-year-old blocky Roblox-style boy (R6 avatar), warm tan skin, slightly tapered jaw,
+large almond brown eyes with two catchlights, defined dark eyebrows, confident half-smile.
+Messy, fluffy, voluminous near-black-brown hair made of many thin soft locks, side-swept fringe
+falling just above the brows, sides covering the ears, rounded silhouette. Plain dark-heather-grey
+crewneck sweatshirt with ribbed collar and cuffs and a tiny tone-on-tone speech-bubble mark on the
+chest, light-grey longline tee peeking below the hem, black cargo pants, chunky white sneakers.
+No hat. Muted colours, no orange.
 ```
 
-Selalu sertakan gambar referensi `mascot/turn-front.png` dan `mascot/turn-34.png` sebagai image reference.
+Selalu sertakan gambar referensi `mascot/turn-front.png`, `mascot/turn-34.png` dan `mascot/face-cool.png` sebagai image reference.
 
 ## Pemakaian di renderer
 
 ```js
 import { makeBimo, BIMO_POSES } from './mascot.js';
 import { pose } from './charlib.js';
-const bimo = makeBimo(); scene.add(bimo);
-pose(bimo, { ...BIMO_POSES.hatTug });          // gestur khas
+const bimo = await makeBimo(); scene.add(bimo);   // memuat mascot/bimo.glb
+pose(bimo, { ...BIMO_POSES.hairSwipe });       // gestur khas
 pose(bimo, { walk: 1, phase: t * 14, face: 'determined' });
 ```
 
-Ekspresi tersedia: deadpan, smile, smirk, surprised, worried, sad, embarrassed, determined, closed, neutral, cry.
+Ekspresi tersedia: cool, deadpan, smile, smirk, surprised, worried, sad, embarrassed, determined, closed, neutral, yawn, cry.

@@ -13,9 +13,9 @@ FACES = os.path.join(OUT, 'faces')
 RENDER = '--render' in sys.argv
 
 COL = dict(
-    skin=(0.62, 0.32, 0.17), hair=(0.018, 0.011, 0.007),
+    skin=(0.62, 0.32, 0.17), hair=(0.022, 0.012, 0.007),
     top=(0.045, 0.048, 0.056),        # dark heather grey sweatshirt
-    topRib=(0.032, 0.034, 0.04), emblem=(0.075, 0.08, 0.09),
+    topRib=(0.032, 0.034, 0.04), emblem=(0.058, 0.062, 0.07),
     pants=(0.03, 0.032, 0.036), shoe=(0.86, 0.85, 0.82), sole=(0.95, 0.94, 0.9), shoeAcc=(0.35, 0.36, 0.38),
 )
 
@@ -67,10 +67,11 @@ def B(x, y, z): return Vector((x, -z, y))
 # ---------- materials ----------
 M = dict(
     skin=mat('skin', COL['skin'], 0.38, coat=0.15),
-    hair=mat('hair', COL['hair'], 0.42, coat=0.12, aniso=0.5),
+    hair=mat('hair', COL['hair'], 0.45, coat=0.15, sheen=0.15, aniso=0.5),
     top=mat('sweatshirt', COL['top'], 0.92, sheen=0.25, bump=0.25),
     rib=mat('rib', COL['topRib'], 0.9, bump=0.35, bump_scale=140),
     emblem=mat('emblem', COL['emblem'], 0.8),
+    tee=mat('tee', (0.62, 0.6, 0.56), 0.9, bump=0.2, bump_scale=120),
     pants=mat('cargo', COL['pants'], 0.88, bump=0.3, bump_scale=90),
     shoe=mat('shoe', COL['shoe'], 0.45), sole=mat('sole', COL['sole'], 0.6), shoeAcc=mat('shoeAccent', COL['shoeAcc'], 0.5),
 )
@@ -95,6 +96,7 @@ def leg(name, x):
 leg('legL', -0.5); leg('legR', 0.5)
 torso = rbox('torso', (2.0, 1.0, 2.0), B(0, 3, 0), M['top'], 0.16, body)
 rbox('hem', (2.04, 1.04, 0.26), B(0, -0.88, 0), M['rib'], 0.08, torso)
+rbox('teeHem', (1.98, 0.98, 0.22), B(0, -1.08, 0), M['tee'], 0.05, torso)  # longline tee peeking out
 # crew-neck collar: flat ring around the neck
 bpy.ops.mesh.primitive_torus_add(major_radius=0.42, minor_radius=0.09, location=(0, 0, 0))
 collar = bpy.context.object; collar.name = 'collar'; collar.scale = (1.05, 0.95, 0.7)
@@ -120,7 +122,9 @@ arm('armL', -1.5); arm('armR', 1.5)
 rbox('neck', (0.7, 0.7, 0.22), B(0, 4.02, 0), M['skin'], 0.05, body)
 
 headPiv = empty('headPiv', B(0, 4, 0), body)
-head = rbox('head', (1.32, 1.32, 1.3), B(0, 0.68, 0), M['skin'], 0.38, headPiv, seg=6)
+head = rbox('head', (1.32, 1.32, 1.34), B(0, 0.68, 0), M['skin'], 0.36, headPiv, seg=6)
+for v in head.data.vertices:  # jaw: taper the lower third a little
+    if v.co.z < -0.2: f = 1 - 0.09 * min(1, (-0.2 - v.co.z) / 0.47); v.co.x *= f; v.co.y = v.co.y * f if v.co.y > 0 else v.co.y * (1 - (1 - f) * 0.4)
 
 # face decal: transparent plane on the flat front of the head; three.js swaps its map per expression
 fm = bpy.data.materials.new('face'); fm.use_nodes = True
@@ -163,34 +167,46 @@ def lock(pts, width, twist=0.0):
 
 
 import random
-random.seed(7)
-# base cap that the locks grow out of
-cap = rbox('hairCap', (1.42, 1.4, 0.4), B(0, 0.7, -0.03), M['hair'], 0.18, hairPiv)
-rbox('hairBack', (1.42, 0.26, 0.8), B(0, 0.34, -0.6), M['hair'], 0.12, hairPiv)
+random.seed(11)
+# base volume the locks grow out of (rounded, a little wider than the head)
+rbox('hairCap', (1.5, 1.48, 0.5), B(0, 0.72, -0.03), M['hair'], 0.24, hairPiv)
+rbox('hairBack', (1.46, 0.3, 0.9), B(0, 0.3, -0.6), M['hair'], 0.14, hairPiv)
 for sx in (-1, 1):
-    rbox(f'hairSide{sx}', (0.07, 1.08, 0.5), B(sx * 0.685, 0.45, -0.08), M['hair'], 0.03, hairPiv)
+    rbox(f'hairSide{sx}', (0.1, 1.1, 0.75), B(sx * 0.68, 0.32, -0.08), M['hair'], 0.05, hairPiv)
 
-# top: rows of locks flowing forward, tips stay low -> messy textured crop, no spiky crown
-for r in range(5):
-    for i in range(6):
-        x = -0.55 + i * 0.22 + (r % 2) * 0.08 + random.uniform(-0.04, 0.04)
-        z0 = -0.62 + r * 0.2
-        ln = 0.5 + random.uniform(-0.06, 0.08)
-        up = 0.1 - r * 0.03
-        lock([(x, 0.8, z0), (x * 1.04, 0.9 + up, z0 + ln * 0.5), (x * 1.08 - 0.04, 0.84 + up, z0 + ln)], 0.16, random.uniform(-0.4, 0.4))
-# fringe: overlapping locks swept to one side, varied lengths, tips stop above the brows (brows at ~+0.17)
-for i, x in enumerate([-0.54, -0.36, -0.18, 0.0, 0.18, 0.36, 0.54]):
-    sweep = -0.1 - i * 0.025
-    tip = 0.34 + random.uniform(-0.04, 0.06) + (0.06 if i in (0, 6) else 0)
-    lock([(x, 0.9, 0.42), (x + sweep * 0.4, 0.78, 0.72), (x + sweep, tip, 0.74)], 0.15, random.uniform(-0.2, 0.2))
-# temples + over the ears
-for sx in (-1, 1):
-    for z in (0.32, 0.0, -0.32):
-        lock([(sx * 0.66, 0.84, z), (sx * 0.76, 0.6, z + 0.04), (sx * 0.72, 0.3, z + 0.06)], 0.13)
-# back: locks falling over the nape
-for i in range(6):
-    x = -0.55 + i * 0.22
-    lock([(x, 0.82, -0.6), (x, 0.55, -0.78), (x * 0.95, 0.1, -0.72)], 0.15)
+
+def edge(th, puff):
+    """point on the rounded-square head outline at azimuth th (0 = front), pushed out by puff."""
+    x, z = math.sin(th), math.cos(th)
+    k = (0.66 + puff) / max(abs(x), abs(z)) ** 0.85  # superellipse-ish: rounder than the box
+    return x * k * 0.95, z * k * 0.95
+
+
+def tip_y(th):
+    """fringe stops above the brows (~+0.17), sides cover the ears, back falls to the nape."""
+    f = abs(math.cos(th))
+    return (0.3 if math.cos(th) > 0 else -0.1) * f + 0.02 * (1 - f)
+
+
+# messy, fluffy layers: thin locks fanning from the crown, puffing out, tips blunt and random
+for layer, (n, w, puff, drop) in enumerate([(40, 0.12, 0.2, 1.0), (32, 0.14, 0.26, 0.55), (22, 0.13, 0.22, 0.25)]):
+    for i in range(n):
+        th = (i + random.uniform(-0.35, 0.35)) / n * 2 * math.pi
+        front = math.cos(th) > 0.55
+        ex, ez = edge(th, puff + random.uniform(-0.04, 0.05))
+        ty = 0.98 - (0.98 - tip_y(th)) * drop + random.uniform(-0.05, 0.05)
+        sweep = (-0.16 if front else 0.0) * drop                         # fringe swept to one side
+        cx, cz = math.sin(th) * 0.12, math.cos(th) * 0.12 - 0.08
+        pts = [(cx, 1.0, cz),
+               (ex * 0.8, 1.02 - 0.08 * drop, ez * 0.8),
+               (ex * 1.02 + sweep * 0.5, 0.86 - 0.25 * drop, ez * 1.02),
+               (ex * 0.96 + sweep, ty, ez * 0.97 + (0.04 if front else 0))]
+        lock(pts, w, random.uniform(-0.5, 0.5))
+# a few loose tufts on top for the messy silhouette
+for i in range(9):
+    th = random.uniform(0, 2 * math.pi); r = random.uniform(0.1, 0.4)
+    x, z = math.sin(th) * r, math.cos(th) * r - 0.05
+    lock([(x * 0.5, 0.98, z * 0.5), (x, 1.12, z), (x * 1.5, 1.08, z * 1.5 + 0.06)], 0.1, random.uniform(-1, 1))
 
 # convert locks to one mesh
 bpy.ops.object.select_all(action='DESELECT')
