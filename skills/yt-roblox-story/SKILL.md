@@ -9,6 +9,8 @@ description: >-
 
 # yt-roblox-story
 
+**Step 0, every time (owner's rule, 19 Dec 2026):** research is added by both regular Claude chat and Claude Duet (scheduled task "Riset terus video Roblox AI", 4x a day). Before using these files, run `git fetch origin` and merge into `claude/roblox-ai-story` any branch that adds Roblox research (`roblox-ai-story/riset/`, `RISET_*.md`, rule changes in PLAYBOOK/STYLE_GUIDE/QUALITY_SETTINGS/SKILL) and is not merged yet; also read the owner's memory note for the project. Measured numbers in `riset/` win over older visual impressions.
+
 **Newest research, read first (19 Dec 2026): `roblox-ai-story/riset/README.md`.** 33 YouTube videos
 (2.8–44M views) and 20 TikTok videos (4–113M) dissected line by line, plus measured motion, pitch and
 pauses. It holds four detailed guides that every new video must follow:
