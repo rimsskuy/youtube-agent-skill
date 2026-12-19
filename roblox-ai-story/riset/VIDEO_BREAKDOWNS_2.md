@@ -167,3 +167,14 @@ V35 aoPCsSYiQh8 | Blocko | 14M | 146.7s | 1080x1920 | "Brown 🤎" (flaw = super
 - 594 words 244 wpm, phrase 375; pauses: 1.44s after "Splash!" before "Nothing.", 0.6-0.75 around "Whoosh!" onomatopoeia; F0 med 212 Hz range 15.1 st; contours balanced.
 - 127 shots avg 1.15 med 1.12; motion p50 6.6, static 4%.
 - Blocko formula: 1-word title + emoji; mechanic with exact number/colour code; comic world with planted weakness; fair-play clue list that the audience can solve; teacher/adult line repeated verbatim as the key; onomatopoeia beats ("Whoosh!", "Splash!") with real pauses; warm family ending with comic button.
+
+## V36 — Blocko "Fastpoke" (22 jt)
+
+
+V36 wYHqkJD1Hx0 | Blocko | 22M (channel top with "Early Bird" 22M) | 170.5s | 1080x1920 | "Fastpoke ⚡"
+- Rule open 0-20s: "In this town, everybody is born with a speed dial on their belt, from one to ten" -> 4 rapid rule consequences (ice cream truck never escapes, moms set babies to 1, past a million = time travel, below zero = stuck) -> "Me? I was born with no stopper." (MC = the exception, at 20s)
+- Emotional anchor before conflict (27-41s): little sister Poppy, hand-holding rule ("if you let go up there, you get left behind"), daily ritual line "Come on, slowpoke" + MC turns himself DOWN to walk with her (plants the ending).
+- Antagonist = future self (dark, red lightning), recognised by a nickname twist "Fast poke." -> fight montage with escalating numbers counted aloud ("One, zero, minus one, minus ten, minus 100") = countdown device again (like V33 clock).
+- Sacrifice + reversal: sister holds the wrench as frost climbs; villain lets go when he sees her; reveal his Poppy was lost because he let go once; resolution = "turn down to her speed"; final line echoes the planted ritual "Come on, slowpoke." (bookend callback).
+- 689 words 243 wpm, phrase 400, 160 phrases; pauses 0.6-0.8s only at count/number beats (8 long gaps in 170s); F0 med 185 Hz range 15 st; contours fall 49 rise 31 (story told mostly as falling declaratives with rising questions).
+- 173 shots avg 0.99 med 0.89 max 2.5; motion p50 7.9 p90 20; static 1%; lum 111.6 sat .49 (bright daytime, moderate sat).
