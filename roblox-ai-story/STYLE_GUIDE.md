@@ -81,7 +81,7 @@ Proporsi avatar Roblox klasik (R6):
 - Wajah berupa decal: mata oval hitam dengan titik putih, mulut garis. Ekspresi: smile, neutral, sad, cry, surprised, worried, closed.
 - Baju bertekstur (canvas texture): hoodie dengan saku kangguru, tali, dan badge; jeans dengan jahitan oranye dan lutut pudar; cardigan; jubah dengan sabuk tali; kemeja kotak-kotak.
 - Wajib ada sepatu dan sol putih. Rambut berupa beberapa rounded box (poni, sisi, belakang). Aksesori: tas, kacamata, topi jerami, lentera.
-- Pengecualian: maskot BIMO memakai model Blender `mascot/bimo.glb` (rambut helaian kurva, lihat `MASCOT.md`), bukan `makeChar`.
+- Pengecualian: MC **ARKA** memakai model Blender `mc-arka/arka.glb` lewat `makeArka()` (rambut anime dua warna, 26 decal wajah, lihat `MASCOT.md`), bukan `makeChar`. Bimo (`mascot/bimo.glb`) hanya untuk episode lama.
 
 ## 3. Lingkungan
 

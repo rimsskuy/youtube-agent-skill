@@ -1,5 +1,5 @@
 // BIMO v2: the channel mascot. Appears in every video as the narrator ("except me").
-// Look is locked: change the story around him, never his look. See MASCOT.md.
+// Look is locked: change the story around him, never his look. See MASCOT-BIMO.md (archived; the channel MC is now Arka, MASCOT.md).
 import * as THREE from 'three';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { canvasTex } from './charlib.js';

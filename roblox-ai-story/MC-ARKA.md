@@ -1,6 +1,6 @@
-# ARKA: usulan MC baru (pengganti Bimo, belum dikunci)
+# ARKA: riset dan desain MC channel
 
-Status: **usulan, 18 Des 2026**. Bimo (`MASCOT.md`) tetap MC resmi sampai pemilik channel memutuskan.
+Status: **terkunci sebagai MC channel sejak 19 Des 2026** (character bible: `MASCOT.md`; Bimo diarsip di `MASCOT-BIMO.md`).
 File: `mc-arka/` (model Blender `build-arka.py` → `arka.glb`, wajah `make-faces.py` → `faces/`, loader `arka.js`).
 Render sampel penuh (PNG): `/mnt/project-files/roblox-videos/mc-baru/`. Salinan JPG ringkas untuk referensi: `mc-arka/ref/`.
 
