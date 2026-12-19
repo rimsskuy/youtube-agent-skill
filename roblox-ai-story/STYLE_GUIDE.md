@@ -7,6 +7,8 @@ Disusun dari video referensi milik pemilik repo dan riset format Roblox story ya
 
 ## 0. Wajib baca: `QUALITY_SETTINGS.md` (riset Des 2026, tampilan default)
 
+**Juga wajib: `RISET_ANIMASI_HD.md`** (19 Des 2026, 20 video 1M–17,5M): aturan animasi manusiawi (napas idle, pose-ke-pose dengan antisipasi + overshoot, overlap, kedip), cahaya siang netral tanpa tint oranye global, close-up wajah ≤15%, prop padat + bevel, rantai 5–8 contoh di hook. Untuk animasi, framing, cahaya dan bentuk model, file itu yang menang.
+
 Sebelum menulis naskah atau menyentuh scene, baca **`QUALITY_SETTINGS.md`** di folder ini. File itu adalah
 tampilan default untuk setiap video baru (riset 351 Shorts 1 juta+ view, 18 Desember 2026):
 

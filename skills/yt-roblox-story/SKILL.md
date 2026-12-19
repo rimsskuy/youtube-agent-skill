@@ -9,7 +9,7 @@ description: >-
 
 # yt-roblox-story
 
-**Required reading, and the default look for every new video:** `roblox-ai-story/QUALITY_SETTINGS.md`
+**Required reading, and the default look for every new video:** `roblox-ai-story/RISET_ANIMASI_HD.md` (wins on animation, framing, lighting, model shape: idle breathing + blinks, pose-to-pose with anticipation/overshoot/overlap, neutral daylight with no global orange tint, face close-ups at most 15%, dense bevelled props, hook with 5-8 visual examples + narrator promise + emotional stake) and `roblox-ai-story/QUALITY_SETTINGS.md`
 (Dec 2026 research, 351 Shorts with 1M+ views): 4K60 master (2160x3840), three lighting looks
 (`cerah`, `hangat`, `malam`), a big face on screen within the first second, Montserrat 900 captions,
 voice pitch `asetrate=48000*1.12` then `atempo=1.07`, and the 7-step story formula. Where it differs from
