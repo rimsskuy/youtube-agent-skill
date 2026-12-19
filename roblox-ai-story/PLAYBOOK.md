@@ -147,6 +147,171 @@ Pengecualian: gaya punchline komedi/aksi (175–210 wpm, jeda ~1 dtk tepat setel
 
 Suara: tanyakan sumbernya ke user setiap kali (ElevenLabs / Google AI Studio Zeno-Puck-Elio-Iapetus / OpenMontage).
 
+## 8. Formula FYP lintas platform (riset berkelanjutan 19 Des 2026, wajib)
+
+Sumber: 11 video YouTube baru (C1–C11, 918 rb–13,6 jt), 11 TikTok baru (CT1–CT11, 1,4–15,3 jt),
+24 Reels Instagram (2 dibedah penuh, CI1–CI2, 9,6–10,8 jt). Bedah per detik dan transkrip lengkap:
+`riset/continuous/2026-12-19-batch1-8-video-baru.md`, `riset/continuous/2026-12-19-batch2-tiktok-instagram.md`,
+`riset/continuous/transkrip/`. Aturan di bawah ini ditulis lengkap; ikuti semuanya, bukan sebagian.
+
+### 8.1 Distribusi: satu video, tiga platform, selalu
+1. **Setiap video diunggah native ke YouTube Shorts, TikTok, dan Instagram Reels**, masing-masing dari
+   file bersih 4K60 tanpa watermark aplikasi lain. Bukti: video yang sama ("the color of your eyes
+   determines your power") dapat 1,4 jt di TikTok (@roculstudios) dan 10,77 jt di Instagram (@oddbloxx1),
+   7,7× lipat. "Dragons Hatch With a Rarity" 3,5 jt di YouTube, 187 rb di Instagram lewat akun lain.
+2. **Jangan menilai ide gagal dari satu platform.** Tunggu ketiganya.
+3. Judul/caption = **kalimat aturan apa adanya + satu emoji** ("In This World, Your Eye Color Decides Your
+   Power", "In this world, your number can kill you 🔢"). Tanpa tagar panjang; 2–5 tagar cukup
+   (#roblox #robloxstory #inthisworld / #inthistown).
+4. **Caption TikTok boleh berisi pertanyaan ke penonton yang memakai detail cerita** ("If your kid's face
+   was on every pole in town, could you really just finish your coffee? (The Posters, Part 1)") = dorong komentar.
+5. **Kecepatan unggah > kesempurnaan**: ide bagus ditiru akun lain dalam 1 hari (CT9 tiruan TT1 sehari
+   kemudian dapat 13,8 jt; oddbloxx1 mengunggah ulang video roculstudios). Kalau satu video kita naik,
+   buat **sekuel dalam 1–3 hari** (talesbyyoshi: "everyone has to dance" 13,8 jt → sekuel "the monster
+   dances first" 10,8 jt).
+6. Ritme kreator yang tumbuh cepat: 1–3 unggahan per hari di tiga platform; setiap minggu ambil 3 video
+   teratas dan buat variasi dengan kerangka yang sama (Postiz).
+7. Monetisasi: **TikTok Creator Rewards hanya membayar video asli > 1 menit** → versi cerita harus > 60 dtk;
+   YouTube Shorts butuh YPP dan menolak konten massal/berulang (tiap video naskah baru); Instagram Reels tidak
+   membayar per view (pakai untuk jangkauan dan pengikut).
+8. Jangan menampilkan logo/nama Roblox di layar atau thumbnail, jangan memakai avatar/item katalog yang
+   dikenali; MC kita (Arka) adalah karakter asli, jadi aman. Label AI: YouTube tidak wajib untuk animasi
+   yang jelas kartun; TikTok menyarankan label untuk konten AI penuh → nyalakan label AI di TikTok.
+
+### 8.2 Tiga format panjang yang semuanya terbukti (pilih per video)
+| Format | Durasi | Contoh | Kapan dipakai |
+|---|---|---|---|
+| Mikro | 7–15 dtk | Ryex "BREATHING is dangerous" 7 dtk, 1,1 jt | Di sela video panjang; 1 aturan + tangga tiga "X? Gone." + kalimat terpotong agar loop |
+| Pendek | 39–56 dtk | Mirrors 51 dtk 9,7 jt; Staring 40 dtk 7,2 jt; Forget at 12 49 dtk 1,5 jt; Everything costs a dance 56 dtk 8,9 jt | Satu twist arti, satu lelucon, atau akhir menggantung |
+| Cerita | 100–177 dtk | Fire World 171 dtk 13,6 jt; Footprints 137 dtk 12 jt; Posters 174 dtk 11,4 jt | Dunia + tanam-bayar + twist; satu-satunya yang dibayar TikTok (> 60 dtk) |
+
+Mayoritas jutaan view tetap 120–177 dtk. Mulai seri baru dengan format cerita; pakai pendek/mikro untuk menguji aturan baru.
+
+### 8.3 Dua gaya tempo narasi (pilih satu per video, jangan dicampur)
+- **Gaya cepat** (drama, misteri, horor, emosional): **270–295 wpm**, jeda antar kata p50 ~0,2 dtk,
+  maksimal 3 jeda ≥ 0,9 dtk, hanya setelah angka kejutan ("14,212" → 1,6 dtk), lelucon ("owes me $5." →
+  1,0 dtk), atau waktu tegang ("At 11:55," → 1,0 dtk). Contoh: Fire World 283 wpm tanpa satu pun jeda panjang;
+  Streets Move 293 wpm.
+- **Gaya punchline** (komedi, aksi, MC terlalu kuat): **175–210 wpm**, 5–11 jeda ~0,9–1,9 dtk **tepat setelah**
+  onomatope ("Boom!", "Crash!", "Crack!", "Whoosh!" sebagai kalimat sendiri), kalimat lucu ("That's adorable.",
+  "The bottle didn't make it."), atau pengungkapan ("Celestial.", "mythical rarity"). Dibacakan datar dan santai
+  (understatement), bukan heboh. Contoh: Dragon Rarity 177 wpm 8 jeda; Monster 209 wpm 11 jeda; Number 183 wpm.
+- Meme "In this town" komedi pendek (15–30 dtk): suara muda, datar, energi rendah, satu ketukan hening setelah
+  tiap baris (panduan tren Clippie).
+
+### 8.4 Hook dan detik pertama
+1. Kalimat pertama = aturan dunia, selesai ≤ 3,5 dtk. Pembuka boleh "In this world", "In my world",
+   "In this city", "In this town", "On this team" (semua jutaan).
+2. **Pengecualian MC dalam 1–2 kalimat berikutnya**, total hook ≤ 4,3 dtk ("I walked out, and the fire didn't.").
+3. **Atau aturan dibuka sepotong-sepotong** dengan taruhan naik tiap kalimat ("the monster dances first. Then it
+   points at something. If it doesn't like your dance, it eats you. First.").
+4. **Implikasi gelap di akhir aturan** ("if your phone never rings, everyone knows what it means. You didn't live
+   that long.").
+5. **Frame 0 sudah bergerak dan menunjukkan taruhan terbesar dari akhir cerita tanpa membocorkan** (tangan
+   berjubah menempel poster "MISSING OWEN, 15"; monster raksasa di tengah kota; raksasa emas di samping tiap
+   warga; anak melangkah ke api dengan motion blur). Tempat klimaks boleh diperlihatkan di detik pertama
+   (menara jam di Streets Move).
+6. Video lucu boleh dibuka dengan contoh tokoh lain sebelum MC (kakek-nenek saling menatap di Staring).
+
+### 8.5 Membangun dunia (10–35 dtk)
+1. **Tangga kelangkaan game**: 4–5 tingkat dengan warna ("Gray is common, blue is rare, purple is epic, gold is
+   legendary, red is mythic"), MC tidak tercatat/nol/"three question marks"/perban, di akhir ternyata tingkat
+   di luar daftar ("Blue isn't even on the list.", "mythical rarity", "Celestial", angka "went around").
+2. **Legenda warna = identitas** (jejak kaki biru manusia, hijau hewan, putih arwah, "one color everyone is
+   terrified of. Red."; mata merah api, hijau menyembuhkan, ungu telekinesis, emas melihat masa depan).
+3. **Daftar golongan**: tiap golongan = warna + ciri tubuh + peran sosial (ember bertani, salamander pandai besi,
+   phoenix penjaga, naga memerintah "once in a hundred years").
+4. **Tangga contoh tiga langkah** dengan pola sama, yang ketiga absurd ("parents came in to look for the kids.
+   Then the police came in to look for the parents. Then a pizza guy."; "scared of spiders → giant spider;
+   heights → floating cliff; losing money → a giant wallet with teeth").
+5. **Akibat konkret yang bisa digambar** ("Mailmen carry compasses", "Pizza takes 3 days to arrive", "The
+   furniture store only sells chairs at night", "The third graders have beards").
+6. **Angka spesifik** (14.212 hari, 212 kali, 40 tahun, $100, 7 menit, 1987) dan jeda setelah angka paling kejutan.
+7. **Aturan keras yang ditanam untuk klimaks** ("the fire gives once. Walk in twice, and it takes back what it gave.";
+   "Houses with the lights off get picked first."; "too narrow for big dragons").
+8. **Aturan kedua (taruhan sebenarnya) boleh dibuka belakangan**, di 30–35% ("If you still remember, you leave
+   with them, and nobody comes back.").
+9. **Deskripsi visual tokoh/monster di narasi = spesifikasi model 3D** ("three times my size with a white face,
+   black eyes, and a smile that goes from ear to ear. Her arms are so long they drag on the floor"; "12 feet tall,
+   long black arms, no face… carries an empty pink backpack").
+
+### 8.6 Tanam dan bayar (minimal 2, target 4)
+1. **Tanam disembunyikan di tengah daftar 3 benda** (bel sepeda di antara yo-yo dan bantal kentut).
+2. **Kalimat tanam dibalik perannya** ("Follow these, kiddo" → "Follow me").
+3. **Frasa tanam dibayar harfiah** ("Not if the sky falls" → "the sky really did fall").
+4. **Lelucon awal dibayar di klimaks** ("It sat on the house" → "sat on another one like Ben's rock giant").
+5. **Kalimat ulang lucu dari tokoh** ("You'll get it back when school's over." ×2; "Nicest man in school… Very fast.").
+6. **Dua tanam digabung menjadi rencana MC** (aturan lampu mati + suara yang menidurkan → seluruh kota tertidur).
+7. **Kelemahan MC jadi senjata** (api padam di sekitar MC → api naga padam; perban → mata di luar daftar).
+8. **Epilog bayar semua tanam satu kalimat masing-masing** ("The third graders shaved. Nobody has made a sloppy Joe
+   since… The pizza was cold. Dad finally passed fourth grade. I helped with the spelling. And dad didn't make it
+   up. Saturday is real.").
+
+### 8.7 Titik balik, twist, dan tokoh
+1. Titik balik di **31–37%** (Fire World 34%, Streets Move 34%, Fear Monster 31%, School Bell 37%); twist di 55–60%
+   atau kalimat terakhir.
+2. **Orang terdekat sebagai pelaku/rahasia** adalah twist horor/misteri paling sering di jutaan view: ibu yang
+   menempel poster ("She didn't even look surprised."), orang tua yang ternyata monster ("Sweetheart, you weren't
+   supposed to see this."), kakak yang memakai satu-satunya teleponnya ("It was never my voice, it was hers."),
+   adik yang "kembali" bukan satu-satunya. Petunjuk ditanam lewat kontras perilaku (ibu yang biasanya cuek tiba-tiba
+   memasang gembok di jendela anak dari luar; pelukan yang tidak dibalas).
+3. **Monster salah paham** (monster ketakutan menyelamatkan dari plafon runtuh) + **twist kedua** di akhir.
+4. **Twist celah aturan** ("It never says which bell.").
+5. **Twist loop** yang membuat penonton menonton ulang ("and then, I remembered: her phone never rang.").
+6. **Sekutu tersembunyi** ("I've been pretending for 60 years. I'll teach you.").
+7. **Penjahat dengan alasan pribadi** (kapten yang mengunci roh adiknya sendiri) atau **penjahat lucu yang kalah ironis**
+   (wali kota yang tidak tidur 40 tahun akhirnya tertidur di siaran langsung; naga jadi ember "same as his father").
+8. **MC terlalu kuat dengan komentar datar** ("I moved it about 2 kilometers.", "Great software, by the way.",
+   "The top found out last.").
+9. **Narator menjawab pertanyaan penonton** sebelum mereka bertanya ("Yes, I can see through them. No, I don't know how.").
+10. **Pakai ulang kerangka hit sendiri** (Fire World = Death World beat demi beat, 13,6 jt dalam 3 hari).
+11. **Cerita ulang film/serial terkenal** dengan nama, tokoh, dan dialog baru (24 people enter an arena = Hunger
+    Games, 3,4 jt) dibagi Part 1/2/3.
+
+### 8.8 Penutup
+1. **Bookend**: kalimat pembuka diparafrasekan di akhir dengan arti baru ("In this town, the monster dances first.
+   Tonight, my sister dances second."; panah kapur "This time it was pointing inside.").
+2. **Kalimat identitas** ("I'm not wet. I'm tide.").
+3. **Callback lelucon** sebagai kalimat terakhir ("I woke up in the bus garage."; "You don't have enough digits.").
+4. **Twist kalimat terakhir** ("So now I live in the doghouse.").
+5. **Part 1 berhenti di puncak** (hitung mundur "Two. One. Zero.", pengungkapan pelaku, "To be continued."), tanam
+   yang belum dibayar disimpan untuk Part 2 (flare merah).
+6. **CTA bertema** (pertanyaan memakai istilah dunia: "What rarity would your dragon be? Tell me in the comments.";
+   pilihan dua: "Would you run away with a spirit like Mara or let them lock her away?"; ancaman lucu: "Like and
+   subscribe, or it stops smiling."). Video < 60 dtk biasanya tanpa CTA.
+7. **Seri harian interaktif** (Instagram framethesis "Day 1 of 30… COMEDY or BASKETBALL? Day 2 does whatever wins 👇",
+   2,1 jt).
+
+### 8.9 Lagu, meme suara, dan share
+1. Video dengan **lagu/meme suara tren sebagai mekanik dunia** (menari untuk membayar, "huss" sebagai sumber daya,
+   monster meniru tarian) mendapat **share rate 3,5–8%**; cerita murni 0,35–1,3%. Share = sinyal FYP terkuat.
+2. Format "narasi + jeda tarian": narasi hanya ~40% durasi, sisanya montase aksi lucu dengan lagu tren (Everything costs
+   a dance, like rate 21%).
+3. Untuk kanal kita: rencanakan campuran mingguan, **video meme/lagu pendek** (pengikut baru, share) dan **video cerita
+   > 60 dtk** (retensi, simpan, bayaran TikTok).
+4. Lirik dan meme harus yang sedang naik minggu itu; cek halaman tren TikTok sebelum menulis. Di YouTube dan Reels,
+   video cerita teratas memakai narasi sendiri ("Original audio"), bukan lagu.
+
+### 8.10 Visual dan caption (tambahan, lengkapi STYLE_GUIDE)
+1. **Teks di dalam dunia** di banyak shot: spanduk judul ("THE MONSTER DANCES FIRST"), baliho, rambu ("NO SLEEPING"),
+   papan angka ("DAYS AWAKE 14,610"), poster ("MISSING"), papan pintu ("MIA"), balon angka umur ("13", "33"),
+   papan kelas ("EYE POWERS"), roda infografis distrik.
+2. **Prop per kalimat**: setiap kata benda konkret yang diucapkan terlihat di shot yang sama (lilin, jam 11:59,
+   kotak hadiah, angka HUD di atas kepala, telepon putar merah).
+3. **Lingkaran panggung bercahaya** di lantai untuk "aksi yang diwajibkan aturan" (menari di kasir, menari di depan monster).
+4. **Satu warna dominan + satu warna bahaya** (malam biru + jejak merah; kota biru + mata emas).
+5. **Grade berubah total saat pengungkapan** (oranye api → biru laut; biru dingin saat waktu berhenti).
+6. Caption: 1–3 kata, putih tebal dengan garis/bayangan, **kata kunci berwarna**; lebih kuat lagi kalau **warna kata
+   kunci = warna benda yang disebut** ("GREEN" hijau, "EYES" oranye); onomatope HURUF BESAR; posisi 50–78% tinggi frame
+   (satu kreator di 15% atas). Kata kunci yang sering diwarnai: nama tokoh, angka, kata benda kunci, "except me".
+7. Kualitas unggah 4K bukan syarat mutlak (banyak 1080p/720p 3:4 tembus 10 jt) dan kursor mouse terlihat di 8/8 video
+   YouTube batch 1; **naskah, tempo, dan gerak menentukan**. Kita tetap render 4K60 (aturan pemilik kanal).
+
+### 8.11 Konten yang dihindari meski laku
+- Sindiran dewasa dengan narator anak yang naif (CT10 15,3 jt, Staring 7,2 jt): ambil strukturnya saja.
+- Kata kasar. Kekerasan berdarah (pakai "Gulp!", "folded it like a napkin", "turned into gravel").
+- Menyalin naskah atau aset kreator lain kalimat demi kalimat; ambil kerangka beat, tulis semua kalimat baru.
+
 ## Sumber dan keterbatasan
 
 Diukur langsung pada 6 Desember 2026 dari halaman TikTok (transkrip + deteksi potongan per 0,2–0,25 dtk) dan

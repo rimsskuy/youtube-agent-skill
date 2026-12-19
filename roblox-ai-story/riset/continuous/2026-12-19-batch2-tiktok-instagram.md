@@ -183,3 +183,41 @@ Sekuel dari CT9 (akun sama). Format "monster menari, pilih korban".
 10. **Cerita ulang film/serial terkenal** dengan pembuka "In this world" (CT4 Hunger Games) laku 3,4 jt; aman kalau nama, tokoh, dan dialog diganti.
 11. **Promosi di tengah video** (CT4 detik 90,6) dan link kursus di caption dipakai kreator besar; untuk kanal kita, CTA di tengah bisa diganti ajakan follow untuk Part 2.
 12. **Tiruan dan pengulangan merajalela** (CT9 tiruan TT1, oddbloxx1 = roculstudios, whodatkabby = WikoTales). Ide bagus disalin dalam 1 hari, jadi kecepatan mengunggah dan seri lanjutan (CT1 sekuel CT9) lebih penting dari menunggu sempurna.
+
+---
+
+## Tambahan batch 2 (11.00–11.20 WIB): CT10, CT11, C9, C10, C11
+
+### CT10 — synelite1, "Every night our parents send us outside 🌙" (TikTok 15,3 jt, 25,5 rb komentar = tertinggi di data kita)
+- Struktur: aturan ("parents send their kids outside every single night") → detail lucu konkret (bayi didorong keluar dalam kereta, Tommy tidur di perosotan, "Our dog goes out by himself. He has seen enough.") → meme suara huss → bukti berulang (ulang tahun ayah, Valentine sepanjang akhir pekan, "every fall, half the kids on our street get a new baby brother") → **daftar teori anak-anak** (permen, film horor, game) → jawaban orang tua yang mengelak → rapat di perosotan → rencana kelompok → hitung mundur walkie-talkie "3. 2, 1." → terpotong tepat saat pintu dibuka.
+- **Peringatan:** leluconnya bergantung pada sindiran dewasa dengan narator anak yang naif. Tidak boleh untuk kanal kita. Yang boleh diambil: narator naif + daftar teori lucu (penonton menulis teori sendiri di komentar → komentar tertinggi) + hitung mundur + akhir terpotong sebelum pengungkapan.
+
+### CT11 — elii.rbl, "In this town nobody can sleep 😨" (TikTok 8,9 jt, 163 dtk)
+- Penjahat lucu: wali kota yang "hasn't slept in 40 years and he's proud of it"; aturan berlapis yang konkret (kasur ilegal, toko mebel hanya jual kursi, polisi menyorot jendela, denda $100 kalau mata tertutup, siaran langsung tengah malam "Wake Check" yang tidak bisa dimatikan, **"Houses with the lights off get picked first"** = tanam teknis).
+- Taruhan: adik Ava 6 tahun menangis tiap malam, janji MC.
+- Tanam misteri: "Random Kid" di bus yang tidak pernah bicara → suaranya menidurkan semua orang.
+- **Rencana MC menggabungkan dua tanam** (aturan lampu mati + suara yang menidurkan) → seluruh kota tertidur lewat siaran wali kota sendiri → hukuman ironis jadi hadiah (wali kota tidur pertama kali dalam 40 tahun) → aturan dibalik ("Now the Wake Check is the Sleep Check") → callback lelucon kalimat terakhir ("He opened his mouth to answer and I woke up in the bus garage.").
+- Visual: avatar Roblox asli, watermark nama akun besar di tengah, **papan teks di dalam dunia di hampir setiap shot** (rambu "NO SLEEPING", baliho kampanye "SLEEP IS A WASTE OF TIME / RE-ELECT THE MAYOR", papan "DAYS AWAKE 14,610", toko "CHAIRS", studio TV "WAKE CHECK"), caption 1 kata HURUF BESAR putih/kuning.
+
+### C9 — "In This Town, You Forget Everything When You Turn 12" (YouTube 1,5 jt dalam 11 hari, 49 dtk)
+- 262 wpm; hanya 2 jeda panjang: setelah lelucon "that man owes me $5." (0,96 dtk) dan setelah waktu tegang "At 11:55," (1,04 dtk).
+- Aturan kedua (taruhan) baru dibuka di 35%: "If you still remember, you leave with them, and nobody comes back."
+- Tanam fisik (nama anjing ditulis di lengan) → MC berpura-pura tidak mengenal anjingnya sendiri ("Sir, whose dog is this?… Sorry, Biscuit.") → lengan hampir ketahuan → **twist sekutu tersembunyi**: nenek juga ingat, "You blink too much. I've been pretending for 60 years. I'll teach you."
+- Gerak: inShot p50 5,7, still 3%, median shot 1,27 dtk.
+- Pelajaran: dalam 49 detik muat aturan + tanam + callback lelucon + twist; tidak perlu dunia rumit.
+
+### C10 — Plotlight, "In This Town, School Ends When The Bell Rings 🔔" (YouTube 1,6 jt, 147 dtk)
+**Naskah tanam-bayar paling padat yang pernah kita bedah: 4 tanam, semua dibayar satu per satu di epilog.**
+- 258 wpm, jeda panjang hanya setelah angka "14,212" (1,6 dtk) dan "213." (0,9 dtk).
+- Dunia: bel tidak berbunyi sejak 1987, semua terjebak di sekolah; tangga 3 langkah absurd ("The parents came in to look for the kids. Then the police came in to look for the parents. Then a pizza guy."); angka konkret (Sloppy Joe 14.212 hari, ke kantor kepala sekolah 212 kali); ayah MC duduk di belakangnya di kelas 4 dengan kumis dan "still copies my spelling".
+- Tanam: (1) sepeda pengantar pizza di dekat gym, (2) ejaan ayah, (3) "a thing called Saturday. I'm pretty sure he made it up.", (4) bel kecil sepeda disembunyikan di **tengah daftar 3 benda** di laci kepala sekolah (yo-yo, bantal kentut, bel) supaya penonton tidak sadar.
+- Kalimat ulang lucu: "You'll get it back when school's over." (diucapkan kepala sekolah dua kali) dan "Nicest man in school… Very fast."
+- Tangga usaha gagal, tiap usaha 1–3 kalimat + lelucon penolakan ("Locked. The sign said opens after school." / "That's a buzzer. Doesn't count. They tried that in 1991." / "He's 51. He said he'd think about it after school.").
+- Twist celah aturan di 57%: "school isn't over until the bell rings. It never says which bell."
+- Klimaks fisik dengan rintangan cepat (ban kempis, satu tangan, ransel ditarik) → "Ding." kecil → "clunk" semua pintu terbuka → sinar matahari.
+- **Epilog bayar semua tanam, satu kalimat masing-masing**: bel tiap jam 3, murid kelas 3 bercukur, tidak ada Sloppy Joe lagi, kepala sekolah mengembalikan isi laci "It took him all night", pizza akhirnya diantar "The pizza was cold", ayah lulus kelas 4 "I helped with the spelling", kalimat terakhir "And dad didn't make it up. Saturday is real."
+- Gerak: inShot p50 4,0, still 1%, median shot 1,1 dtk.
+
+### C11 — Ryex, "In This Town, BREATHING is dangerous...😭" (YouTube 1,1 jt, **7 detik**)
+- Short mikro: "In this town, if you breathe, you disappear. My teacher? Gone. The mailman? Gone. My dog? Gone. Even I'm gone. So, my whole town is" → terpotong → video berulang.
+- Rumus: satu aturan + tangga tiga "X? Gone." + kalimat yang terpotong agar loop. Kreator besar (Ryex, 5–16 jt per video) memakai format ini di antara video panjang.

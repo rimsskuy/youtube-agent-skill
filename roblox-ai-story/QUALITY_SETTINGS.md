@@ -18,6 +18,12 @@ Detail di `riset/README.md` dan empat panduan di folder `riset/`.
 - Model: badan blocky dengan sudut dibulatkan (bevel 4–8%), baju bertekstur, siluet khas,
   set padat "per tempat".
 
+## Riset berkelanjutan 19 Des 2026 (YouTube + TikTok + Instagram)
+Aturan lengkap di `PLAYBOOK.md` §8: unggah native ke tiga platform; pilih format (mikro/pendek/cerita > 60 dtk);
+pilih satu gaya narasi (cepat 270–295 wpm atau punchline 175–210 wpm); frame 0 bergerak dan memperlihatkan taruhan
+dari akhir cerita; teks di dalam dunia; prop per kalimat; warna kata kunci caption = warna benda yang disebut.
+Gerak video baru yang diukur: inShot p50 2,8–10,0 (median ~6), still 0–3% → target QC ≥ 6 dan ≤ 12% tetap berlaku.
+
 ## Kualitas unggahan
 - Master unggah 4K 60fps (2160x3840). 38 dari 50 video teratas 4K60; median 4,7 jt vs 2,4 jt untuk 720p.
 - Render asli 4K kalau mesin kuat, kalau tidak upscale frame 1080 dengan lanczos.

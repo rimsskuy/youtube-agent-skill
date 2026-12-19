@@ -159,6 +159,43 @@ hari + bukti bahaya pada orang lain · 70–85% klimaks memakai tanaman · 85–
 - **@unemployedsteve** (TikTok, 4–8 jt): dunia cuaca per jalan, judul TikTok berupa
   pertanyaan untuk penonton.
 
+## 10a. Tambahan riset berkelanjutan batch 2 (C9–C11, CT1–CT11, CI1–CI2)
+
+**Tanam dan bayar baru:**
+- **Tanam di tengah daftar tiga benda** (C10): "A yo-yo, a whoopee cushion, the little bell off the pizza guy's bike."
+  Penonton tidak sadar bel itu kunci cerita sampai 57%.
+- **Frasa dibayar harfiah** (CT5/CI2): "Never take them off. Not if the sky falls." → "Then one evening, the sky really did fall."
+- **Kalimat ulang dari tokoh pendukung** (C10): "You'll get it back when school's over." (×2), "Nicest man in school… Very fast."
+- **Dua tanam jadi satu rencana** (CT11): "Houses with the lights off get picked first" + suara yang menidurkan → rencana
+  MC membuat seluruh kota tertidur lewat siaran penjahat sendiri.
+- **Tanam fisik yang hampir membocorkan** (C9): nama anjing ditulis di lengan → lengan hampir terlihat oleh penjaga.
+- **Epilog bayar semua tanam satu kalimat masing-masing** (C10), kalimat terakhir membayar tanam yang paling hangat
+  ("And dad didn't make it up. Saturday is real.").
+
+**Twist baru:**
+- **Orang terdekat sebagai pelaku/rahasia** (CT7, CT8, CI1, CT2). Tanam petunjuk lewat kontras perilaku ("My mom leaves
+  her keys in the car. She leaves the garage open all winter." lalu memasang gembok di jendela anak dari luar; "She let me,
+  but her arms stayed down at her sides."). Kalimat akhir = ucapan atau aksi lembut yang mengerikan ("She didn't even look
+  surprised. She dipped her brush in the bucket and she pasted my face to the pole."; "Sweetheart, you weren't supposed to see this.").
+- **Twist loop** (CI1): kalimat terakhir membuat penonton paham ulang adegan awal ("and then, I remembered: her phone never rang.").
+- **Sekutu tersembunyi** (C9): "You blink too much. I've been pretending for 60 years. I'll teach you."
+- **Monster salah paham + twist kedua** (CT2): monster ternyata melindungi, lalu monster itu sendiri ketakutan pada sesuatu yang lebih buruk.
+- **Twist celah aturan** (C10): "school isn't over until the bell rings. It never says which bell."
+
+**Struktur lain:**
+- **Aturan kedua dibuka di 30–35%** (C9): taruhan sebenarnya disimpan.
+- **Implikasi gelap aturan** (CI1): "if your phone never rings, everyone knows what it means. You didn't live that long."
+- **Tangga usaha gagal** dengan lelucon penolakan per usaha (C10: menara terkunci "opens after school", alarm "That's a buzzer.
+  Doesn't count. They tried that in 1991.", anak terpintar "He's 51.").
+- **Tangga korban cepat** dengan satu kata vonis (CT1: "Perfect." / "Nope." / "Somehow perfect." / "Gulp! Grandma!"; C11: "My teacher? Gone.").
+- **Daftar teori tokoh** (CT10) memancing teori penonton di komentar.
+- **Narator menjawab pertanyaan penonton** (CT5): "Yes, I can see through them. No, I don't know how."
+- **Penjahat lucu dengan aturan absurd yang konsisten** (CT11 wali kota tanpa tidur) dan hukuman ironis jadi hadiah.
+- **Cerita ulang film/serial terkenal** (CT4) dengan nama dan dialog baru, dibagi Part.
+- **Short mikro 7 dtk** (C11): aturan + "X? Gone." ×3 + kalimat terpotong agar loop.
+
+Semua aturan ini juga ada di `PLAYBOOK.md` §8.
+
 ## 10b. Pakai ulang kerangka hit sendiri (riset berkelanjutan C1)
 
 Noobified mengunggah "Fire World" (C1, 13,6 jt dalam 3 hari) dengan kerangka yang sama persis
