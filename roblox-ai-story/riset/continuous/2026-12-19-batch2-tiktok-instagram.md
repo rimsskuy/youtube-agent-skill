@@ -303,3 +303,21 @@ Transkrip: `transkrip/CT12-zanetv1-7719531123595955478.txt`.
 - Detail visual dalam narasi: rumah terbelah dua "you can still see the bathtub. That house is ours.", lubang bulat sempurna, kabel merah tebal.
 - Pelajaran: (1) judul pertanyaan pilihan untuk Part 1; (2) pengungkapan lewat benda yang dihitung ("40 presents") lebih kuat dari dialog;
   (3) pesan untuk diri sendiri yang terpotong di tengah kata sebagai bukti siklus berulang.
+
+### C15 — Bloxxie, "The Sixth Star" (YouTube 1 jt dalam 2 hari, 159 dtk)
+Transkrip: `transkrip/C15-BS0GMOIVb78.txt`. 198 wpm.
+- **Judul tiga kata tanpa "In this world" dan tanpa emoji**, tetap 1 jt dalam 2 hari (kanal yang sudah punya penonton). Narasi dibuka "In this town".
+- Aturan + akibat sosial lucu dalam 9 dtk: bintang pedang terbang ke orang yang paling kamu cintai saat mati → "So everyone here is suspiciously nice to old people."
+- Tanam 3 lapis: aturan "enam bintang membangunkan sesuatu", bintang pertama MC yang misterius, ayah selalu berdiri di samping sahabatnya "never me".
+- **Petunjuk pelaku disisipkan dalam kalimat biasa**: "That same year, my father met Axel." dan "Jackie kept asking me to stay home." (anak pelaku tahu).
+- Twist 54%: topeng retak, sahabat ayah adalah penjahat; "He was crying, but he wasn't surprised."
+- Bayar aturan: bintang melewati pelaku, anaknya, dan seluruh kota, berhenti di MC; hitungan lambat "Two, three, four, five, six." (satu-satunya bagian lambat).
+- **Pembalikan arti tanam**: "All those years, I thought he was ashamed of me. He was protecting me."
+- Pilihan moral di klimaks: pedang berbisik "Kill him", anak pelaku memohon "Please, he's my dad.", MC: "I had just lost mine, so I put my sword down."
+- Kalimat akhir membayar misteri pertama lewat surat: "Your first star was your mother's. The rest will probably be mine. Love you, son."
+- Pelajaran: (1) sahabat orang tua sebagai penjahat bertopeng (keluarga twist "orang terdekat"); (2) surat/catatan di akhir sebagai pembayaran emosional;
+  (3) belas kasihan sebagai klimaks, bukan kekerasan, cocok untuk kanal ramah anak.
+
+### Catatan genre lain: "Ding Dong Ditch With Friends 💀 - ROBLOX ANIMATION" (YouTube 68 jt, 4 bulan)
+Ditemukan di pencarian "roblox animation story plot twist". Ini genre komedi animasi Roblox tanpa format "In this world" dan jauh lebih besar
+(68 jt). Belum dibedah; dicatat untuk batch berikutnya (rutinitas terjadwal 12.13 WIB).

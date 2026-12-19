@@ -260,6 +260,9 @@ Mayoritas jutaan view tetap 120–177 dtk. Mulai seri baru dengan format cerita;
    supposed to see this."), kakak yang memakai satu-satunya teleponnya ("It was never my voice, it was hers."),
    adik yang "kembali" bukan satu-satunya. Petunjuk ditanam lewat kontras perilaku (ibu yang biasanya cuek tiba-tiba
    memasang gembok di jendela anak dari luar; pelukan yang tidak dibalas).
+2b. **Sahabat orang tua sebagai penjahat bertopeng** dengan petunjuk disisipkan di kalimat biasa ("That same year, my father met Axel.";
+   anak pelaku meminta MC tinggal di rumah) dan **belas kasihan sebagai klimaks** ("Please, he's my dad." → "I had just lost mine, so I put my
+   sword down."); **surat di akhir** membayar misteri pertama ("Your first star was your mother's… Love you, son.") (The Sixth Star, 1 jt dalam 2 hari).
 3. **Monster salah paham** (monster ketakutan menyelamatkan dari plafon runtuh) + **twist kedua** di akhir.
 4. **Twist celah aturan** ("It never says which bell.").
 5. **Twist loop** yang membuat penonton menonton ulang ("and then, I remembered: her phone never rang.").
