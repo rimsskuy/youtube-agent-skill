@@ -269,3 +269,15 @@ Transkrip: `transkrip/C13-cl6aT2sw7UA.txt`. 273 wpm, tanpa jeda panjang, orang k
 - Twist aturan tersembunyi dalam satu kalimat: "the system doesn't hand out extra intelligence, it just moves it around the house."
 - **Kalimat akhir = keadaan sekarang yang lucu** ("They're both currently sitting in the hallway with the power off."), bukan pelajaran moral.
 - Pelajaran: format pendek 43 dtk dengan satu aturan tersembunyi yang terungkap bisa 5,9 jt; "currently" di kalimat akhir membuat cerita terasa nyata.
+- Gerak C13: inShot p50 hanya 2,0 dan still 20% (di bawah target QC kita), tetap 5,9 jt. Untuk video komedi pendek, naskah yang rapat
+  menutupi kamera yang tenang; target QC kita (≥ 6 / ≤ 12%) tetap dipakai karena render kita dari kode dan tidak ada alasan untuk diam.
+
+### C14 — Ryex, "In This World, EVERYONE has Powers...😭" (YouTube 3,2 jt, 58 dtk, 4K)
+Transkrip: `transkrip/C14-H847OFazjeo.txt`. 247 wpm, tanpa jeda panjang.
+- **Pola "awakening" anime** (sama keluarga dengan CT5 mata, C5 naga, C6 monster): kekuatan acak di ulang tahun ke-16, rank F sampai A dengan
+  skala dua ujung ("F rank… barely punch through a sheet of paper… A rank can destroy an entire building in one hit"), upacara batu,
+  contoh kilat dua kata ("Fire, C rank. Lightning, B rank."), papan rank di atas kepala kosong → "null rank, lower than F", julukan "empty".
+- Kelemahan jadi kekuatan: menyentuh perundung → api lenyap; semua papan rank berkedip menjadi "O"; alarm, pasukan berbaju hitam,
+  "O rank detected. Destroy him." (akhir perintah dari pihak lawan = cliffhanger Part 2).
+- Pelajaran: dalam 58 dtk muat aturan, skala, upacara, ejekan, kebangkitan, dan ancaman baru. Huruf/simbol rank di luar daftar ("O", "null",
+  biru yang "isn't even on the list") adalah pembayaran standar format ini.

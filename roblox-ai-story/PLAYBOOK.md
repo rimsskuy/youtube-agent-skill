@@ -216,7 +216,7 @@ Mayoritas jutaan view tetap 120–177 dtk. Mulai seri baru dengan format cerita;
 6. Video lucu boleh dibuka dengan contoh tokoh lain sebelum MC (kakek-nenek saling menatap di Staring).
 
 ### 8.5 Membangun dunia (10–35 dtk)
-1. **Tangga kelangkaan game**: 4–5 tingkat dengan warna ("Gray is common, blue is rare, purple is epic, gold is
+1. **Tangga kelangkaan/rank game** (juga rank F–A anime "awakening" Ryex 3,2 jt; IQ 100/130/140 → 400 playit 5,9 jt; beri skala acuan dua ujung dulu supaya angka MC terasa): 4–5 tingkat dengan warna ("Gray is common, blue is rare, purple is epic, gold is
    legendary, red is mythic"), MC tidak tercatat/nol/"three question marks"/perban, di akhir ternyata tingkat
    di luar daftar ("Blue isn't even on the list.", "mythical rarity", "Celestial", angka "went around").
 2. **Legenda warna = identitas** (jejak kaki biru manusia, hijau hewan, putih arwah, "one color everyone is
