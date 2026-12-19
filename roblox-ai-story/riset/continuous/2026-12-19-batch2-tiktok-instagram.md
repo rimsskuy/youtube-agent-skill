@@ -240,3 +240,22 @@ Sekuel dari CT9 (akun sama). Format "monster menari, pilih korban".
   (pilih karakter, kelas, warna, lorong, aksi, sudut kamera, ukuran TikTok, tulis cerita, bangun, cahaya, rekam; selesai 6:49).
   Kualitasnya jauh di bawah kreator jutaan view; dicatat sebagai bukti bahwa banyak pendatang baru membanjiri format ini, jadi
   kualitas naskah dan gerak adalah pembeda.
+
+### C12 — KitBen, "A Kid Drew My World ☀️" (YouTube 1,8 jt dalam 3 minggu, 141 dtk, 1440p)
+Transkrip: `transkrip/C12-fW-dGN7ryEA.txt`.
+- **Aturan dunia = dua gaya gambar di satu dunia**: separuh digambar anak lima tahun (krayon: matahari berkacamata, anjing kaki lima,
+  rumput ungu, rumah lebih kecil dari orang, manusia lidi yang tidak bisa menekuk dan senyumnya tergambar), separuh oleh seniman
+  (pensil: abu-abu berbayang, sempurna, tidak pernah tersenyum, "When the artist finishes shading one of them, they stop moving, finished forever.").
+- Detail lucu yang berubah sedih: "My mom smiled at grandpa's funeral. She was crying. The smile stayed."
+- Tanam: anjing Spot menggonggong dalam huruf "W O O F" yang jatuh ke rumput (huruf jadi objek 3D), "what yellow feels like… warm", matahari berkacamata.
+- Ancaman: penghapus pink sebesar gunung yang berdengung, remah pink seperti salju, "You can still hear people in the white"; pensil yang "memperbaiki" tokoh krayon menjadi abu-abu (ibu setengah wajahnya diarsir, "Only half of her still smiles").
+- Titik terendah 56%: Spot terhapus, sisa noda putih berbentuk anjing kaki lima, "Sometimes I still hear one quiet woof in the white."
+- Twist 68% lewat **tanda tangan di pojok dunia**: "by Tommy, age five" (krayon goyah) dan "T. Hale, 2026" (pensil rapi), "Same T, same crooked H. The kid and the artist are the same person." → tema: orang dewasa malu pada karya masa kecilnya.
+- Klimaks: langit melipat (kertas diremas), semua tokoh dari dua sisi berbaring membentuk gambar pertama Tommy (matahari berkacamata).
+- Penutup: krayon kuning turun pertama kali dalam 20 tahun, Lily "turned her face up into yellow, into warm. Her feet moved." (bayar tanam), Spot digambar kembali "bigger, happier, with six legs." (bayar + tambah).
+- Narasi 265 wpm tanpa jeda panjang. Gerak sangat ramai (inShot p50 9,9, still 0%; whip-pan terus-menerus).
+- Visual: sisi krayon = rumput ungu runcing, langit garis-garis biru tekstur coretan krayon, bunga besar, rumah merah-kuning mainan; sisi pensil
+  = kota Eropa abu-abu berbayang; huruf "W" merah raksasa sebagai objek; remah pink seperti salju; pensil kuning raksasa dari langit;
+  caption 1 kata huruf kecil kuning tebal dengan garis hitam, ~65%.
+- Pelajaran: **gaya visual itu sendiri bisa menjadi aturan dunia** (dua material/tekstur berbeda di satu set), dan tanda tangan/benda kecil di
+  sudut dunia sebagai petunjuk twist.

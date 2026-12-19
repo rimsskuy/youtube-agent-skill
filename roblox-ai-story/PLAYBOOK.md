@@ -233,6 +233,9 @@ Mayoritas jutaan view tetap 120–177 dtk. Mulai seri baru dengan format cerita;
    "Houses with the lights off get picked first."; "too narrow for big dragons").
 8. **Aturan kedua (taruhan sebenarnya) boleh dibuka belakangan**, di 30–35% ("If you still remember, you leave
    with them, and nobody comes back.").
+10. **Gaya visual sebagai aturan dunia** (C12 "A Kid Drew My World" 1,8 jt): separuh dunia krayon anak (warna jenuh, tekstur coretan,
+   proporsi salah, senyum tergambar) dan separuh pensil seniman (abu-abu berbayang, sempurna, tanpa senyum); dua material berbeda di satu
+   set langsung terbaca. Petunjuk twist bisa diletakkan sebagai tulisan kecil di sudut dunia (tanda tangan "by Tommy, age five" / "T. Hale").
 9. **Deskripsi visual tokoh/monster di narasi = spesifikasi model 3D** ("three times my size with a white face,
    black eyes, and a smile that goes from ear to ear. Her arms are so long they drag on the floor"; "12 feet tall,
    long black arms, no face… carries an empty pink backpack").
