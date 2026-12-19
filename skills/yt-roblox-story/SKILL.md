@@ -31,7 +31,7 @@ Non-negotiables from that research:
   default to the moonlit-horror preset. Light follows the emotional arc.
 - Story beats views more than graphics: never trade a sharper script for prettier frames.
 
-**The channel mascot BIMO stars in every video** as the narrator ("me"): load him with `await makeBimo()` (Blender model `mascot/bimo.glb`) from `roblox-ai-story/mascot.js` and follow `roblox-ai-story/MASCOT.md` (locked costume, catchphrase "Totally normal." once per video, hair-swipe gesture, AI-video prompt block). Change the story around him, never his look.
+**The channel MC ARKA stars in every video** as the narrator ("me"): load him with `await makeArka()` (Blender model `mc-arka/arka.glb`, 26 face decals) from `roblox-ai-story/mc-arka/arka.js` and follow `roblox-ai-story/MASCOT.md` (locked look: navy hair with hidden teal layer, two "//" hair pins, deep teal hoodie; catchphrase "Noted." once per video, `pinTap` gesture, his face big on screen in the first second, AI-video prompt block). Change the story around him, never his look. Bimo (`MASCOT-BIMO.md`, `mascot.js`) is archived and only used for old episodes.
 
 **Start with `roblox-ai-story/PLAYBOOK.md`.** It merges all research into five proven
 sub-genres (epic/monster "In this town", absurd-comedy "In this town", secret identity at
