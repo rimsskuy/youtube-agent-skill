@@ -159,6 +159,8 @@ Sumber: 11 video YouTube baru (C1–C11, 918 rb–13,6 jt), 11 TikTok baru (CT1�
    file bersih 4K60 tanpa watermark aplikasi lain. Bukti: video yang sama ("the color of your eyes
    determines your power") dapat 1,4 jt di TikTok (@roculstudios) dan 10,77 jt di Instagram (@oddbloxx1),
    7,7× lipat. "Dragons Hatch With a Rarity" 3,5 jt di YouTube, 187 rb di Instagram lewat akun lain.
+   Paling ekstrem: @bloxleoo "Chess Decides Everything" 12,6 rb di TikTok (akun 558 pengikut) vs 2,48 jt di Instagram (~196×).
+   Akun baru bisa meledak di Instagram lebih dulu.
 2. **Jangan menilai ide gagal dari satu platform.** Tunggu ketiganya.
 3. Judul/caption = **kalimat aturan apa adanya + satu emoji** ("In This World, Your Eye Color Decides Your
    Power", "In this world, your number can kill you 🔢"). Tanpa tagar panjang; 2–5 tagar cukup
@@ -293,6 +295,7 @@ Mayoritas jutaan view tetap 120–177 dtk. Mulai seri baru dengan format cerita;
    video cerita teratas memakai narasi sendiri ("Original audio"), bukan lagu.
 
 ### 8.10 Visual dan caption (tambahan, lengkapi STYLE_GUIDE)
+0. **Angka/status di atas kepala sebagai HUD permanen** (rating catur, angka bahaya, umur) supaya aturan terbaca di setiap shot tanpa narasi; **kilas balik hitam-putih**.
 1. **Teks di dalam dunia** di banyak shot: spanduk judul ("THE MONSTER DANCES FIRST"), baliho, rambu ("NO SLEEPING"),
    papan angka ("DAYS AWAKE 14,610"), poster ("MISSING"), papan pintu ("MIA"), balon angka umur ("13", "33"),
    papan kelas ("EYE POWERS"), roda infografis distrik.

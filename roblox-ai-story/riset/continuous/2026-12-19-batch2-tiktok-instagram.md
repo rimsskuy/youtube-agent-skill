@@ -221,3 +221,22 @@ Sekuel dari CT9 (akun sama). Format "monster menari, pilih korban".
 ### C11 — Ryex, "In This Town, BREATHING is dangerous...😭" (YouTube 1,1 jt, **7 detik**)
 - Short mikro: "In this town, if you breathe, you disappear. My teacher? Gone. The mailman? Gone. My dog? Gone. Even I'm gone. So, my whole town is" → terpotong → video berulang.
 - Rumus: satu aturan + tangga tiga "X? Gone." + kalimat yang terpotong agar loop. Kreator besar (Ryex, 5–16 jt per video) memakai format ini di antara video panjang.
+
+### CI3 — bloxleoo, "In This World Chess Decides Everything♟️" (Instagram 2,48 jt, 159 dtk; TikTok akun yang sama hanya 12,6 rb)
+- **Bukti lintas platform paling ekstrem:** akun TikTok @bloxleoo punya 558 pengikut dan 3 video; Part 1 di TikTok 12,6 rb,
+  di Instagram 2,48 jt (~196×). Part 2 di Instagram 802 rb dalam 1 hari, di TikTok 35,4 rb. Akun baru bisa meledak di Instagram
+  lebih dulu.
+- Visual (lembar frame, tanpa subtitle): **angka rating catur melayang di atas kepala setiap orang** (100, 400, 700, 1900, 2500, 3000)
+  = aturan dunia terlihat terus-menerus seperti HUD game; bank dan transaksi dengan papan catur (frame 0 = perampok dan bankir bermain
+  catur di meja bank: aturan langsung terbaca), poster "WORLD CHAMPION" di dinding kota, kakek misterius dengan angka kecil "4"
+  (tokoh yang diremehkan), **kilas balik hitam-putih** (dunia ingatan dibedakan total), close-up papan catur dari atas, final dengan
+  konfeti dan mahkota. MC berambut biru dongker dengan helai teal dan hoodie merah (mirip palet Arka). Caption 1 kata putih tebal ~75%,
+  angka rating besar biru muda menyala sebagai elemen grafis terpisah.
+- Pelajaran: **angka/status di atas kepala sebagai HUD permanen** (juga C8 "number above your head", ItsGuestCap V22) membuat aturan
+  terbaca di setiap shot tanpa narasi.
+
+### Alat lain yang terlihat
+- @mayodotgg (TikTok 122 rb): "How to make your own 'In This World' Roblox videos in 7 minutes" memakai game Roblox "Story Creator"
+  (pilih karakter, kelas, warna, lorong, aksi, sudut kamera, ukuran TikTok, tulis cerita, bangun, cahaya, rekam; selesai 6:49).
+  Kualitasnya jauh di bawah kreator jutaan view; dicatat sebagai bukti bahwa banyak pendatang baru membanjiri format ini, jadi
+  kualitas naskah dan gerak adalah pembeda.
