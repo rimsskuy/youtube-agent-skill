@@ -190,3 +190,15 @@ V37 kaN6pCDq7k8 | Blocko | 22M | 150.8s | 1080x1920 | "Early Bird ☀️"
 - Ending montage of restored normal + every setup item paid back (grandma's sunny days, snow day, birthday snow in July, rooster still loses) + final line = mom's quote fulfilled.
 - 574 words 229 wpm; phrase 400; F0 med 202 Hz (higher) range 15st; pauses 0.8-1.1s only at numbers/clock beats.
 - 117 shots avg 1.29 med 1.35 max 3.9; motion p50 5.6 p90 11.9; static 2%; lum 103 sat .61.
+
+## V38 — Blocko "Heads Up" (14 jt)
+
+V38 9qxEJfuJSP4 | Blocko | 14M | 143.1s | 1080x1920 | "Heads Up ⚠️"
+- Rule open: sticky note on your forehead each morning says one thing that will happen today; "rip it off, hide it, burn it, it still happens" (rule is absolute) -> 4 examples across the family/town (dad gets wet despite raincoat; grandma wins bingo+lottery+pie; mailman "dog" 11 years; kid hides and mom walks in singing).
+- "And me? My notes are the most boring notes in town." (32s) -> nickname humiliation "Everyone at school calls me Sneeze" (sympathy).
+- Plant skill (43-49s): catch with sister Mia, she throws high/crazy/over the shed, "I have never dropped the ball, not once".
+- Stakes (50s): sister's note "you will fall 100 ft"; town protective montage (flattest field, bouncy castle, circle of people); MC's note "you will catch something big" misread as a cold (three scarves = comic misdirection).
+- Escalation counted aloud "50 ft, 80 ft, 100 ft. Pop!"; loophole turn (103s, 72%): "It never said she would hit the ground" + general rule line "Notes only tell you what will happen. They never tell you what happens next."
+- Payoff uses the plant ("just like every ball she's ever thrown over the shed"), directional micro-beats "Left, left, a little more. Then I dove." (1.1 s pause after dove = the one big silence).
+- Dialogue callback: "You didn't drop me." "I never drop anything." Ending flips the insult: now when I sneeze the whole street yells bless you.
+- 564 words 237 wpm; F0 198 Hz range 15 st; 123 shots avg 1.16; motion p50 10.2 p90 20.3; static 1%; lum 124 sat .63 (bright saturated daylight).
