@@ -138,6 +138,14 @@ Proporsi avatar Roblox klasik (R6):
 - **Shot pembuka selalu establishing**: drone fly-in di atas kota, atau dolly menyusuri jalan. Punchline visual muncul di detik ke-3.
 - Close-up ekstrem (mata, pintu, jendela) untuk momen tegang. Speed lines putih saat punchline komedi.
 - Hindari objek menutupi subjek. Selalu cek still di setiap adegan sebelum render penuh.
+- **Frame 0 (riset berkelanjutan 19 Des):** sudah bergerak dan memperlihatkan taruhan terbesar dari akhir cerita tanpa
+  membocorkan (tangan pelaku menempel poster, monster di tengah kota, tempat klimaks dari udara). Ini menggantikan
+  "punchline visual di detik ke-3": punchline harus ada di frame 0.
+- **Teks di dalam dunia** di banyak shot (spanduk judul, baliho, rambu, papan angka, poster, papan nama pintu, balon angka
+  umur, papan kelas). Aturan dan nama tokoh ditulis di set, bukan hanya di caption.
+- **Prop per kalimat**: setiap kata benda konkret di narasi terlihat di shot yang sama.
+- **Lingkaran panggung bercahaya** di lantai untuk aksi yang diwajibkan aturan dunia.
+- **Satu warna dominan + satu warna bahaya** per adegan; **grade berubah total** saat pengungkapan atau waktu berhenti.
 
 ## 6. Caption
 
@@ -147,6 +155,10 @@ Proporsi avatar Roblox klasik (R6):
 - Hook ditaruh di bagian atas ("IN THIS WORLD...") selama 3 detik pertama.
 - Gaya alternatif untuk horor (Bellhollow): 2–3 kata HURUF KAPITAL dengan kata kunci kuning, misalnya "IN **THIS** TOWN".
 - Kartu penutup: layar digelapkan 60%, pertanyaan CTA, dan "PART 2?".
+- **Riset berkelanjutan 19 Des (22 video baru + 24 Reels):** caption 1–3 kata putih tebal dengan garis/bayangan di
+  50–78% tinggi frame; kata kunci berwarna, dan paling kuat kalau **warna kata kunci = warna benda yang disebut**
+  ("GREEN" hijau, "RED" merah, "EYES" oranye, "GOLD" emas). Onomatope ("BOOM", "CRACK", "CLUNK") HURUF BESAR lebih
+  besar dari kata biasa. Nama tokoh, angka, dan "except me" selalu diwarnai. Detail: `PLAYBOOK.md` §8.10.
 
 ## 7. Audio
 

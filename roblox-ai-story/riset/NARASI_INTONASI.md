@@ -47,6 +47,13 @@ tetap 1–3,5 jt. Semua jedanya jatuh **tepat setelah** onomatope satu kata ("Bo
 - **Gaya punchline** (komedi, aksi, MC terlalu kuat): 175–210 wpm, jeda ~1 dtk setelah setiap
   punchline atau onomatope, dibacakan datar dan santai (understatement), bukan heboh.
 
+**Penguatan batch 2 (C9, C10, CT1–CT11):** jeda panjang di video gaya cepat jatuh di tiga tempat saja dan selalu
+setelah kata yang selesai: angka kejutan ("Sloppy Joe's 14,212 days in a row." → 1,6 dtk; "trip number 213." → 0,9),
+lelucon ("that man owes me $5." → 0,96), dan waktu tegang ("At 11:55," → 1,04). Satu kata vonis sebagai kalimat
+sendiri ("Gone.", "Perfect.", "Nope.", "Red.", "First.", "Ding.", "Clunk.") dibaca pendek dengan nada turun, lalu
+langsung lanjut. Meme "In this town" komedi 15–30 dtk: suara muda, datar, energi rendah, satu ketukan hening setelah
+tiap baris, "huss" maksimal 1–2 kali dan sinkron dengan gerakan.
+
 ## 3. Nada mengikuti genre
 
 | Genre | F0 median | Contoh |

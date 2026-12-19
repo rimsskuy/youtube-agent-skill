@@ -99,6 +99,30 @@ The first remake felt weak mainly because it missed these:
    and fix any shot where an object hides the subject.
 6. **Render and build** with `python3 build.py <take> narration.mp3 second-voice.mp3 out.mp4`.
 7. Deliver the MP4 directly to the owner. He does not want to go looking for files.
+8. **Prepare three native uploads** (YouTube Shorts, TikTok, Instagram Reels) from the same clean
+   4K60 file, no other app's watermark. Give the owner one title per platform = the world rule as a
+   sentence + one emoji, 2–5 hashtags, and for TikTok a caption question that uses a story detail.
+   The same video got 1.4M on TikTok and 10.77M on Instagram (`riset/continuous/2026-12-19-batch2-tiktok-instagram.md`),
+   so never judge an idea from one platform. If a video takes off, make the sequel within 1–3 days.
+
+### Script checklist from continuous research (PLAYBOOK §8, check every item before recording)
+- Pick the format: micro (7–15 s), short (39–56 s) or story (100–177 s, must be > 60 s to earn on TikTok).
+- Pick ONE narration style: fast (270–295 wpm, ≤ 3 pauses ≥ 0.9 s after a shock number, joke or tense time)
+  or punchline (175–210 wpm, ~1 s pause right after every onomatopoeia line, joke or reveal, flat delivery).
+- Hook: world rule ≤ 3.5 s + MC exception (total ≤ 4.3 s), or the rule revealed piece by piece with rising stakes;
+  frame 0 already moving and showing the biggest stake from the end without spoiling it.
+- World: one technique (rarity ladder, colour legend, class list, three-step escalation with an absurd third,
+  concrete drawable consequences, exact numbers); a hard rule planted for the climax; a second rule may open at 30–35%.
+- Write character/monster descriptions in the narration as 3D model specs (size, colours, face, limbs, prop).
+- At least 2 plant-payoffs, target 4 (hide one in the middle of a 3-item list; reverse a planted line's speaker;
+  pay a phrase off literally; pay the opening joke at the climax; combine two plants into the MC's plan; turn the
+  MC's weakness into the weapon); a story-format epilogue pays every plant off in one sentence each.
+- Turning point at 31–37%; twist at 55–60% or the last line (closest person as the secret, misunderstood monster,
+  rule loophole, loop twist, hidden ally).
+- Ending: bookend paraphrase, identity line, joke callback, last-line twist, Part 1 cliff, or a themed CTA question.
+- Visuals: in-world text in many shots, a prop for every concrete noun said, a glowing floor circle for the rule's
+  forced action, keyword caption colour = colour of the named thing.
+- Never: adult innuendo with a naive kid narrator, swearing, gore, or copying another creator's lines.
 
 ## Notes
 

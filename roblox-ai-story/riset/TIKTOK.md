@@ -92,3 +92,21 @@ TT7 @larpniverse 7707635922652630285 = THE ORIGINAL "In this town" video | 113.4
 - Transcript start (TikTok ASR): "In this town, everybody goes out partying except me. Hush, hush, hush, hush, hush, hush. You see, every single night there's a party somewhere, pool parties, pizza parties, even a birthday party for the mayor's goldfish. Nobody here practices anything. Why would they? There's always another party going on. My best friend Kevin goes to every party. My neighbor Linda goes to every party. Even my grandma goes dancing on Tuesdays, but not me. [9.3s gap = grind montage on the HUSS chant] Then came the biggest party of the year, the summer party basketball game. Everybody showed up in party hats. When I walked onto the court, everybody laughed. Who's the kid in the beanie? Then I got the ball. Hush, hush, hush... 50 points all by myself. The music stopped. The whole crowd went silent. Kevin walked u[p]..." (full beat sheet in DEEP_RESEARCH.md 9-step structure; YouTube re-upload analysed as V13).
 - The chant "hush hush hush" = a sound signature that other creators then reused as a trend tag (#huss #husshusshuss) -> TT4/TT5 ride it.
 - Playback note: this file stalls in the user's Chrome at 2x after <1s (scan aborted); stats/transcript only.
+
+## Riset berkelanjutan 19 Des 2026: CT1–CT11 TikTok + Instagram Reels
+
+Bedah lengkap: `continuous/2026-12-19-batch2-tiktok-instagram.md`; transkrip: `continuous/transkrip/CT*.txt`, `CI*.txt`.
+
+1. **Share rate memisahkan dua jenis video.** Lagu/meme suara sebagai mekanik dunia (menari untuk membayar, monster
+   meniru tarian, "huss" sebagai sumber daya): share 3,5–8% (CT9 1,1 jt share dari 13,8 jt putar). Cerita murni:
+   0,35–1,3% share tapi simpan tinggi (CT1 247 rb, CT2 116 rb). Komentar tertinggi (25,5 rb) datang dari daftar teori
+   anak-anak yang membuat penonton menulis teorinya sendiri.
+2. **Instagram bisa jauh lebih besar dari TikTok untuk video yang sama** (1,4 jt vs 10,77 jt). Reels teratas memakai
+   narasi sendiri ("Original audio"), durasi 39–171 dtk, judul = kalimat aturan + satu emoji; seri harian dengan
+   pilihan penonton ("Day 1 of 30… Day 2 does whatever wins 👇") dan Part 1/Part 2 umum.
+3. **Tiruan dan sekuel cepat**: akun lain meniru naskah TT1 sehari kemudian dan dapat 13,8 jt, lalu membuat sekuel
+   sendiri 10,8 jt dua minggu kemudian.
+4. **TikTok hanya membayar video > 1 menit** (Creator Rewards). Meme pendek untuk jangkauan, cerita > 60 dtk untuk bayaran.
+5. Format cerita TikTok jutaan view tidak lagi lebih lambat dari YouTube: CT7 (11,4 jt) dan CT8 (12 jt) bercerita
+   137–174 dtk dengan narasi penuh, gaya sama dengan YouTube top.
+
