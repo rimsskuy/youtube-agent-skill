@@ -38,6 +38,15 @@ Jeda panjang sangat jarang dan selalu punya fungsi. Dari data:
 Aturan: maksimal 3 jeda ≥ 0,8 dtk per video, masing-masing setelah (a) angka/fakta
 mengejutkan, (b) punchline, atau (c) sebelum twist/kalimat terakhir.
 
+**Pengecualian gaya punchline (riset berkelanjutan C5, C6, C8, 19 Des 2026):** video komedi
+atau aksi dengan tempo lebih lambat (177–209 wpm) memakai 5–11 jeda sekitar 0,9–1,9 dtk dan
+tetap 1–3,5 jt. Semua jedanya jatuh **tepat setelah** onomatope satu kata ("Boom!", "Crash!",
+"Crack!"), kalimat lucu ("That's adorable.", "The bottle didn't make it."), atau pengungkapan
+("Celestial.", "mythical rarity"); tidak pernah di tempat lain. Jadi pilih satu gaya per video:
+- **Gaya cepat** (drama, misteri, horor): 270–295 wpm, maksimal 3 jeda panjang (aturan di atas).
+- **Gaya punchline** (komedi, aksi, MC terlalu kuat): 175–210 wpm, jeda ~1 dtk setelah setiap
+  punchline atau onomatope, dibacakan datar dan santai (understatement), bukan heboh.
+
 ## 3. Nada mengikuti genre
 
 | Genre | F0 median | Contoh |

@@ -10,6 +10,8 @@ Disusun dari video referensi milik pemilik repo dan riset format Roblox story ya
 33 video YouTube + 20 video TikTok dibedah per kalimat, dengan ukuran gerak, nada, dan jeda.
 Aturan wajib ada di `riset/NASKAH.md`, `riset/NARASI_INTONASI.md`, `riset/ANIMASI_KAMERA_MODEL.md`,
 dan `riset/TIKTOK.md`. Ringkasnya juga di bagian atas `QUALITY_SETTINGS.md`.
+Riset yang terus berjalan ditambahkan di `riset/continuous/` (C1, C2, …); aturan barunya sudah
+dimasukkan ke `riset/NASKAH.md`, `riset/NARASI_INTONASI.md`, dan `PLAYBOOK.md`.
 
 ## 0. Wajib baca: `QUALITY_SETTINGS.md` (riset Des 2026, tampilan default)
 

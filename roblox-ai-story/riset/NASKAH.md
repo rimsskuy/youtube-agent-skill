@@ -37,6 +37,10 @@ contoh.
 - **Angka sebagai bukti** (V22): 29, 68, 184 kali berbohong, lalu tokoh dengan 0 dan 1,528.
 - **Konsekuensi sosial** (V33): toko menutup jendela, orang sembunyi di kolong, tidak ada yang
   membuka pintu "because the person begging to come inside might be trying to give them the mark."
+- **Tangga kelangkaan game** (C5, C6, riset berkelanjutan): 4–5 tingkat dengan warna yang dikenal
+  anak dari game ("Gray is common, blue is rare, purple is epic, gold is legendary, red is mythic").
+  MC tidak tercatat / "nol" / "three question marks", lalu di akhir ternyata tingkat tertinggi yang
+  tidak ada di daftar ("mythical rarity", "Celestial", angka yang "went around" di C8).
 - **Detail deadpan** sebagai bumbu: "there's cake" (V23), "We used to have a north side." (TT1),
   "Half his body is frozen, and the other half is sunburned." (TT3).
 
@@ -65,6 +69,12 @@ contoh.
   body ... eyes like two shiny coins" (V30).
 - **Perjalanan terbalik**: turun lewat karang, kelp, gua kristal, bintang; naik lewat urutan
   yang sama terbalik (V32).
+- **Kalimat tanam yang dibalik perannya** (C3): ayah berkata "Follow these, kiddo" (panah kapur)
+  → di klimaks anak yang berkata "Follow me"; panah terakhir "This time it was pointing inside."
+- **Lelucon awal dibayar di klimaks** (C6): "Ben got a common rock giant. It sat on the house."
+  → "It sat on another one like Ben's rock giant sat on his house."
+- **Aturan fisik jadi jebakan penjahat** (C5): ngarai "too narrow for big dragons" disebut di
+  tengah → naga penjahat "got stuck like a cork" di akhir.
 - **Petunjuk logika diucapkan**: "The number only goes up when you lie. So why would Tyler
   lie about stealing a phone?" (V22) — penonton diajak berpikir.
 
@@ -148,6 +158,17 @@ hari + bukti bahaya pada orang lain · 70–85% klimaks memakai tanaman · 85–
 - **@neyroblox23** (TikTok, 1–17,8 jt): rumus "In this town ... except me" + meme HUSS.
 - **@unemployedsteve** (TikTok, 4–8 jt): dunia cuaca per jalan, judul TikTok berupa
   pertanyaan untuk penonton.
+
+## 10b. Pakai ulang kerangka hit sendiri (riset berkelanjutan C1)
+
+Noobified mengunggah "Fire World" (C1, 13,6 jt dalam 3 hari) dengan kerangka yang sama persis
+dengan hit lamanya "Death World" (V23, 33 jt): aturan + pengecualian MC ≤ 4,3 dtk, daftar
+golongan warna/tubuh/peran, golongan langka "once in a hundred years… runs the town", aturan
+keras "sekali saja, kedua kali diambil", daftar ejekan tiga negatif, titik balik ~34%,
+kelemahan MC jadi senjata, rahasia ibu dari tempat lain, kalimat akhir identitas.
+Aturan: kalau satu video kita berhasil, video berikutnya boleh memakai urutan beat, posisi
+titik balik, dan jenis penutup yang sama; ganti unsur (api/air/angka/cermin), tempat,
+nama tokoh, dan semua kalimat. Tabel perbandingan lengkap: `continuous/2026-12-19-batch1-8-video-baru.md`.
 
 ## 11. Yang dihindari
 
