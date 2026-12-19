@@ -11,7 +11,7 @@ dibedah per kalimat; berisi aturan naskah (`riset/NASKAH.md`), narasi dan intona
 (`riset/NARASI_INTONASI.md`), animasi/kamera/model (`riset/ANIMASI_KAMERA_MODEL.md`), dan pola TikTok
 (`riset/TIKTOK.md`). Kalau berbeda dengan file ini, riset 19 Des yang lebih baru.
 
-**Wajib baca juga: `QUALITY_SETTINGS.md`** (riset Des 2026) sebagai tampilan default: master 4K60, tiga look cahaya
+**Wajib baca juga: `RISET_ANIMASI_HD.md`** (animasi manusiawi, cahaya netral, model detail, naskah 5–8 contoh + janji narator + taruhan emosional) **dan `QUALITY_SETTINGS.md`** (riset Des 2026) sebagai tampilan default: master 4K60, tiga look cahaya
 (cerah, hangat, malam), wajah di detik pertama, caption, pitch suara, dan rumus cerita 7 langkah. Kalau berbeda dengan aturan
 lama di sini, keduanya tetap berlaku; yang di `QUALITY_SETTINGS.md` lebih baru. Tabel perbedaannya ada di `STYLE_GUIDE.md` §0.
 

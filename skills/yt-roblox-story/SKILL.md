@@ -30,10 +30,14 @@ Gates from it (a video that fails one is not finished):
   turning point at 35–47%; a twist that flips the rule's meaning; bookend line or story-themed CTA.
 - **Models:** rounded (beveled) blocky bodies, textured clothes, readable silhouettes, dense
   "built per place" sets with props; every noun the script names is on screen.
+`roblox-ai-story/RISET_ANIMASI_HD.md` (another 19 Dec study of 20 videos) agrees on lighting, model
+shape and idle life; on the camera, the measured data here says top videos are almost never fully
+still (median 6% still frames), so a fully locked shot is only for a short deliberate beat (≤ 1 s)
+and subtle handheld noise is allowed in every shot.
 Where these differ from older notes below, the 19 Dec guides are newer and win (for example the
 older "no pauses at all" becomes "pauses only at the three key moments").
 
-**Required reading, and the default look for every new video:** `roblox-ai-story/QUALITY_SETTINGS.md`
+**Required reading, and the default look for every new video:** `roblox-ai-story/RISET_ANIMASI_HD.md` (wins on animation, framing, lighting, model shape: idle breathing + blinks, pose-to-pose with anticipation/overshoot/overlap, neutral daylight with no global orange tint, face close-ups at most 15%, dense bevelled props, hook with 5-8 visual examples + narrator promise + emotional stake) and `roblox-ai-story/QUALITY_SETTINGS.md`
 (Dec 2026 research, 351 Shorts with 1M+ views): 4K60 master (2160x3840), three lighting looks
 (`cerah`, `hangat`, `malam`), a big face on screen within the first second, Montserrat 900 captions,
 voice pitch `asetrate=48000*1.12` then `atempo=1.07`, and the 7-step story formula. Where it differs from

@@ -5,6 +5,12 @@ studi frame asli, Town Story Engine (open source), dan pengukuran video kita sen
 (Pedang Terkutuk v3) dengan alat ukur yang sama. Detail mentah per video ada di
 `VIDEO_BREAKDOWNS_1.md`, `VIDEO_BREAKDOWNS_2.md`, `TIKTOK.md`, `GRAPHICS_STUDY.md`.
 
+Pelengkap `../RISET_ANIMASI_HD.md` (studi frame 20 video oleh sesi lain, 19 Des): keduanya sejalan
+untuk cahaya netral tanpa tint oranye global, bevel, prop padat, napas, kedip, pose-ke-pose. Bedanya
+di kamera: pengukuran gerak di sini menunjukkan video top hampir tidak pernah diam total (median
+frame diam 6%), jadi shot yang benar-benar terkunci hanya untuk jeda dramatis ≤ 1 dtk, dan
+handheld noise halus boleh di semua shot (bukan hanya horor).
+
 ## 1. Angka: kenapa video kita terasa kaku
 
 Alat ukur: beda luma rata-rata gambar 24x24 antar frame yang berjarak ~33 ms, dihitung hanya
