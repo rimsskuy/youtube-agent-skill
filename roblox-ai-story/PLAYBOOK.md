@@ -284,6 +284,9 @@ Mayoritas jutaan view tetap 120–177 dtk. Mulai seri baru dengan format cerita;
 6. **CTA bertema** (pertanyaan memakai istilah dunia: "What rarity would your dragon be? Tell me in the comments.";
    pilihan dua: "Would you run away with a spirit like Mara or let them lock her away?"; ancaman lucu: "Like and
    subscribe, or it stops smiling."). Video < 60 dtk biasanya tanpa CTA.
+6b. **Judul Part 1 berupa pertanyaan moral** ("would you pull the plug? (part 1)", 1,8 jt) dan cerita berhenti tepat sebelum MC memilih.
+6c. **Pengungkapan lewat benda yang dihitung** ("There wasn't one present. There were 40… 'Happy 13th birthday, Zane'") dan pesan untuk diri
+   sendiri yang terpotong di tengah kata sebagai bukti siklus.
 7. **Seri harian interaktif** (Instagram framethesis "Day 1 of 30… COMEDY or BASKETBALL? Day 2 does whatever wins 👇",
    2,1 jt).
 

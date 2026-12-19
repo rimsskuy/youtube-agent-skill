@@ -289,3 +289,17 @@ Transkrip: `transkrip/C14-H847OFazjeo.txt`. 247 wpm, tanpa jeda panjang.
 - Pelajaran: meme suara/tren berumur sekitar 4–7 minggu dari lahir sampai memudar. Format dasar "In this town/world" (aturan dunia + cerita)
   tetap hidup lebih lama karena bergantung pada ide, bukan suara. Saat memakai meme suara, cek statusnya dulu (naik/puncak/memudar) dan
   pakai varian baru minggu itu (misalnya acara musiman atau game yang sedang ramai).
+
+### CT12 — zanetv1, "would you pull the plug? (part 1)" (TikTok 1,8 jt, 139 dtk)
+Transkrip: `transkrip/CT12-zanetv1-7719531123595955478.txt`.
+- **Judul = pertanyaan moral ke penonton** ("would you pull the plug?"), bukan kalimat aturan. Cerita berakhir tepat sebelum MC memutuskan,
+  jadi penonton menjawab di komentar dan menunggu Part 2.
+- Aturan + pengecualian ≤ 10 dtk, tangga 3 contoh lucu (pengantin melompat berdua, nenek 91 tahun dilempar 4 pemadam, tukang pos diikat 3 hari).
+- **Rantai petunjuk "ada yang salah pagi ini"** (rambut ayah memutih semalam, lubang dan tombol yang kemarin tidak ada, teman sekelas
+  memperkenalkan diri lagi, semua bersembunyi saat MC bersin, sahabat "pindah", wali kota menangis melambai) → **40 kado dengan kartu yang sama
+  "Happy 13th birthday, Zane"** (pengungkapan lewat benda, kertas sebagian sudah abu-abu) → tulisan tangan MC sendiri di dinding di bawah cat
+  ("You have been 12 for 40 years. Don't let them press it.") → kalimat terakhir di dinding selalu terpotong di tengah kata → hitung mundur kota
+  → MC meraih steker. Twist identitas/waktu: MC adalah alasan tombol itu ada.
+- Detail visual dalam narasi: rumah terbelah dua "you can still see the bathtub. That house is ours.", lubang bulat sempurna, kabel merah tebal.
+- Pelajaran: (1) judul pertanyaan pilihan untuk Part 1; (2) pengungkapan lewat benda yang dihitung ("40 presents") lebih kuat dari dialog;
+  (3) pesan untuk diri sendiri yang terpotong di tengah kata sebagai bukti siklus berulang.
