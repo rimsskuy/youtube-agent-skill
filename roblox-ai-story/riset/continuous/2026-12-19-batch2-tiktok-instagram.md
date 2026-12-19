@@ -259,3 +259,13 @@ Transkrip: `transkrip/C12-fW-dGN7ryEA.txt`.
   caption 1 kata huruf kecil kuning tebal dengan garis hitam, ~65%.
 - Pelajaran: **gaya visual itu sendiri bisa menjadi aturan dunia** (dua material/tekstur berbeda di satu set), dan tanda tangan/benda kecil di
   sudut dunia sebagai petunjuk twist.
+
+### C13 — playit, "In This World Your IQ SHOWS..." (YouTube 5,9 jt, 43 dtk)
+Transkrip: `transkrip/C13-cl6aT2sw7UA.txt`. 273 wpm, tanpa jeda panjang, orang ketiga.
+- Angka di atas kepala (HUD lagi) + skala acuan dulu ("Most people sit around 100. Some people hit 130, 140. Those are the doctors and the engineers.")
+  supaya angka MC (400) langsung terasa besar.
+- Tangga bukti tiga langkah, yang ketiga paling lucu ("She just stood there."), lalu "By lunch, he had a nickname. By fifth period, he had a following."
+- Titik balik 57%: angka jatuh ke 12 saat membuka pintu rumah → adik memegang obeng, lampu, kabel listrik hidup, angkanya 400.
+- Twist aturan tersembunyi dalam satu kalimat: "the system doesn't hand out extra intelligence, it just moves it around the house."
+- **Kalimat akhir = keadaan sekarang yang lucu** ("They're both currently sitting in the hallway with the power off."), bukan pelajaran moral.
+- Pelajaran: format pendek 43 dtk dengan satu aturan tersembunyi yang terungkap bisa 5,9 jt; "currently" di kalimat akhir membuat cerita terasa nyata.
