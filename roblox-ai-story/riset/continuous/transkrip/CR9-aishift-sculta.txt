@@ -1,0 +1,8 @@
+aishift.id, 59 dtk, subtitle kalimat (posisi pindah atas/bawah):
+0.9 BUANG BLENDER KALIAN / 500× LEBIH RINGAN (judul hook) | 6.3 Namanya Sculta. Belum dua minggu rilis, udah dapat 17 ribu bintang di GitHub.
+11.7 Blender itu studio film lengkap, hampir satu giga. Sculta cuma bengkel bikin bentuk, khusus buat AI. AI tinggal nulis resep pendek: kotak, bulatin sudut, lubangin tiga, pasang kipas. Jadi!
+25.2 Tapi itu tadi cuma contoh ya. Menurut uji mereka (MENURUT UJI TIM SCULTA), AI lebih jarang gagal (95% vs 79%), dan tokennya 3× lebih hemat.
+31.5-42 (grafik kartu grafis yang sama: BLENDER 148 baris · 5 detik vs SCULTA 41 baris; "kartu grafis yang sama · dibikin di laptop ini")
+43.2 Eits, jangan buang dulu Blender kalian. Yang bikin kartunya kelihatan mahal tadi, tetap Blender. (TETAP BLENDER)
+48.6 Ironisnya, render video 30 detik kartu RTX ini makan 10 jam, karena laptop kami gak punya RTX. Follow AI Shift untuk info menarik lainnya.
+Catatan fakta luar: review andrew.ooo (Des 2026) — uji agen dingin Sculta memakai ~2,2× token dibanding bpy (kebanyakan untuk membaca help/spec); klaim "3× lebih hemat" adalah angka tim Sculta sendiri.

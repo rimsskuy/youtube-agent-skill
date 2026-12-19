@@ -1,0 +1,9 @@
+thinxai.channel CR3, 38 dtk, teks panel (tanpa narasi tertempel; audio asli tidak terdengar):
+0.5 Your Claude animations have no weight... (PROMPT: Make a stone giant land in a village square.) | 3 ...and it's not Claude's fault. (DIRECTED PROMPT: Same request, plus 6 lines with real numbers.) | 5.7 Same scene. Same model. | 8 One prompted. One directed. | 10.6 The difference: six lines. (Every line has a number.)
+13 1. Shadow — LINE 1 OF 6: His shadow grows 10 frames before he lands. (SLOW-MO)
+16 2. Fall — Fall on one gravity: slow at the top, fastest at impact.
+18.7 3. Impact — Squash 15%, freeze 7 frames. Shake 20 px on the hit frame.
+22 4 — A dust ring rolls out. Cracks race from his feet.
+24 5. Ripple — Everything hops: closest first, farther ones smaller.
+29 6. Recover — Hold the crouch 1 second. Then rise slowly.
+31.7 Full speed. (ALL 6 LINES, REAL SPEED: Same Claude. Same giant. Just directed.) | 34.3 Don't describe it. Direct it.

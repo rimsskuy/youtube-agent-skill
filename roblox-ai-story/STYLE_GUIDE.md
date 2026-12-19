@@ -45,6 +45,39 @@ Kalau ada aturan lama di bawah yang berbeda, **keduanya tetap berlaku sebagai pi
 
 ---
 
+## 10. Realisme dan gerak terarah (riset CR1–CR13, 19 Des 2026, wajib)
+
+Sumber: `riset/continuous/2026-12-19-batch3-instagram-14-reels-cr.md`. Bukti uji: `riset/continuous/uji-cr/`.
+
+### 10.1 Enam lapis set (CR1)
+1. **Ukuran:** kotak polos dengan skala benar (pintu 2,1 m, meja 0,75 m, MC 1,5–1,6 m).
+2. **Bentuk:** ganti kotak jadi bentuk sebenarnya; cek dalam abu-abu tanah liat (tanpa warna) dulu.
+3. **Bahan:** setiap permukaan punya variasi noise pada warna (±10–35%) dan roughness (±0,15–0,2), bump halus; bevel 0,03 di tepi keras.
+4. **Clutter:** minimal 8 barang kecil yang menjelaskan siapa pemilik tempat (buku miring, mug, kabel, kotak, poster, noda). Harus **di dalam frame**.
+5. **Satu lampu praktis** yang terlihat (lampu meja, jendela bulan, obor), hangat; isi dingin redup. Malam: rasio kunci:isi ≈ 8:1.
+6. **Kamera:** push-in pelan (2–5% per detik) atau dolly kecil; jangan diam.
+
+### 10.2 Aturan cahaya hasil uji (bukan dari Reel, terbukti saat render)
+- Ruang dalam **tertutup** (plafon + 4 dinding) dan kamera di dalam; celah membuat cahaya langit bocor.
+- Dinding terang di ruang tertutup menghapus kesan satu lampu: albedo dinding ≈ 0,35, cahaya langit ≤ 0,03.
+- Rim light dari belakang tokoh (biru dingin) memisahkan MC dari latar.
+- **Wajah MC selalu dapat key light termotivasi** (monitor, lampu, jendela) supaya ekspresi terbaca.
+
+### 10.3 Bahan realisme Three.js (CR8, render final kita)
+- Lantai basah/mengkilap: `MeshPhysicalMaterial` roughness 0,15–0,3 + env map; kabut `FogExp2` untuk kedalaman; bloom pada sumber cahaya (EffectComposer + UnrealBloomPass, threshold tinggi supaya hanya lampu yang menyala); motion blur ringan untuk kamera cepat; latar padat (pohon/gedung berlapis).
+- Studio produk ala CR13/CR12: dinding bilah gelap, garis LED hangat, lantai reflektif, satu maskot berwarna kontras.
+
+### 10.4 Gerak terarah (CR2, CR3) — pakai `directed.js`
+- Antisipasi sebelum aksi, follow-through setelahnya, tahan setelah benturan. Angka default: squash 15% / tahan 7 frame / guncang 20 px / jongkok 1 dtk / bangkit 0,6 dtk ease-out.
+- Squash kecil tidak terbaca dari kamera jauh: frame benturan memakai kamera dekat/rendah.
+- Debu dan percikan: sprite/partikel alfa yang memudar, bukan mesh padat.
+
+### 10.5 Suara (CR2)
+- Bunyi di setiap kontak, satu ketukan hening (0,3–0,6 dtk) sebelum aksi besar, lalu benturan keras.
+
+### 10.6 Caption (pola dari 10 Reel bernarasi)
+- Kata yang ditekan narator diberi warna/kotak (kuning atau kotak biru) tepat saat diucapkan; kata lain putih atau abu. Gaya kita (STYLE_GUIDE §6) tetap; tambahkan sorotan kata kunci 1 per kalimat.
+
 ## 1. Format cerita (hook & struktur)
 
 **Hook utama: "In this world / In this town..."** Satu aturan aneh yang mengubah kehidupan normal.

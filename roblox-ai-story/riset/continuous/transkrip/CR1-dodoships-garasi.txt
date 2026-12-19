@@ -1,0 +1,2 @@
+dodoships.ai CR1, 28 dtk, tanpa narasi tertempel (teks grafis + audio asli tidak terdengar):
+0 FROM THIS / TO THIS (blockout vs jadi) | 6 "1 · boxes — sizes first" | 10 "2 · shapes — bench, shelves, the car" | 14 "3 · materials — concrete, steel, rubber" | 16 "4 · clutter — what makes it a garage" | 22 "5 · light — one lamp" | 24 "6 · camera — a slow push in" | 26 "Which step changed it the most?" + COMMENT GARAGE. Label atas: Claude + Blender, bilah progres 6 segmen.

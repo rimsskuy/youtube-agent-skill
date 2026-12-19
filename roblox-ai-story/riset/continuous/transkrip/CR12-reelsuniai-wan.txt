@@ -1,0 +1,5 @@
+reelsuniai, 20 dtk, caption 2 baris di atas (kata aktif putih, kata kunci kotak biru):
+0.8 [China just] killed Higgsfield. While Higgsfield [charges] 129 dollars a month for its top plan, Alibaba built an AI that makes high quality videos right on your computer, completely free.
+9.2 It's called Wan 2.2, it's open source, and you can download it today. But the crazy [part]: you can connect it to Claude, and it [becomes] your own film director.
+16.0 You just describe the video. No credits, no limits. Comment WAN for the guide.
+Visual: ikon produk 3D mengkilap di lantai reflektif gelap, label harga $129/$59, chip "AI", ukuran 6,3 GB, papan klap "WAN 2.2 / CLAUDE", prompt "a polar bear driving through lava" + tag Close-Up, Slow push in, Firelight.
