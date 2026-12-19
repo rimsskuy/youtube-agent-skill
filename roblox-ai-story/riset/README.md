@@ -16,6 +16,7 @@ Baca sesuai kebutuhan saat membuat video:
 | `VIDEO_BREAKDOWNS_1.md` | Bedah V1–V20 per kalimat dan per detik |
 | `VIDEO_BREAKDOWNS_2.md` | Bedah V21–V38 + metrik gerak, nada, jeda |
 | `GRAPHICS_STUDY.md` | Frame asli 4K: cahaya, kamera, caption per kreator, format unggah vs view |
+| `continuous/` | Riset berkelanjutan (C1, C2, …): batch per tanggal + transkrip lengkap |
 | `cmp/metrics.py` | Alat ukur video kita (gerak dalam shot, frame diam, nada) |
 
 ## Lima temuan terpenting

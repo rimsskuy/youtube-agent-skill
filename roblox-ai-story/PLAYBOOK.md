@@ -86,6 +86,12 @@ lama di sini, keduanya tetap berlaku; yang di `QUALITY_SETTINGS.md` lebih baru. 
 5. "The [orang yang menyakitiku] is my biggest fan. [Twist]. She has no idea it's me."
 6. "I [aksi nekat] at my crush's [tempat]." / "I got [terkunci/terjebak] [tempat]."
 7. "My crush [kebiasaan aneh]." + aturan dunia di kalimat kedua
+8. "In my world, every [makhluk/benda] [muncul] with a rarity. [Daftar 4–5 tingkat berwarna]." + MC
+   dapat yang tidak tercatat (C5 naga 3,5 jt, C6 monster 2 jt; tren Des 2026)
+9. "In this [city/world], [aturan]. [Akibat konkret 1]. [Akibat lucu 2]. [Akibat lucu 3]." +
+   satu tempat yang dikecualikan aturan, yang jadi lokasi klimaks (C3 "the streets move", 9,4 jt)
+
+Pembuka tidak harus persis "In this world": "In my world" dan "In this city" juga jutaan (C3, C5, C7).
 
 Semua hook selesai dalam **≤ 3 detik**, dengan visual punchline atau dunia mustahil di layar sejak detik pertama.
 
@@ -112,6 +118,7 @@ Semua hook selesai dalam **≤ 3 detik**, dengan visual punchline atau dunia mus
 | E. Romansa serial | sedang | ~1,1 dtk | 90–110 dtk | ≥ 90% |
 
 Aturan umum: **tidak ada jeda "..."**; satu-satunya hening adalah setelah twist atau kemenangan. Shot tidak pernah > 1,6 dtk.
+Pengecualian: gaya punchline komedi/aksi (175–210 wpm, jeda ~1 dtk tepat setelah onomatope atau lelucon), lihat `riset/NARASI_INTONASI.md` §2.
 
 ## 5. Perangkat visual yang berulang
 
