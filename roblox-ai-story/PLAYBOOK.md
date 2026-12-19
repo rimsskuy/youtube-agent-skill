@@ -6,6 +6,11 @@ pilihan user + profil kreator top di TikTok dan Instagram.*
 **Baca file ini PERTAMA setiap kali diminta membuat video cerita Roblox.** MC channel **ARKA** (`MASCOT.md`, `mc-arka/arka.js`) wajib muncul di setiap video sebagai narator "aku", dengan kostum terkunci (Bimo sudah diarsip). Pilih sub-genre, isi template naskah,
 cek angka tempo, lalu pilih jalur produksi. `STYLE_GUIDE.md` berisi detail teknis renderer.
 
+**Riset terbaru (19 Des 2026), wajib: `riset/README.md`.** 33 video YouTube dan 20 video TikTok
+dibedah per kalimat; berisi aturan naskah (`riset/NASKAH.md`), narasi dan intonasi
+(`riset/NARASI_INTONASI.md`), animasi/kamera/model (`riset/ANIMASI_KAMERA_MODEL.md`), dan pola TikTok
+(`riset/TIKTOK.md`). Kalau berbeda dengan file ini, riset 19 Des yang lebih baru.
+
 **Wajib baca juga: `QUALITY_SETTINGS.md`** (riset Des 2026) sebagai tampilan default: master 4K60, tiga look cahaya
 (cerah, hangat, malam), wajah di detik pertama, caption, pitch suara, dan rumus cerita 7 langkah. Kalau berbeda dengan aturan
 lama di sini, keduanya tetap berlaku; yang di `QUALITY_SETTINGS.md` lebih baru. Tabel perbedaannya ada di `STYLE_GUIDE.md` §0.

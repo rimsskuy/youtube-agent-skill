@@ -5,6 +5,12 @@ Disusun dari video referensi milik pemilik repo dan riset format Roblox story ya
 
 ---
 
+## 00. Riset terbaru 19 Des 2026: `riset/README.md`
+
+33 video YouTube + 20 video TikTok dibedah per kalimat, dengan ukuran gerak, nada, dan jeda.
+Aturan wajib ada di `riset/NASKAH.md`, `riset/NARASI_INTONASI.md`, `riset/ANIMASI_KAMERA_MODEL.md`,
+dan `riset/TIKTOK.md`. Ringkasnya juga di bagian atas `QUALITY_SETTINGS.md`.
+
 ## 0. Wajib baca: `QUALITY_SETTINGS.md` (riset Des 2026, tampilan default)
 
 Sebelum menulis naskah atau menyentuh scene, baca **`QUALITY_SETTINGS.md`** di folder ini. File itu adalah
@@ -29,6 +35,9 @@ Kalau ada aturan lama di bawah yang berbeda, **keduanya tetap berlaku sebagai pi
 | Caption | Archivo Black 76 pt, kuning `#FFD700` | Montserrat 900 120 px, kuning `#FFD400` |
 | Suara | atempo ±1,3× | asetrate ×1,12 lalu atempo 1,07 |
 | Cahaya | Preset per genre (§4), exposure 0,82 | Tiga look `cerah` / `hangat` / `malam` |
+| Gerak (19 Des) | Tidak diatur | Gerak dalam shot p50 ≥ 6, frame diam ≤ 12% (`riset/ANIMASI_KAMERA_MODEL.md`) |
+| Jeda narasi (19 Des) | Tanpa jeda "..." sama sekali | Jeda 0,45–0,6 dtk di akhir kalimat, maksimal 3 jeda ≥ 0,8 dtk (`riset/NARASI_INTONASI.md`) |
+| Naskah (19 Des) | Rumus 7 langkah | Tambahan: 6 rumus pembuka, ≥ 2 tanam-bayar, katalog twist (`riset/NASKAH.md`) |
 
 ---
 

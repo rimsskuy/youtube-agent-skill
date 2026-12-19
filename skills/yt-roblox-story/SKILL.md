@@ -9,6 +9,30 @@ description: >-
 
 # yt-roblox-story
 
+**Newest research, read first (19 Dec 2026): `roblox-ai-story/riset/README.md`.** 33 YouTube videos
+(2.8–44M views) and 20 TikTok videos (4–113M) dissected line by line, plus measured motion, pitch and
+pauses. It holds four detailed guides that every new video must follow:
+`riset/NASKAH.md` (script), `riset/NARASI_INTONASI.md` (voice and intonation),
+`riset/ANIMASI_KAMERA_MODEL.md` (animation, camera, model shapes, light) and `riset/TIKTOK.md`.
+Gates from it (a video that fails one is not finished):
+- **Motion:** in-shot motion p50 ≥ 6 and still frames ≤ 12%, measured with
+  `python3 roblox-ai-story/riset/cmp/metrics.py out.mp4` on the 4-second sample and the preview.
+  Top YouTube median is 8.3 / 6%; Pedang Terkutuk v3 measured 1.6 / 32% (that is why it looked stiff).
+  Every shot has a moving camera (push-in, dolly, orbit, follow) plus handheld noise and spring lag;
+  every character breathes, blinks every 2–6 s, shifts weight every 3–6 s, moves with anticipation,
+  overshoot and overlapping hair/accessories, with random phase per character (code in the guide).
+- **Frame 0 moves and shows the world rule** (no still first frame; at most one cut in 1.5 s).
+- **Voice:** ~270 words/min (Indonesian: 5.5–6.5 syllables/s), sentence-end pauses 0.45–0.6 s,
+  at most three pauses ≥ 0.8 s (after a shock number, a punchline, before the last line);
+  pitched-up narrator; short sentences with the key word last; 3–5 short character voices for
+  comedy/adventure; villains speak calmly. Ask which voice source to use first (owner rule).
+- **Script:** rule + exception ≤ 3.5 s; one world-building technique; at least two plant/payoffs;
+  turning point at 35–47%; a twist that flips the rule's meaning; bookend line or story-themed CTA.
+- **Models:** rounded (beveled) blocky bodies, textured clothes, readable silhouettes, dense
+  "built per place" sets with props; every noun the script names is on screen.
+Where these differ from older notes below, the 19 Dec guides are newer and win (for example the
+older "no pauses at all" becomes "pauses only at the three key moments").
+
 **Required reading, and the default look for every new video:** `roblox-ai-story/QUALITY_SETTINGS.md`
 (Dec 2026 research, 351 Shorts with 1M+ views): 4K60 master (2160x3840), three lighting looks
 (`cerah`, `hangat`, `malam`), a big face on screen within the first second, Montserrat 900 captions,
@@ -51,6 +75,8 @@ The first remake felt weak mainly because it missed these:
 
 ## Steps
 
+0. **Read** `roblox-ai-story/riset/README.md` and the four guides; ask the owner which voice
+   source to use (ElevenLabs, Google AI Studio in his Chrome, or OpenMontage TTS on his PC).
 1. **Script.** Follow the hook structure in STYLE_GUIDE §1: a world rule in the first 3
    seconds, life under that rule, the character, the conflict, the twist, a cliffhanger,
    and a question as the CTA. Write a scene table with time, visual, narration and
@@ -61,10 +87,12 @@ The first remake felt weak mainly because it missed these:
    functions in `scene.js`, reusing `makeChar`, the texture helpers and the lighting
    presets. Do not drop back to sharp-edged boxes, flat colours, or a missing
    sky, shadows, DOF or grade.
-4. **Check stills** for every scene with `node render.mjs stills 24 "t1,t2,..." tl.json`
+4. **Check motion**: render the 4-second sample, run `riset/cmp/metrics.py`, and fix the
+   animation until in-shot motion p50 ≥ 6 and still frames ≤ 12% (see `riset/ANIMASI_KAMERA_MODEL.md` §7).
+5. **Check stills** for every scene with `node render.mjs stills 24 "t1,t2,..." tl.json`
    and fix any shot where an object hides the subject.
-5. **Render and build** with `python3 build.py <take> narration.mp3 second-voice.mp3 out.mp4`.
-6. Deliver the MP4 directly to the owner. He does not want to go looking for files.
+6. **Render and build** with `python3 build.py <take> narration.mp3 second-voice.mp3 out.mp4`.
+7. Deliver the MP4 directly to the owner. He does not want to go looking for files.
 
 ## Notes
 

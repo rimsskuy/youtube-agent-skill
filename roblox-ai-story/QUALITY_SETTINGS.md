@@ -3,6 +3,21 @@
 Sumber: 351 Shorts 1 juta+ view di 17 channel, frame asli 17 video, 7 tutorial YouTube, plus bedah cerita 20 video (2,8–29 jt view).
 Melengkapi baseline skill roblox-3d-video (1080x1920 60fps, motion blur, SMAA, GTAO, bloom, grade, vignette, grain). Jangan turunkan kualitas.
 
+## Riset 19 Des 2026 (wajib, lebih baru): gerak, narasi, naskah
+Detail di `riset/README.md` dan empat panduan di folder `riset/`.
+- **Gerak dalam shot p50 ≥ 6, frame diam ≤ 12%** (ukur: `python3 riset/cmp/metrics.py video.mp4`).
+  Median 13 video YouTube top 8,3 / 6%; Pedang Terkutuk v3 1,6 / 32%.
+- Kamera: tiap shot bergerak 5–15% jarak kamera–subjek per detik + handheld noise 0,3–0,8°
+  (horor 1,5–3°) + kamera menyusul target lewat pegas 1,5–2,5 Hz.
+- Karakter: napas 0,22–0,3 Hz amplitudo 1–1,5%; kedip acak 2–6 dtk selama 120–160 ms;
+  geser berat badan tiap 3–6 dtk; antisipasi 15–25% selama 3–6 frame; overshoot pegas redaman
+  0,5–0,7; rambut/aksesoris pegas 3–5 Hz redaman 0,4–0,6; fase dan frekuensi acak ±15–25% per orang.
+- Narasi: ~270 kata/menit, jeda akhir kalimat 0,45–0,6 dtk, maksimal 3 jeda ≥ 0,8 dtk;
+  nada narator dinaikkan (median video top ~186 Hz); mix musik 21 dB di bawah suara,
+  master −14 LUFS (video kita v3 terlalu panas, p50 −15 dBFS).
+- Model: badan blocky dengan sudut dibulatkan (bevel 4–8%), baju bertekstur, siluet khas,
+  set padat "per tempat".
+
 ## Kualitas unggahan
 - Master unggah 4K 60fps (2160x3840). 38 dari 50 video teratas 4K60; median 4,7 jt vs 2,4 jt untuk 720p.
 - Render asli 4K kalau mesin kuat, kalau tidak upscale frame 1080 dengan lanczos.
