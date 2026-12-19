@@ -1,15 +1,14 @@
 # The Sword Picks (Arka ep. 1) — remake of "Bimo Pedang Terkutuk"
 
 MC: **Arka** (MASCOT.md, `mc-arka/arka.glb`). Sub-genre B (absurd-comedy kingdom) with a creepy twist.
-Formula check (RISET_ANIMASI_HD.md §7 + roblox-story-viral): rule in sentence 1 · 6 visual proof examples, last absurd ·
+Formula check (riset/NASKAH.md + RISET_ANIMASI_HD.md §7 + roblox-story-viral): rule + exception in one breath ≤3.5 s (frame 0 already shows the sword moving) · 6 visual proof examples, last absurd ·
 narrator promise at ~12 s · planted detail (three hums + Grandma's line) paid off twice · emotional stake at ~40% (job =
 Grandma's rent) · turn at ~55% · twist flips the rule · ends on twist + hum callback + "Part two?".
 Signature sound: hum-hum-hum (3 notes, used 4×). Catchphrase "Noted." once with `pinTap` + face `noticing`.
 Light plan: hangat-siang netral (0–30 s) → senja oranye-ungu saat ulang tahun Hendra (30–45 s) → malam biru + cahaya hijau-pucat dari lubang batu (45 s–end).
 
-## Narration (248 words → 57–60 s at 1.2× tempo, voice ElevenLabs young male, deadpan)
-In this kingdom, whoever pulls the sword out of the rock becomes king.
-One problem. The sword picks.
+## Narration (244 words → 54–56 s ≈270 wpm, voice Google AI Studio Puck, deadpan)
+In this kingdom, whoever pulls the sword becomes king. It hates everyone. Except me.
 Prince Hendra tried. It threw him into the fountain.
 The blacksmith tried. It shaved off half his beard.
 The royal wrestler tried. It tied his shoelaces together.
@@ -38,8 +37,8 @@ And it was humming again. Part two?
 ## Shot list (one shot per sentence, avg 1.2 s; ≤15% face close-ups)
 | # | Line | Shot | Pose / animation | Light |
 |---|---|---|---|---|
-| 1 | In this kingdom… becomes king | Drone push-down onto square, sword in rock center, crowd 15 NPC | crowd idle breathing, flags wave | siang netral |
-| 2 | One problem. The sword picks. | Low medium on sword, slow push-in | sword glints once | siang |
+| 1 | In this kingdom… Except me. | Drone push-down onto square, sword in rock center, crowd 15 NPC | crowd idle breathing, flags wave | siang netral |
+| 2 | (same line, "Except me") | Quick cut: Arka passes, sword leans toward him | sword tilts, Arka deadpan | siang |
 | 3 | Hendra… fountain | Medium: Hendra pulls (anticipation crouch) → flung, splash | overshoot fly, legs trail | siang |
 | 4 | Blacksmith… beard | Medium-close: half beard drops | head jerk back, hands to chin | siang |
 | 5 | Wrestler… shoelaces | Wide: wrestler steps, falls flat | arms windmill, settle | siang |
