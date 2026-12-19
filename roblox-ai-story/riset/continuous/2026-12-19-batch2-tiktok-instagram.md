@@ -281,3 +281,11 @@ Transkrip: `transkrip/C14-H847OFazjeo.txt`. 247 wpm, tanpa jeda panjang.
   "O rank detected. Destroy him." (akhir perintah dari pihak lawan = cliffhanger Part 2).
 - Pelajaran: dalam 58 dtk muat aturan, skala, upacara, ejekan, kebangkitan, dan ancaman baru. Huruf/simbol rank di luar daftar ("O", "null",
   biru yang "isn't even on the list") adalah pembayaran standar format ini.
+
+### Siklus hidup tren (virlo.ai, data per 18 Des 2026)
+- "In this town everybody goes out partying except me" (meme huss): pertama terlihat 27 Okt 2026, 1.807 video dari 1.581 kreator, status
+  **Fading** (memudar) per Desember; satu contoh masih 9,1 jt.
+- Varian baru yang muncul di daftar Desember: "In this town everyone plays GTA 6 except me", "In this town everyone gets a sweater on December 3rd".
+- Pelajaran: meme suara/tren berumur sekitar 4–7 minggu dari lahir sampai memudar. Format dasar "In this town/world" (aturan dunia + cerita)
+  tetap hidup lebih lama karena bergantung pada ide, bukan suara. Saat memakai meme suara, cek statusnya dulu (naik/puncak/memudar) dan
+  pakai varian baru minggu itu (misalnya acara musiman atau game yang sedang ramai).

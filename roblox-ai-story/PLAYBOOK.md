@@ -294,7 +294,7 @@ Mayoritas jutaan view tetap 120–177 dtk. Mulai seri baru dengan format cerita;
    a dance, like rate 21%).
 3. Untuk kanal kita: rencanakan campuran mingguan, **video meme/lagu pendek** (pengikut baru, share) dan **video cerita
    > 60 dtk** (retensi, simpan, bayaran TikTok).
-4. Lirik dan meme harus yang sedang naik minggu itu; cek halaman tren TikTok sebelum menulis. Di YouTube dan Reels,
+4. Lirik dan meme harus yang sedang naik minggu itu; cek halaman tren TikTok sebelum menulis. Meme suara berumur ~4–7 minggu (huss: lahir 27 Okt, memudar Desember); format "In this world" berbasis ide bertahan lebih lama. Varian musiman dan game yang sedang ramai muncul tiap minggu ("everyone plays GTA 6 except me", "everyone gets a sweater on December 3rd"). Di YouTube dan Reels,
    video cerita teratas memakai narasi sendiri ("Original audio"), bukan lagu.
 
 ### 8.10 Visual dan caption (tambahan, lengkapi STYLE_GUIDE)
