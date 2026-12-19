@@ -1,0 +1,1 @@
+aishift.id CR8, 20 dtk, tanpa narasi tertempel: judul "Nissan Skyline R34 — Codex + ~~Blender~~ Three.js — Render 90x lebih cepat dari Blender"; blockout pastel low-poly (0-8 dtk) lalu versi HD hutan basah (8-20 dtk). Angka dari caption: Three.js ±10 menit vs EEVEE ±15 jam vs Cycles ±5,5 hari, 600 frame 1080p, i5-1135G7 Iris Xe 16 GB.

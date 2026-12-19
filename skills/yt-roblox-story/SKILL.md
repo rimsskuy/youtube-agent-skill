@@ -86,13 +86,21 @@ The first remake felt weak mainly because it missed these:
 1. **Script.** Follow the hook structure in STYLE_GUIDE §1: a world rule in the first 3
    seconds, life under that rule, the character, the conflict, the twist, a cliffhanger,
    and a question as the CTA. Write a scene table with time, visual, narration and
-   on-screen word.
+   on-screen word. Then run the four-step rewrite from PLAYBOOK §9.3 (stakes = someone to
+   root for + what they lose + time; big question; head fake from one real detail; re-hook
+   chain of at least 3 loops), keeping every world fact. Read the first two lines aloud: they
+   must raise one question.
 2. **Voice.** Use ElevenLabs `eleven_v4` with emotion tags. Keep the word timings the
    tool returns, because `build.py` turns them into captions and scene cuts.
 3. **Scene.** Copy `roblox-ai-story/` to a working folder. Add or adjust scene
    functions in `scene.js`, reusing `makeChar`, the texture helpers and the lighting
    presets. Do not drop back to sharp-edged boxes, flat colours, or a missing
-   sky, shadows, DOF or grade.
+   sky, shadows, DOF or grade. Build every set in the six layers of STYLE_GUIDE §10.1
+   (sizes, shapes, materials, clutter in frame, one practical lamp + MC face key, slow push-in).
+   Write every important motion as numbered lines with `directed.js` (anticipation, one-gravity
+   fall, squash 15% hold 7 frames, 20 px shake, dust ring, near-first hop ripple, 1 s crouch,
+   follow-through on hoodie strings and hair pins). Read `mc-arka/NOTES.md` (Fix/Keep) first
+   and add what the owner says after each video.
 4. **Check motion**: render the 4-second sample, run `riset/cmp/metrics.py`, and fix the
    animation until in-shot motion p50 ≥ 6 and still frames ≤ 12% (see `riset/ANIMASI_KAMERA_MODEL.md` §7).
 5. **Check stills** for every scene with `node render.mjs stills 24 "t1,t2,..." tl.json`
@@ -104,6 +112,14 @@ The first remake felt weak mainly because it missed these:
    sentence + one emoji, 2–5 hashtags, and for TikTok a caption question that uses a story detail.
    The same video got 1.4M on TikTok and 10.77M on Instagram (`riset/continuous/2026-12-19-batch2-tiktok-instagram.md`),
    so never judge an idea from one platform. If a video takes off, make the sequel within 1–3 days.
+
+### Per-scene check from Reels research CR1–CR13 (PLAYBOOK §9, STYLE_GUIDE §10)
+- TIMING: anticipation before every big action, follow-through after, a hold after impacts.
+- LIGHT: one warm key, the rest in shadow; MC face has its own motivated key; rim light separates MC.
+- SOUND: a hit on every contact; a 0.3–0.6 s silence before the jump, reveal or twist.
+- SET: closed room, clutter inside the frame, bevelled edges, noise in colour and roughness.
+- NEW CHARACTER: character sheet first (6-colour palette, front/side, exploded view), self-score and loop 2–3 times,
+  rig, then an HTML viewer of all poses/expressions for QC; keep a NOTES.md with Fix/Keep.
 
 ### Script checklist from continuous research (PLAYBOOK §8, check every item before recording)
 - Pick the format: micro (7–15 s), short (39–56 s) or story (100–177 s, must be > 60 s to earn on TikTok).

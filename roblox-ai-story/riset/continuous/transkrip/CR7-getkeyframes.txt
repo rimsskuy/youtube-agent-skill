@@ -1,0 +1,5 @@
+getkeyframes, 30 dtk, teks narasi tertempel (per 0,45 dtk; kata di kotak biru = kata kunci):
+0.5 This is what Claude makes when you ask for a video about click lighter. | 4.1 And this is what it makes with Keyframes. | 6.3 Same Claude, same idea.
+8.1 On its own, it doesn't know what a good video looks like, so you get something pretty generic. | 12.6 So it needs a system, and we spent hundreds of hours building one for ourselves.
+17.5 The first three videos we used it, hit 24 million views. | 22.0 So the Claude you already pay for can make your videos now. | 25.2 It just needs Keyframes. | 26.5 Link in bio.
+Gaya caption: 2 baris, kata yang sedang diucapkan putih tebal, kata lain abu, kata kunci diberi kotak biru; latar hitam; maskot kartun 3D di bawah.

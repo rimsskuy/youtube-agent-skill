@@ -1,0 +1,12 @@
+lucasmill.dev, 82 dtk, wajah kamera + caption 2-4 kata dengan kata kunci kotak biru; dibaca per 0,45 dtk ([ ] = terlewat):
+0.0 If your Roblox assets look like AI slop, it's because they are, and I'm gonna show you how to fix it.
+5.5 No, you don't need a $100 Claude plan, [or] three different subscriptions. I promise you, you can make all of this super easy with a $20 chat plan.
+11.2 First of all, you need a custom skill. Your agent needs to understand a few things. They need to understand the colors you want, the geometry of the model, and an exploded view. That's it. And my skill will do all of that for you. (layar: /ccs "Creature Character Sheet": Color palette, Body views FRONT/LEFT, Exploded view)
+20.2 A common problem I hear all the time is that Claude struggles to make decent textures. (24-29: "So here is [the original model Claude made] ... that Codex added [painted textures]")
+30.1 If you're gonna take a single thing from this video, forget everything that I just said. The key is to ask your AI to keep notes of this entire process. Remember it in a .md file so that it records things like the mistakes that it makes and the things I liked for future iterations. (Gorecrest.md: "# Model notes" / Fix: Mask covers nostrils / Keep: Cracks in the skull)
+41.4 [Codex] ... it's more efficient and it makes better results. I only use Astra 6.3 now, but I used to have Claude create these construction sheets. I'd also have Claude build the model, [then] self-score, loop it a few times to improve.
+51.4 The last step is to have your agent take the model, rig it in headless Blender. That way it can repeat this self-learning loop and give your model an idle animation, a walk animation, attack animation, or anything else you might need for it.
+63.7 Oh, and one more piece of sauce too, is to ask your agent to make a viewable HTML file (Geode Pets.html) with a 360° view so that you can see all of the animations, all the improvements, all on the same screen.
+72.6 Finally, just add in some VFX and decent lighting, and then you should end up in-game with something like this.
+77.0 There's a few [prompts] ... So if you want those [comment] "prompt" [for the prompt + tips] and then I'll just [send it].
+Musik berlisensi ("silliest of them all" / xylz) di bawah suara.

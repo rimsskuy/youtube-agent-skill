@@ -24,6 +24,12 @@ pilih satu gaya narasi (cepat 270–295 wpm atau punchline 175–210 wpm); frame
 dari akhir cerita; teks di dalam dunia; prop per kalimat; warna kata kunci caption = warna benda yang disebut.
 Gerak video baru yang diukur: inShot p50 2,8–10,0 (median ~6), still 0–3% → target QC ≥ 6 dan ≤ 12% tetap berlaku.
 
+## Riset CR1–CR13 (19 Des 2026, Reels kiriman pemilik): realisme dan gerak terarah
+- Set wajib enam lapis (ukuran → bentuk → bahan → clutter → satu lampu → push-in), lihat STYLE_GUIDE §10.
+- Gerak penting berangka lewat `directed.js` (10 uji `node --test directed.test.mjs`); TIMING · LIGHT · SOUND dicek per adegan.
+- Naskah melewati 4 langkah (stakes, big question, head fake, re-hook) di PLAYBOOK §9.3 sebelum rekam suara.
+- Setiap tokoh/set punya `NOTES.md` (Fix/Keep).
+
 ## Kualitas unggahan
 - Master unggah 4K 60fps (2160x3840). 38 dari 50 video teratas 4K60; median 4,7 jt vs 2,4 jt untuk 720p.
 - Render asli 4K kalau mesin kuat, kalau tidak upscale frame 1080 dengan lanczos.

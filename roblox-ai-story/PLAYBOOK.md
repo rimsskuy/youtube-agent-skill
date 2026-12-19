@@ -324,6 +324,42 @@ Mayoritas jutaan view tetap 120–177 dtk. Mulai seri baru dengan format cerita;
 - Kata kasar. Kekerasan berdarah (pakai "Gulp!", "folded it like a napkin", "turned into gravel").
 - Menyalin naskah atau aset kreator lain kalimat demi kalimat; ambil kerangka beat, tulis semua kalimat baru.
 
+## 9. Cara membuat yang terarah (riset 14 Reels Instagram CR1–CR13, 19 Des 2026, wajib)
+
+Sumber lengkap: `riset/continuous/2026-12-19-batch3-instagram-14-reels-cr.md` dan `transkrip/CR*.txt`.
+
+### 9.1 Direct, jangan describe (CR2, CR3)
+- Prompt panjang tidak membuat animasi berbobot; yang membuat berbobot adalah "ratusan pilihan yang tidak dibuat prompt". Setiap gerak penting ditulis sebagai baris **berangka**.
+- Pendaratan/benturan berat memakai 6 baris (`directed.js` → `landing`, `shadowGrow`, `cameraShake`, `dustRing`, `hopRipple`): bayangan tumbuh 10 frame sebelum mendarat; satu gravitasi (lambat di atas, tercepat saat benturan); squash 15% tahan 7 frame + guncang 20 px di frame benturan; cincin debu + retakan; benda sekitar meloncat dekat-dulu, jauh lebih kecil; tahan jongkok 1 dtk lalu bangkit pelan.
+- Sebelum aksi besar ada antisipasi (jongkok/tarik mundur, `anticipation`); setelah berhenti, bagian gantung tetap berayun (`followThrough`: tali hoodie, jepit rambut Arka, lonceng, ekor). Tanpa dua ini gerak terlihat robot.
+
+### 9.2 Tiga sumbu per adegan: TIMING · LIGHT · SOUND (CR2)
+- **Timing:** antisipasi + follow-through + jeda (tahan 7–24 frame setelah benturan).
+- **Light:** satu cahaya hangat utama, sisanya bayangan, "supaya penonton tahu harus melihat ke mana".
+- **Sound:** satu bunyi di setiap kontak (langkah, kuku, pukulan) + **satu ketukan hening sebelum aksi besar** (lompat, reveal, twist).
+
+### 9.3 Empat langkah naskah (CR4) dipasang di template "In this world"
+Jalankan pada naskah sebelum rekam suara, dengan prompt ini (fakta dunia jangan diubah):
+> Rewrite my script in four steps. 1. Give me someone to root for, what they could lose and how much time they have. 2. Make me wonder what happens next. 3. Find a real detail that changes what I expect. 4. As soon as you answer one question, open the next one. Keep the facts. If anything's missing, ask me for it.
+
+| Langkah | Di format kita | Contoh |
+|---|---|---|
+| Stakes (tokoh + taruhan + waktu) | Kalimat 1–2: aturan dunia + apa yang hilang dari MC + tenggat | "In this world, your shadow leaves at midnight on your 16th birthday. Mine had 3 hours left." |
+| Big question | Pertanyaan yang muncul sendiri di kepala dalam 3 dtk | "...and it had never once followed me." → kenapa? |
+| Head fake | Satu **detail nyata** yang membalik harapan A → B (bukan twist acak) | Bayangan ternyata tidak pergi, ia menunggu orang lain |
+| Re-hook berantai | Setiap jawaban membuka pertanyaan baru; minimal 3 loop dalam 60–90 dtk | jawaban di 25 dtk → pertanyaan baru di 26 dtk |
+
+Uji cepat: baca dua baris pertama keras-keras; harus ada satu pertanyaan yang ingin dijawab penonton. Taruhan tidak harus hidup-mati, cukup relevan untuk penonton remaja (teman, rahasia, nilai, rumah).
+
+### 9.4 Enam lapis set dan catatan iterasi (CR1, CR5)
+- Set dibangun berurutan: ukuran → bentuk → bahan → clutter → satu lampu → push-in pelan. Detail angka di STYLE_GUIDE §10.
+- Setiap tokoh dan set punya `NOTES.md` dengan dua daftar: **Fix** (kesalahan yang jangan diulang) dan **Keep** (yang disukai pemilik). Baca sebelum iterasi, tulis setelah pemilik memberi komentar. Contoh pertama: `mc-arka/NOTES.md`.
+- Tokoh baru: lembar karakter dulu (palet 6 warna, tampak depan/samping, exploded view), lalu model, lalu nilai sendiri dan ulangi 2–3 kali, lalu rig, lalu viewer HTML semua pose/ekspresi untuk QC.
+
+### 9.5 Distribusi tambahan (CR1, CR13)
+- Penutup Instagram boleh berupa pertanyaan pilihan A/B ("kamu pilih yang mana?") atau CTA komentar satu kata. Jangan meminta like.
+- Format "FROM THIS / TO THIS" (blockout vs jadi) cocok untuk video di balik layar channel (opsional), bukan untuk cerita.
+
 ## Sumber dan keterbatasan
 
 Diukur langsung pada 6 Desember 2026 dari halaman TikTok (transkrip + deteksi potongan per 0,2–0,25 dtk) dan
