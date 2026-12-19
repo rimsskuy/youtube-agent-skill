@@ -1,4 +1,36 @@
-# TikTok: bedah per video (19 Des 2026)
+# TikTok: pola khusus dan bedah per video (19 Des 2026)
+
+Gabungan riset 6 Des (13 video TikTok diukur, lihat `../DEEP_RESEARCH.md`) dan 19 Des
+(7 video, TT1–TT7, di bawah). Data akun dari halaman profil di Chrome user.
+
+## Pola khusus TikTok
+
+1. **Lotre per unggahan.** Akun kecil bisa meledak: @vette_tv 5,7 rb pengikut → 5 jt view
+   (unggahan lain 300–12 rb); @merlassar 283 video, mayoritas < 2 rb view, satu 9,9 jt.
+   @larpniverse cuma 37 video → 113 jt. Artinya: unggah sering, setiap video tiket baru,
+   dan ulangi premis yang menang (@unemployedsteve membuat varian "cuaca per jalan" 10 hari
+   kemudian, tetap 4,1 jt).
+2. **Kualitas file bukan penentu.** Video asli tren (113 jt) 576x1024, ~634 kbps; TT1 720p.
+   (Kanal kita tetap 4K60 sesuai aturan user; catatan ini hanya bukti bahwa cerita dan audio
+   yang menentukan.)
+3. **Audio tren dan meme.** TT1 menyelipkan lagu rap tren ("Savage") sebagai plot; TT4/TT5
+   menunggangi chant "hush hush hush" dengan tag #huss #husshusshuss. Chant atau lagu memberi
+   jeda 3–9 dtk tanpa narasi = ruang montase.
+4. **Lebih lambat dari YouTube top**: rata-rata shot ~1,45 dtk (YouTube 0,98), frame diam ~30%,
+   158–249 wpm. Tapi frame 0 tetap menunjukkan aturan dunia (jalan dibelah badai/cerah,
+   monster raksasa menari).
+5. **Durasi 66–113 dtk**, paling sering ~70 dtk.
+6. **Caption TikTok** = aturan + 1–2 emoji ("...except me 👀📬") atau pertanyaan untuk
+   penonton ("WHICH STREET WOULD YOU LIVE IN???"); 4–5 hashtag: #roblox #inthistown
+   #robloxstory #robloxanimation #storytime #fyp #viral + tag tren.
+7. **Rasio interaksi video top**: like 13–17% dari play (TT4/TT5/TT1 asli), share 2,5–8,8%
+   (TT1 8,8% karena lagu), save 1–2%. Komentar paling banyak dari narator naif/innuendo (TT5,
+   18 rb) dan dari video asli (268 rb).
+8. **Teks layar** 2–3 kata per kartu dengan kata kunci kuning (TT2) atau 1 kata putih besar.
+9. **Sound "original sound"** di semua video top: kreator mengunggah mix sendiri (narasi +
+   musik), bukan sound library TikTok, kecuali saat menyelipkan lagu tren di dalam mix.
+
+## Bedah per video
 
 Source list of TikTok creators: virlo.ai "Roblox Storytelling" agent (2.6K videos, 2.6B views, as of 3 Dec 2026): breakout TikTok @neyroblox23 (80.6K followers, avg 3.2M), @ujpupp (1.8K followers, avg 387K, 6 breakouts); top TikTok posts @vette_tv 4.5M (dancing town), @unemployedsteve 3.6M (seasonal street division), @emmieparker278 1.8M (imaginary friend woods), @sexjanic 1.7M (murder mystery), @beantalesclips 568K (name-initial superpower), @merlassar 9.9M ("in this town everyone can build anything out of thin air but only 100 blocks a day..."). Instagram: @doom_scroll707 8.2M ("In this town, the day before you die, your shadow disappears."), @andystoriesyt 5.6M (wall between rich and poor side), @hessblox 4.4M (every seven years we throw one kid into the sea for the sea monster), @bellhollow.stories 1.5M sleepwalking horror. YouTube @cannonanimates 21.2M ("Ever since Asher was a kid, he could phase through anything."), @blockotown 162K subs avg 7M.
 
