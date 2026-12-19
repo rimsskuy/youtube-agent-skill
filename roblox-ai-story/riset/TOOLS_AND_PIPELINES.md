@@ -1,0 +1,16 @@
+# Alat, pipeline, dan sumber web (19 Des 2026)
+
+## Town Story Engine (free, MIT) github.com/CocajolaOffical/town-story-engine (cocajola.com article)
+- Claude Code + Blender + edge-tts (default) / Kokoro / ElevenLabs; 33 bundled R6-style characters; output 1080x1920 24fps; render 5-30 min per 60s.
+- plan.json per sentence: set, marks (where characters stand), actions on which word (w0,w2,w9 = word index), props, followers, shots. Engine animates with SPRING PHYSICS ("Potemer-style spring animation", bouncy; docs STYLE.md, ENGINE.md, BOUNCE_ANIMATION_GUIDE.md), auto camera, extras walking lanes, footsteps, effects.
+- Pacing rules: cut/camera change at least every 3s, hard cuts only; whoosh only on place change; segments 0.9-8s one place per beat group.
+- HOOK RULE: motion from frame 1 — a person moves 2.5+ studs in first second, or a prop travels 2.5+ studs, or a body changes size (girth +0.3); first 6 frames must not look like a still photo; max one cut in first 1.5s.
+- Framing QC: BACK (face turned >80° from lens fails), BLOCK (cast/prop between lens and subject; auto-rotate ±45/90/135° until clear), INSIDE (camera inside body), EDGE (head out of frame), TINY (subject <12% frame height), CLIP (extras pass through someone), PICTURE (script names a noun from picture_words.json that the beat doesn't show -> every concrete noun said must be on screen). Extras within 5.5 studs of lens hidden. Pop-ins only on cuts, never mid-shot. Spot shots never "close".
+- Foley automatic: footsteps per surface (gain 0.14), falls, landings, cloth; accents sparkle/ding/boing/rise/thud/fire_alarm; effects peak ~5 dB over voice RMS. Music 21 dB under voice, ducked under speech; ambience 26-34 dB under; master -14 LUFS; music instrumental only (verify with faster-whisper).
+- Captions: one word, lowercase, Fredoka Bold, white, thick black outline, soft shadow, pop-in; cap height 34/540 of frame width; baseline 61% down. No speech bubbles.
+- Grade preset "vivid" on every frame; preview 540x960 8 samples, final 1080x1920 32 samples.
+## Other tools seen
+- Toonwright $21.99 /roblox skill: local voice w/ word timings, 26 drawn faces that blink + change on the spoken word, 5 sets (suburb, school, home, lake, harbor), skies day/sunset/night/rain, cut ~1.5s.
+- In This World Academy (course): ChatGPT script from viral transcripts -> ElevenLabs voice (timing drives shots) -> Claude builds in Roblox Studio via MCP (sets, cast, camera, captions) -> record -> CapCut crop/speed-up/music. ~30 min/video. Channel claims 108.4M views Oct 2026, RPM $0.07.
+- ovideo: originals = Roblox Studio hand animation (catalog face packs, Studio animation editor / Moon Animator), screen-record, CapCut. RoShot Studio plugin (46 characters, 1080x1920, narrator + word captions).
+- cocajola story-ideation prompt: 20 concepts each w/ unique rule, hook, emotional conflict, escalating consequences, twist, ending; avoid generic superpowers & predictable school stories; rank by originality, emotional impact, visual potential, retention. QC prompt: check spacing, walk cycles, limb movement, poses, background detail, framing, lighting, clipping, consistency, narration sync before final render. 90s formula 0-3 hook / 3-15 MC+problem / 15-35 consequences / 35-60 stakes / 60-80 twist / 80-90 ending.
