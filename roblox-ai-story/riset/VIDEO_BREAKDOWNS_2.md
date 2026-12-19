@@ -178,3 +178,15 @@ V36 wYHqkJD1Hx0 | Blocko | 22M (channel top with "Early Bird" 22M) | 170.5s | 10
 - Sacrifice + reversal: sister holds the wrench as frost climbs; villain lets go when he sees her; reveal his Poppy was lost because he let go once; resolution = "turn down to her speed"; final line echoes the planted ritual "Come on, slowpoke." (bookend callback).
 - 689 words 243 wpm, phrase 400, 160 phrases; pauses 0.6-0.8s only at count/number beats (8 long gaps in 170s); F0 med 185 Hz range 15 st; contours fall 49 rise 31 (story told mostly as falling declaratives with rising questions).
 - 173 shots avg 0.99 med 0.89 max 2.5; motion p50 7.9 p90 20; static 1%; lum 111.6 sat .49 (bright daytime, moderate sat).
+
+## V37 — Blocko "Early Bird" (22 jt)
+
+V37 kaN6pCDq7k8 | Blocko | 22M | 150.8s | 1080x1920 | "Early Bird ☀️"
+- Rule open: "In this town, whoever wakes up first each day gets to pick that day's weather" -> mechanic explained in 1 line ("the second your eyes open, you just say it out loud and the sky does it") -> 4 funny examples (grandma sunny and 75 + basketball tomatoes; 14 alarms before tests; staying up doesn't count; the rooster never won in 9 years).
+- "Me? I'm the deepest sleeper in town." (26s) = MC's FLAW, proven with 3 comic proofs (car, dentist, standing in lunch line) + mom quote "could sleep through a hurricane" (PLANT, paid off as the literal last line "I did.").
+- Sister Pia wakes him daily "wake up right in my ear" (plant for the climax device).
+- Villain = greedy adult who games the rule (umbrella store, picks hurricane, sells umbrellas for $100 from a rowboat smiling) -> escalation montage (bike floats past, then grandma's tomatoes = callbacks of the setup props).
+- Turn at 98s (65%): the flaw becomes the only solution ("you can't wake up if you never fell asleep... nobody could fall asleep except me"). Countdown device "3 2 1" + exact clock times (11:59 and 58 seconds) again.
+- Ending montage of restored normal + every setup item paid back (grandma's sunny days, snow day, birthday snow in July, rooster still loses) + final line = mom's quote fulfilled.
+- 574 words 229 wpm; phrase 400; F0 med 202 Hz (higher) range 15st; pauses 0.8-1.1s only at numbers/clock beats.
+- 117 shots avg 1.29 med 1.35 max 3.9; motion p50 5.6 p90 11.9; static 2%; lum 103 sat .61.
