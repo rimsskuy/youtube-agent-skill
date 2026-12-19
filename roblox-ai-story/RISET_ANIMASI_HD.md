@@ -1,7 +1,7 @@
 # Riset 20 video Roblox story 1M–17,5M views: animasi, cahaya, model, HD, naskah
 
 **Dibuat 19 Des 2026** setelah review video "Bimo Pedang Terkutuk" (dinilai kaku, terlalu oranye, bentuk benda/orang kasar).
-**WAJIB dibaca bersama `QUALITY_SETTINGS.md` sebelum membuat video Roblox apa pun.** Kalau ada yang bertentangan,
+**WAJIB dibaca bersama `QUALITY_SETTINGS.md` dan `riset/README.md` (riset 30+ video dari Claude Duet) sebelum membuat video Roblox apa pun.** Kalau angka di sini bertentangan dengan angka terukur di `riset/`, angka `riset/` yang menang. Kalau ada yang bertentangan,
 file ini menang untuk animasi, framing, cahaya dan bentuk model.
 
 Metode: 20 Shorts dari `research/data.tsv` (996K–17,5M views) diambil 8 frame merata per video (resolusi asli 1080x1920),
@@ -61,7 +61,7 @@ GreenBroRants 10M, R6Rants 9,1M, cannonanimates 5,5M) untuk naskah.
 
 ## 4. Animasi manusiawi (yang membuat video lama terasa kaku)
 
-Pengamatan frame beruntun: tokoh di video viral **tidak banyak bergerak**, tapi tidak pernah membeku. Rahasianya:
+**Koreksi 19 Des (diukur di `riset/ANIMASI_KAMERA_MODEL.md` dengan `riset/cmp/metrics.py`):** kesan "tokoh tidak banyak bergerak" dari potongan frame ternyata salah. Video top selalu bergerak: gerak dalam shot p50 **≥ 6**, frame diam **≤ 12%** (median top 8,3 / 6%). Kamera dan tokoh bergerak terus; pose tetap terbaca karena geraknya jelas, bukan karena diam. Gerbang ini WAJIB lolos sebelum sampel dikirim. Cara membuatnya hidup:
 1. **Napas idle selalu jalan:** torso naik-turun 1,5% tinggi, periode 3–4 dtk; lengan ayun ±3°; kepala mikro-gerak ±2° (noise pelan). Fase acak per karakter.
 2. **Pose-ke-pose:** satu pose kuat per kalimat (angkat tangan syok, tunjuk, tangan di kepala, tangan di pinggang). Transisi 6–10 frame dengan **ease-out + overshoot 8–12%** lalu settle 6 frame (prinsip anticipation + follow-through).
 3. **Antisipasi** 3–5 frame berlawanan arah sebelum gerak besar (jongkok sedikit sebelum lompat, tarik lengan ke belakang sebelum menunjuk).
@@ -70,7 +70,7 @@ Pengamatan frame beruntun: tokoh di video viral **tidak banyak bergerak**, tapi 
 6. **Kepala & mata dulu:** sebelum badan berbalik, mata (decal lookLeft/lookRight) lalu kepala, baru badan.
 7. **Jalan:** kaki menapak tanpa meluncur (langkah = kecepatan × durasi), pinggul naik-turun 2 kali per siklus, lengan berlawanan kaki.
 8. **Lip/jaw tidak wajib** (video viral tidak pakai lip sync); ganti ekspresi + anggukan kecil pada kata tekanan cukup.
-9. **Kamera:** tiap shot bergerak pelan (push-in 3–6% atau pan 2–4°) ATAU diam total; handheld noise hanya untuk panik/horor. Ganti shot di awal kata pertama kalimat.
+9. **Kamera:** tiap shot bergerak (push-in 6–12%, orbit 4–8°, atau dolly samping); diam total hanya jeda dramatis ≤ 1 dtk; handheld noise hanya untuk panik/horor. Ganti shot di awal kata pertama kalimat.
 
 ## 5. Framing
 
