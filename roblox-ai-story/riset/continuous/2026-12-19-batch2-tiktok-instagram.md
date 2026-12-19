@@ -1,0 +1,185 @@
+# Riset berkelanjutan, batch 2 (19 Des 2026): TikTok CT1–CT9 + Instagram CI1–CI2
+
+Lanjutan `2026-12-19-batch1-8-video-baru.md`. Penomoran: **CT** = TikTok, **CI** = Instagram Reels (riset berkelanjutan), supaya tidak bentrok dengan TT1–TT20 di `riset/TIKTOK.md`. Semua ID dicek belum pernah dibedah.
+
+Transkrip lengkap per kalimat (detik, suara tokoh, catatan jeda dan lagu) ada di `continuous/transkrip/CT*.txt` dan `CI*.txt`.
+
+## Cara ambil data
+
+- **TikTok:** halaman video di Chrome pengguna; angka dari data halaman (`__UNIVERSAL_DATA_FOR_REHYDRATION__` → itemStruct: putar, suka, share, komentar, simpan, durasi, resolusi, musik); teks dari subtitle otomatis TikTok (ASR, WebVTT). Lembar 18 frame dari elemen video.
+- **Instagram:** pencarian kata kunci "in this world roblox" di Chrome pengguna (sudah masuk akun), angka dari API web Instagram per Reel (putar, suka, komentar, share, durasi, tanggal); teks dari subtitle otomatis Instagram kalau tersedia (hanya 1 dari 5 Reel teratas punya).
+- **Share rate** = share ÷ putar. **Like rate** = suka ÷ putar. Di TikTok dan Reels, share adalah sinyal FYP terkuat (orang mengirim ke teman).
+- Catatan: ASR TikTok kadang salah dengar lirik lagu dan nama meme; bagian yang tidak jelas ditandai di transkrip.
+
+## Tabel angka TikTok
+
+| # | Akun | Judul singkat | Tgl | Durasi | Putar | Like rate | Share rate | Simpan |
+|---|---|---|---|---|---|---|---|---|
+| CT1 | talesbyyoshi | the monster dances first | 6 Des | 66 dtk | 10,8 jt | 16,7% | **5,0%** | 246,8 rb |
+| CT2 | laotiefilm | biggest fear follows you | 7 Nov | 169 dtk | 10,2 jt | 11,8% | 0,67% | 115,5 rb |
+| CT3 | solextales | everybody HUSSES except me (basket) | 18 Nov | 62 dtk | 5,2 jt | 10,0% | 3,5% | 42 rb |
+| CT4 | zaylento.yt | 24 people enter an arena (Part 1) | 11 Des | 160 dtk | 3,4 jt | 14,0% | 1,3% | 35 rb |
+| CT5 | roculstudios | color of your eyes = power | 1 Des | 106 dtk | 1,4 jt | 12,3% | 0,5% | 17,7 rb |
+| CT6 | ledblocks | money doesn't exist, everything costs a dance | 15 Des | 56 dtk | 8,9 jt (4 hari) | **21,3%** | 4,9% | 136 rb |
+| CT7 | bellhollow.stories | missing posters (Part 1) | 15 Des | 174 dtk | 11,4 jt (4 hari) | 9,6% | 0,35% | 56,5 rb |
+| CT8 | jexario | footprints glow at night | 29 Nov | 137 dtk | 12 jt | 14,2% | 1,2% | 115 rb |
+| CT9 | talesbyyoshi | everyone has to dance | 30 Nov | 70 dtk | 13,8 jt | 15,2% | **8,0%** | 276,6 rb |
+
+**Pola share rate:** video dengan **lagu/tarian/meme suara** (CT1, CT3, CT6, CT9) share 3,5–8%; video cerita murni (CT2, CT4, CT5, CT7, CT8) share 0,35–1,3% walau putarnya sama besar. Lagu tren membuat orang membagikan; cerita membuat orang menonton sampai habis dan menyimpan.
+
+## Tabel angka Instagram Reels (24 hasil pencarian, diurutkan putar)
+
+| Reel | Akun | Judul | Tgl | Durasi | Putar | Suka | Komentar |
+|---|---|---|---|---|---|---|---|
+| DgRDd4UzR3Z (CI2) | oddbloxx1 | Your Eye Color Decides Your Power | 28 Nov | 117 dtk | **10,77 jt** | 795 rb | 4,5 rb |
+| Dg2375boAmO (CI1) | inthisworld_ai | You got one phone call | 12 Des | 104 dtk | **9,61 jt** | 812 rb | 2,4 rb (share 160 rb) |
+| DfGAgWgMccG | robloxchiller | You Only Have Limited Words 🤐 | 29 Okt | 39 dtk | 2,61 jt | 100 rb | 753 |
+| Dg8dKi4Bl30 | bloxleoo.yt | Chess Decides Everything♟️ | 14 Des | 159 dtk | 2,48 jt | 264 rb | 1,5 rb |
+| DggGnd5u_AK | framethesis.studio | Day 1 of 30: you're as tall as the number of people who like you | 3 Des | 45 dtk | 2,10 jt | 65 rb | 959 |
+| DgIa1ZYMlkO | kyreblx | Your Toys Give You SUPERPOWERS 💥 | 24 Nov | 103 dtk | 1,98 jt | 113 rb | 216 |
+| De28jcOIG8A | ralphanimations | EVERYONE lives on a spaceship 😭 | 24 Okt | 171 dtk | 1,08 jt | 93 rb | 509 |
+| Dg-0kFARQmH | bloxleoo.yt | Chess Decides Everything Part 2 | 15 Des | 143 dtk | 802 rb | 103 rb | 657 |
+| Dgd7NNLJ53E | oddbloxx1 | Every Power Costs You Someone Who Loves You | 3 Des | 81 dtk | 784 rb | 63 rb | 73 |
+| Dg23jneBJZN | yashverse.ai | Whoever kills you owns you | 12 Des | 95 dtk | 753 rb | 39 rb | 91 |
+| DgThk4pOzR2 | liamzblox | I Hid My Hand From The Whole Town 🧤 | 29 Nov | 145 dtk | 678 rb | 28 rb | 17 |
+| Dg6caQhS9kr | rostoriezig | (part 1) Every Time Someone Dies A Baby Is Born | 14 Des | 77 dtk | 378 rb | 9 rb | 30 |
+| Dfus-J1paZu | mejirorblx | demons can't touch you unless you're scared | 14 Nov | 65 dtk | 298 rb | 30 rb | 323 |
+| DgCzp8VzyNs | gs_stud10 | your f1 team decides your life | 22 Nov | 44 dtk | 188 rb | 19 rb | 74 |
+| DgOf0Vxxf9d | whodatkabby | Dragons Hatch With a Rarity…🐉 | 27 Nov | 165 dtk | 187 rb | 16 rb | 25 |
+| (9 lainnya) | | | | | < 180 rb | | |
+
+## Temuan terbesar batch ini: video yang sama, platform beda, hasil beda 7,7×
+
+- **CI2 (Instagram, @oddbloxx1, 10,77 jt) adalah video yang sama persis dengan CT5 (TikTok, @roculstudios, 1,4 jt).** Lembar frame identik: kota Eropa dengan kastil biru, seragam sekolah biru dongker, gadis bermata emas di 2,5 dtk, perban putih, bola api di kelas, guru beruban, mata biru di akhir. Satu video, dua platform: Instagram 7,7× lebih banyak.
+- **WikoTales "Dragons Hatch With a Rarity" (C5, YouTube 3,5 jt)** juga ada di Instagram lewat akun lain (@whodatkabby, 187 rb) dengan judul yang sama.
+- **CT9 (13,8 jt) adalah tiruan kalimat demi kalimat dari TT1** (@vette_tv, sudah dibedah) diunggah sehari kemudian oleh akun lain; lalu akun itu membuat **sekuel sendiri** (CT1 "the monster dances first", 10,8 jt).
+- **Aturan:** setiap video kita **diunggah native ke tiga platform** (YouTube Shorts, TikTok, Instagram Reels), bukan hanya satu. Jangan menilai ide gagal dari satu platform. Unggah file bersih tanpa watermark aplikasi lain (panduan Clippie: platform menurunkan file ber-watermark aplikasi lain).
+
+## CT1 — talesbyyoshi, "in this town, the monster dances first..." (10,8 jt, share 5%)
+
+Sekuel dari CT9 (akun sama). Format "monster menari, pilih korban".
+- 0–10 Hook bertingkat: "In this town, the monster dances first. Then it points at something. If it doesn't like your dance, it eats you. First." (aturan dibuka sepotong-sepotong dalam 4 kalimat, tiap potong menambah taruhan; kata "First." dipisah sebagai kalimat sendiri).
+- 10–37 Tangga korban (lucu, cepat, tiap korban 2–4 dtk): dokter bedah ("Perfect"), polisi terpeleset ("Nope"), binaragawan ("Somehow perfect"), anjing, nenek ("One wobble. Gulp! Grandma!"). Onomatope "Gulp!" untuk kematian tanpa darah.
+- 37–48 Penemuan aturan tersembunyi: "It never picks at random. It picks whoever's watching." → MC menyuruh seluruh kota menutup mata, "Except me. It pointed at me. Good thing I practiced every night." (tanam latihan dibayar langsung).
+- 53–64 Twist balik ke rumah: "Then it turned to my house… I forgot. My sister. She can't dance." Penutup memparafrasekan pembuka: "In this town, the monster dances first. Tonight, my sister dances second."
+- Visual: monster bulu merah raksasa di atas kota (frame 0 = monster sudah bergerak di tengah kota penuh figuran), **spanduk teks di dalam dunia "THE MONSTER DANCES FIRST"** yang muncul berkali-kali (judul ditanam di set), panggung lingkaran merah-kuning di alun-alun, tiap korban menari di lingkaran kuning (spot light), kamera rendah dari bawah ke monster. Caption 1 kata HURUF BESAR putih garis hitam, ~65%. Gaya Roblox lebih halus (low-poly toon, bukan avatar asli).
+
+## CT2 — laotiefilm, "your biggest fear follows you everywhere" (10,2 jt, 3:4)
+
+**Rumus monster salah paham + twist kedua (cliffhanger "To be continued").**
+- 0–6 Hook: aturan + taruhan pribadi dalam 2 kalimat: "your biggest fear becomes a real monster that follows you everywhere. And mine has been trying to take my little sister for 6 years."
+- 6–21 Tangga contoh dengan pola "If you're scared of X, a giant X follows you": laba-laba, tetangga takut tinggi → "a floating cliff", ayah takut kehilangan uang → "a giant wallet with teeth" (contoh ketiga paling lucu). Satu aturan keras: "your fear monster can never leave you."
+- 22–51 MC (nama + umur "My name is Ethan. I'm 13."), asal ketakutan (adik hilang di mal 4 jam), deskripsi monster sebagai spek model ("12 feet tall, long black arms, no face… carries an empty pink backpack, the exact same backpack Lily was wearing"), detail menakutkan harian (berdiri di luar rumah tiap pagi, menatap jendela tiap malam). Tanam: "Lily isn't scared of it. Sometimes she even waves at it."
+- 51,9 (31%) Titik balik: pentas bakat sekolah, "boom", pintu auditorium terbuka.
+- 66–113 Kejar-kejaran dengan onomatope ("Boom, boom, boom", "crack"), pintu darurat terkunci, plafon runtuh → monster **menahan plafon dan menyelamatkan** = twist pertama (salah paham: monster melindungi).
+- 128–167 Twist kedua: monster gemetar ketakutan dan bersembunyi di belakang MC; di jendela ada gadis dengan wajah sama persis seperti Lily; Lily berbisik "I wasn't the only one who came back." → "To be continued."
+- Visual: format 3:4 (720×960) dengan bar hitam; frame 0 = monster tinggi hitam di samping rumah malam hari; monster tanpa wajah dengan tas pink; teks onomatope "BOOM!" grafis komik saat aksi; caption satu kata huruf kecil kuning dengan bayangan, ~65%. Gaya low-poly halus.
+
+## CT3 — solextales, "On This Team, Everybody HUSSES Except me" (5,2 jt, share 3,5%)
+
+**Menumpang meme suara tren "huss" (dari TT7) + meme angka "6 7" + latar basket.**
+- Rumus empat beat persis dari panduan tren: aturan ("everybody goes huss… Except me"), tangga contoh (pemain berhenti menembak dan huss di garis lemparan bebas; maskot "doesn't even have lungs"), pengecualian (MC latihan sungguhan "Sprints, push ups, free throws… Real practice hurts" dengan suara sendiri "Papa, papa, papa!"), bayaran.
+- Kebalikan pengecualian: di final semua kehabisan huss, MC "had a whole life of huss saved up" → huss pertama seumur hidup terdengar ke seluruh kota → 7 poin dalam 10 detik → skor 7–6 → pelatih: "6 7. I told you." (meme angka tren menjadi skor akhir = bayaran lelucon).
+- Visual: aula basket, stadion final penuh penonton, papan nama "CHAMPIONSHIP FINAL", teks neon "PA PA PA" dan "HUS" di dalam dunia, konfeti, karakter blok halus. Caption 1 kata huruf kecil putih kecil di ~70%.
+- Pelajaran: meme suara bisa dijadikan **mekanik dunia** (huss = sumber daya yang bisa habis). Untuk kanal kita: pakai meme yang sedang naik minggu itu sebagai aturan dunia, bukan sekadar lagu latar.
+
+## CT4 — zaylento.yt, "every year 24 people enter an arena (Part 1)" (3,4 jt)
+
+**Cerita ulang film terkenal (mirip The Hunger Games) dalam gaya Roblox + promosi kursus di tengah video.**
+- Alur film diikuti: 12 distrik (tiap distrik satu kalimat ciri), MC dari distrik termiskin (nama + "unfortunately that's where I live"), hadiah konkret "$100 million and their entire village receives free food forever", undian, adik terpilih, "Wait! I volunteer. Take me instead.", kereta mewah ke ibu kota, taruhan penonton kaya, arena, hitung mundur "Five. Four. Three… Two. One. Zero." → selesai Part 1.
+- **Promosi di detik 90,6**: "By the way, if you wanna make videos like this yourself, there's a full tutorial in my bio." (di tengah, setelah momen emosional, bukan di awal atau akhir). Caption juga berisi situs kursus. Kreator besar (zaylento, jexario) menjual kursus pembuatan video ini.
+- Visual: hutan lebat dari udara di frame 0, roda distrik warna-warni (infografis di dalam dunia), ladang, pabrik, rumah kayu reyot, panggung emas dengan uang $100.000.000, kereta peluru putih, kota emas futuristik, arena hutan; caption 1 kata kuning tebal ~65%.
+- Pelajaran: cerita ulang film/serial terkenal dengan "In this world" laku; bagi menjadi Part 1, 2, 3 dan berhenti tepat di hitung mundur.
+
+## CT5 / CI2 — roculstudios (TikTok 1,4 jt) = oddbloxx1 (Instagram 10,77 jt), "The color of your eyes determines your power"
+
+- 0–12 Hook + daftar kekuatan per warna mata (merah api, hijau menyembuhkan, ungu telekinesis, emas melihat gerakan sebelum terjadi, "Nobody plays tag with them." = lelucon deadpan) + mitos asal ("one person gave everyone their color long ago" = tanam twist).
+- 11,6 Pengecualian: "Everyone except me. I'm Zane. I got white bandages." + tanya-jawab dengan penonton ("Yes, I can see through them. No, I don't know how.").
+- 18–27 Tanam janji ibu: "Never take them off. Not if the sky falls. Promise me." (frasa "Not if the sky falls" diulang dua kali kemudian).
+- 29 Pembayaran harfiah: "Then one evening, the sky really did fall." (hujan berhenti di udara di sekitar MC).
+- 43–68 Hari demonstrasi akademi, perundung mata merah melempar bola api ke wajah, bola api berhenti di udara "exactly like the rain" (pengulangan visual).
+- 70–89 Guru memerintah "Bandage. Off. Now." (tiga kata satu-satu), MC melepas perban, "Blue eyes. Blue. Blue isn't even on the list." (tingkat di luar daftar, pola C5/C6), "Only one person ever had those. The one who gave us our colors."
+- 89–103 Waktu berhenti, suara di kepala "You finally awakened." → "The voice sounded exactly like mine." (cliffhanger identitas).
+- Visual: kota Eropa abad pertengahan dengan kastil putih-biru, seragam akademi biru dongker dasi merah dengan lambang mata, close-up mata menyala per warna (warna caption kata kunci = warna mata yang disebut: "GREEN" hijau, "NOW" pink, "EYES" oranye), hujan membeku, kelas dengan papan "EYE POWERS", grade biru dingin saat waktu berhenti. Caption 1 kata HURUF BESAR putih garis hitam ~60%.
+
+## CT6 — ledblocks, "money doesn't exist… everything costs a dance" (8,9 jt dalam 4 hari, like rate 21%)
+
+**Format "narasi + jeda tarian": narasi hanya ~40% durasi, sisanya montase tarian dengan lagu tren.**
+- 0–8 Aturan dua kalimat + 6 dtk montase orang menari di kasir.
+- 8,7 "Even the mayor had to dance for his new car." (contoh pejabat = lucu).
+- 13–25 MC tidak bisa menari waktu kecil → "So my dog stepped up." → 5 dtk anjing menari → "Turns out she was the best dancer in town."
+- 28–46 Anjing menari untuk MC di mana pun, "even at the dentist" (7 dtk tarian), membeli rumah (6 dtk tarian + potongan lirik lagu).
+- 46–55 Twist lelucon kalimat terakhir: "But since she paid for it, the house is hers. So now I live in the doghouse."
+- Visual: kota dari udara penuh figuran di frame 0, toko dengan **lingkaran panggung bercahaya kuning di depan kasir** (benda dunia yang menjelaskan aturan tanpa kata), anjing blok lucu dengan wajah kartun, rumah mewah dengan kolam, karakter blok halus bergaya mainan. Caption 1 kata huruf kecil kuning kecil ~65%.
+- Pelajaran: untuk video komedi pendek, bagian tanpa narasi boleh panjang **asal ada aksi lucu dan lagu tren**; like rate tertinggi di batch.
+
+## CT7 — bellhollow.stories, "missing posters go up the night before a kid vanishes" (11,4 jt dalam 4 hari)
+
+**Horor keluarga: orang tua sebagai pelaku, Part 1 berhenti di pengungkapan.**
+- 0–16 Hook tiga lapis: aturan ("the missing posters go up the night before a kid disappears"), pribadi ("This morning, every pole in town had my face on it"), detail kecil yang membuat nyata ("They used my school photo, the one where I blinked"), isi poster dibacakan ("Missing. Owen, 15. Last seen tonight."), lalu **tanam pelaku**: "Mom stood at the kitchen window… Then she finished her coffee." (judul caption TikTok mengulang ini sebagai pertanyaan ke penonton: "could you really just finish your coffee?").
+- 17–30 Aturan dunia: sesuatu di pabrik tua di bukit mengambil satu anak setahun; poster ditempel basah lem; "if you are holding onto him at midnight, it takes you too" (alasan semua orang menjauh).
+- 31–60 **Tangga pengucilan konkret dan lucu-sedih**: tetangga menyeberang jalan dan menggendong anjingnya, "Wow.", meja dipindah ke lorong, sahabat kirim "Sorry." lalu memblokir, petugas kantin memberi dua puding ("Nobody in the history of this school has ever gotten two pudding cups.").
+- Sekutu: kakak Kate (18) "like she was daring the town to say something".
+- 60–71 Kasus sebelumnya sebagai petunjuk: ibu Ruby "never cried once" (tanam: ibu yang tidak menangis = pola pelaku).
+- 71–103 Usaha melawan: 212 poster dicabut, dibuang ke sungai; ibu memasang gembok di pintu depan, belakang, lalu **jendela MC dari luar** (petunjuk ganda: ibu bukan mengunci monster di luar, tapi anak di dalam); "My mom leaves her keys in the car" (kontras perilaku); pelukan yang tidak dibalas ("her arms stayed down at her sides").
+- 103–168 Pengintaian malam: poster kembali, lem masih menetes; flare merah diberikan Kate (**tanam belum dibayar**, untuk Part 2); suara "Slap" diulang sebagai irama; detail bau "It smelled like wet bread."; sosok berjubah berbalik → ibu, "She didn't even look surprised. She dipped her brush in the bucket and she pasted my face to the pole." (kalimat akhir = aksi tenang yang mengerikan).
+- Visual: frame 0 = close-up poster "MISSING OWEN, 15" yang sedang ditempel tangan berjubah (pelaku diperlihatkan sejak frame pertama tanpa wajah); kota kecil musim gugur, jalan malam bersalju tipis dengan tiang listrik; caption 2 kata HURUF BESAR putih dengan satu kata kunci kuning, ~50%.
+- Pelajaran: **frame 0 menunjukkan adegan dari akhir cerita** (tangan pelaku menempel poster) tanpa membocorkan siapa; penonton baru paham di detik 165.
+
+## CT8 — jexario, "everyone's footprints GLOW at night" (12 jt)
+
+**Rumus warna = identitas + aturan orang tua + orang tua ternyata monster.**
+- 0–24 Aturan dengan legenda warna: biru manusia, hijau hewan, putih orang yang sudah meninggal, dan "one color everyone in this town is terrified of. Red." (kata "Red." sebagai kalimat sendiri).
+- 27–36 Aturan orang tua: "If you ever see red footprints, run. And whatever you do, never follow them." → "For 16 years, I followed that rule."
+- 39–52 Tanam: orang tua keluar setiap tengah malam, "going to work", mengalihkan pembicaraan.
+- 53–92 Penyelidikan: dua jejak merah dari rumah sendiri, mengikuti lewat jalan kosong, parkiran terbengkalai, hutan; "the deeper I went… the bigger the footprints became" (eskalasi visual); suara orang tua "We don't have much time. It's starting."
+- 92–112 Transformasi: lengan memanjang sampai tanah, tubuh raksasa berkaki empat.
+- 115–136 Ranting patah, hening, napas di belakang, suara ibu "Sweetheart, you weren't supposed to see this." (kalimat lembut yang mengerikan, pola sama dengan CT7).
+- Visual: malam biru tua seluruh video, jejak kaki **bercahaya neon** (biru, hijau, merah) di jalan basah memantulkan lampu, jam dinding menunjuk 12 pada "midnight", hutan dengan kabut biru, jejak merah menyala besar, mata merah menyala di akhir. Caption 1 kata kuning tebal ~65%. Satu warna dominan (biru malam) + satu warna bahaya (merah) = pembacaan instan.
+
+## CT9 — talesbyyoshi, "In this town, everyone has to dance!" (13,8 jt, share 8%)
+
+- Tiruan kalimat demi kalimat dari TT1 (lihat `riset/TIKTOK.md`): monster meniru tarian orang, makan kalau bosan, "Even surgeons mid surgery", "We used to have a north side", nenek mengajari empat tarian + tarian kelima rahasia, nenek meninggal, tidak ada yang menari di pemakaman, MC memakai tarian kelima, monster meniru, "Now it wants to dance with us."
+- Lirik lagu rap tren ("I'm a savage… classy, bougie, ratchet") dijadikan bagian plot.
+- Share 1,1 jt (8%) = tertinggi di semua data kita. Pelajaran: lagu tren yang dikenal semua orang + aturan menari = format paling mudah dibagikan.
+
+## CI1 — inthisworld_ai, "You got one phone call" (Instagram 9,61 jt, share 160 rb)
+
+**Twist loop sempurna dalam 104 dtk.** Transkrip lengkap: `transkrip/CI1-inthisworld_ai-Dg2375boAmO.txt`.
+- 0–15 Aturan berlapis: telepon dari diri sendiri di masa depan, saat ulang tahun ke-13, hanya 10 detik, contoh lucu ("My teacher's future self said, 'Don't marry Kevin.' She married Kevin."), kamu yang menelepon saat umur 33, dan **implikasi gelap**: "if your phone never rings, everyone knows what it means. You didn't live that long."
+- 15–33 Kakak Mia umur 13, telepon tidak berdering; "Mom cried in the kitchen. Mia just cut the cake and gave me the bigger piece." (kebaikan kecil sebagai tanam); MC menjaga kakak ("I slept on the floor in front of her door").
+- 33–51 Telepon MC berdering: statis, tangis, bisikan "Don't get on the bus." → bus jatuh dari jembatan, kursi MC hancur.
+- 51–61 Tahun berlalu dengan angka ("20, 25, 30"), kakak tidak mati, umur 33 → giliran menelepon.
+- 61–86 Twist: kakak menelepon **nomor MC**, "Don't get on the bus." → "It was never my voice, it was hers. I never had a future self. I was supposed to die on that bus." Kakak menghabiskan satu-satunya teleponnya untuk adik, dan karena itu tumbuh percaya dirinya akan mati.
+- 86–96 MC umur 33 ingin menelepon Mia kecil untuk menenangkan → kalimat akhir: "and then, I remembered: her phone never rang." (MC sadar dia tidak boleh menelepon, karena justru keheningan itulah yang membuat Mia memakai teleponnya untuk adiknya; video kembali ke awal = loop).
+- Visual: kota diorama dari udara dengan **raksasa emas transparan bercahaya** (diri masa depan) berdiri di samping tiap orang, telepon putar merah, balon angka "13" dan "33" emas di dinding ulang tahun (angka umur selalu terlihat), kamar dengan papan pintu "MIA", MC tidur di lantai depan pintu, bus. Caption 1 kata putih tebal dengan **kata kunci kuning** ("future", "33.", "Mia", "floor", "remembered"), ~65%. Akun ini menamai dirinya "inthisworld_ai" dan menulis caption berisi tag #plot #story #sad.
+
+## Instagram: pola lain dari 24 Reel
+
+- **Seri harian interaktif** (framethesis.studio, 2,1 jt): "Day 1 of 30 🤏 In this world, you're as tall as the number of people who like you. I'm 3 inches. Somebody likes me… who? 👀 COMEDY or BASKETBALL? Day 2 does whatever wins 👇" = penonton memilih arah episode berikutnya di komentar; janji 30 hari membuat orang mengikuti akun.
+- **Video pendek 39–45 dtk** tetap jutaan di Instagram (robloxchiller "Limited Words" 2,6 jt 39 dtk; framethesis 45 dtk).
+- **Seri Part 1/Part 2** (bloxleoo Chess 2,48 jt → Part 2 802 rb dalam 1 hari; rostoriezig "(part 1)").
+- Judul Instagram = kalimat aturan apa adanya, sering dengan satu emoji; tanpa tagar panjang. Akun dengan "ai" di nama (inthisworld_ai, yashverse.ai) terbuka soal AI dan tetap jutaan.
+- Semua Reel teratas memakai "Original audio" (narasi sendiri), bukan lagu tren, berbeda dengan TikTok komedi.
+
+## Sumber web tambahan (panduan tren, alat, monetisasi)
+
+- **Clippie, "How to make In This Town video AI"** (dibaca 19 Des 2026): asal tren = TikTok @larpniverse 13 Nov 2026 ("While they are out partying"), lebih dari 36 jt view dalam 6 hari; "huss" = suara napas, bukan kata. Rumus meme 4 beat (aturan kebiasaan yang bisa dilihat dalam satu shot → 3 contoh naik: normal, masalah kecil, absurd → pengecualian narator dengan "Huss. Huss. Huss." disinkron ke gerakan → satu kalimat bayaran datar). Panjang: **meme 15–30 dtk** (paling dekat aslinya, jangkauan terbaik), **cerita 45–75 dtk** (babak kedua + bayaran); mulai dari meme, pindah ke cerita setelah tahu aturan mana yang laku. Suara: muda, datar, energi rendah, sedikit lebih lambat, satu ketukan hening setelah tiap baris, tanpa penekanan dramatis; "huss" 1–2 kali saja. Caption 1–3 kata, tebal dengan garis, kata "except me" dan "huss" diberi warna atau ukuran beda. Frame pertama = kota + caption pertama bersamaan. Delapan kesalahan umum: aturan tidak visual, contoh tidak naik, suara terlalu semangat, huss terlalu banyak, karakter berubah antar adegan, bayaran menjelaskan lelucon, aset disalin (logo Roblox, avatar, audio asli di video yang dimonetisasi), detik pertama lambat.
+- **Monetisasi (Clippie):** YouTube Shorts butuh YPP dan menolak konten massal/berulang (tiap video naskah sendiri); **TikTok Creator Rewards hanya membayar video asli > 1 menit** (versi meme 20 dtk tidak dibayar, versi cerita bisa); Instagram Reels tidak membayar per view (pakai untuk jangkauan). Label AI: YouTube tidak mewajibkan untuk animasi yang jelas tidak realistis; TikTok menyarankan label untuk konten AI penuh. Jangan menampilkan logo atau nama Roblox di layar dan thumbnail, jangan memakai avatar atau item katalog yang dikenali.
+- **Postiz, "Claude animation faceless videos"** (format stickman, bukan Roblox, tapi alurnya sama): halaman cepat tumbuh mengunggah **1–3 kali sehari di Instagram, TikTok, dan YouTube Shorts** dengan file 1080×1920 yang sama dan caption sama tanpa tagar; setiap Senin ambil 3 video teratas dan buat 10 variasi dengan kontras yang sama.
+- **Video ringkasan "How to Make Viral In This Town Roblox Shorts Using Claude"** (videohighlight): satu aturan yang mengubah hidup normal dan memancing "terus bagaimana?", struktur aturan → hidup di bawah aturan → tokoh unik → konflik → resolusi → cliffhanger, video tren 2,5–3 menit, Claude terhubung ke Roblox Studio lewat MCP, buat versi abu-abu dulu untuk tata letak, matahari rendah untuk bayangan dramatis, kamera dinamis sering, suara Google AI Studio (gratis) atau ElevenLabs (lebih alami).
+
+## Pola lintas batch 2 (aturan baru dan penguatan)
+
+1. **Unggah ke tiga platform, selalu.** Video yang sama: TikTok 1,4 jt vs Instagram 10,77 jt (CT5/CI2). Penilaian ide dilakukan setelah ketiganya, bukan dari satu.
+2. **Lagu/meme suara tren = share.** Share rate 3,5–8% di video dengan lagu atau meme suara sebagai mekanik dunia (menari, huss); 0,35–1,3% di cerita murni. Cerita murni = tonton habis + simpan. Rencanakan campuran: video meme pendek untuk menarik pengikut baru, video cerita untuk retensi dan bayaran TikTok (> 1 menit).
+3. **Orang tua/orang terdekat sebagai pelaku atau rahasia** (CT7 ibu menempel poster, CT8 orang tua monster, CT2 adik yang "kembali" bukan satu-satunya, CI1 kakak yang menelepon): pengkhianatan oleh pelindung adalah twist paling sering di video horor/misteri jutaan view. Kalimat akhir sering ucapan lembut yang mengerikan ("Sweetheart, you weren't supposed to see this.").
+4. **Frame 0 dari akhir cerita tanpa membocorkan** (CT7 tangan menempel poster; CT1 monster di tengah kota; CI1 raksasa emas). Penonton melihat taruhan terbesar dulu.
+5. **Teks di dalam dunia** (spanduk "THE MONSTER DANCES FIRST", papan "EYE POWERS", poster "MISSING", papan pintu "MIA", balon angka 13/33, roda distrik): aturan dan nama tokoh ditulis di set, bukan hanya di caption.
+6. **Warna caption kata kunci = warna benda yang disebut** (CT5: "GREEN" hijau, "EYES" oranye). Lebih kuat dari satu warna kunci tetap.
+7. **Tanya-jawab dengan penonton di narasi** ("Yes, I can see through them. No, I don't know how.") menjawab pertanyaan yang muncul di kepala penonton sebelum mereka berhenti menonton.
+8. **Frasa tanam yang dibayar harfiah** ("Not if the sky falls" → "the sky really did fall").
+9. **Part 1 berhenti di puncak** (hitung mundur CT4, pengungkapan ibu CT7, "To be continued" CT2) dan **seri harian dengan pilihan penonton** (framethesis Day 1 of 30) = alasan mengikuti akun.
+10. **Cerita ulang film/serial terkenal** dengan pembuka "In this world" (CT4 Hunger Games) laku 3,4 jt; aman kalau nama, tokoh, dan dialog diganti.
+11. **Promosi di tengah video** (CT4 detik 90,6) dan link kursus di caption dipakai kreator besar; untuk kanal kita, CTA di tengah bisa diganti ajakan follow untuk Part 2.
+12. **Tiruan dan pengulangan merajalela** (CT9 tiruan TT1, oddbloxx1 = roculstudios, whodatkabby = WikoTales). Ide bagus disalin dalam 1 hari, jadi kecepatan mengunggah dan seri lanjutan (CT1 sekuel CT9) lebih penting dari menunggu sempurna.
