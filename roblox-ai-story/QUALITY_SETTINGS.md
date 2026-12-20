@@ -29,6 +29,8 @@ Gerak video baru yang diukur: inShot p50 2,8–10,0 (median ~6), still 0–3% �
 - Gerak penting berangka lewat `directed.js` (10 uji `node --test directed.test.mjs`); TIMING · LIGHT · SOUND dicek per adegan.
 - Naskah melewati 4 langkah (stakes, big question, head fake, re-hook) di PLAYBOOK §9.3 sebelum rekam suara.
 - Setiap tokoh/set punya `NOTES.md` (Fix/Keep).
+- GLB: Three.js memakai `mc-arka/arka.meshopt.glb` (gltfpack `-kn -km -cc`, 1,25 MB, perlu `MeshoptDecoder`); Blender memakai versi `-kn -km` (tanpa `-kn` nama node rusak). Bukti: `riset/continuous/2026-12-20-praktik-cr-arka.md`.
+- Blender: GLB diimpor dengan rotasi quaternion; set `rotation_mode='XYZ'` sebelum mengubah `rotation_euler` (pakai `uji-cr/praktik/arkalib.py`). Lengan Arka: `+x` = ke depan. Garis tepi toon: inverted hull (`arkalib.outline`), Freestyle tidak ada di bpy pip.
 
 ## Kualitas unggahan
 - Master unggah 4K 60fps (2160x3840). 38 dari 50 video teratas 4K60; median 4,7 jt vs 2,4 jt untuk 720p.

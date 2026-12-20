@@ -118,6 +118,7 @@ The first remake felt weak mainly because it missed these:
 - LIGHT: one warm key, the rest in shadow; MC face has its own motivated key; rim light separates MC.
 - SOUND: a hit on every contact; a 0.3–0.6 s silence before the jump, reveal or twist.
 - SET: closed room, clutter inside the frame, bevelled edges, noise in colour and roughness.
+- PRACTICE REFERENCE: `riset/continuous/2026-12-20-praktik-cr-arka.md` shows every Reel technique done on Arka (jump with anticipation + sound, rig clips, 6-layer room, styles, wet street, studio). Reuse `uji-cr/praktik/arkalib.py` for Blender work and `mc-arka/arka.meshopt.glb` (needs MeshoptDecoder) for Three.js.
 - NEW CHARACTER: character sheet first (6-colour palette, front/side, exploded view), self-score and loop 2–3 times,
   rig, then an HTML viewer of all poses/expressions for QC; keep a NOTES.md with Fix/Keep.
 
