@@ -117,7 +117,9 @@ Mobil low-poly pastel di hutan kotak → versi HD: aspal basah memantul, kabut, 
 
 Transkrip: `transkrip/CR9-aishift-sculta.txt`. Sculta = mesin pemodelan 3D untuk agen AI ("AI tinggal nulis resep pendek: kotak, bulatin sudut, lubangin tiga, pasang kipas"). Klaim tim Sculta: lebih jarang gagal (95% vs 79%), token 3× lebih hemat, 148 baris Blender vs 41 baris Sculta. Penutup jujur mereka: "Yang bikin kartunya kelihatan mahal tadi, tetap Blender."
 - Cek sumber resmi/ulasan (andrew.ooo, Des 2026): Rust, headless, lisensi GPL-3.0, ekspor GLB/STEP/3MF/STL/OBJ/SVG/PNG, `npx -y sculta-3d eval --strict --out x.glb --render x.png`, server MCP `sculta-mcp`. **Batas:** mesh poligon (bukan CAD sejati), tanpa animasi/rig/shader node; uji agen dingin memakai ~2,2× token dibanding bpy; proyek baru (2 Des 2026).
-- Keputusan untuk kita: **Blender tetap** untuk tokoh dan set (butuh bahan, rig, GLB animasi). Sculta hanya kandidat untuk prop keras (mesin, kotak, perabot) bila pemilik setuju dipasang; belum dipasang (lihat "Yang butuh izin").
+- Keputusan untuk kita: **Blender tetap** untuk tokoh dan set (butuh bahan, rig, GLB animasi). **Sculta dipakai untuk prop keras** (peti, lampu, mesin, perabot) lalu GLB-nya ditata di Blender/Three.js.
+- **Uji 20 Des 2026 (dipasang di workspace cloud atas izin pemilik, `npm i sculta-3d`, versi 0.4.7 WASM):** `uji-cr/sculta-peti-lampu.sculta` (peti harta + lampu meja, 9 bagian) → `npx sculta-3d eval --scene --critique --out props.glb --render props.png --view iso props.sculta` selesai **0,46 dtk**, semua bagian WT=ok (kedap), GLB 27 KB dengan bahan logam/kayu/emisif. GLB diimpor ke Blender 5.3.1 dan dirender dengan satu lampu hangat (`uji-cr/sculta-render-blender.py`, hasil `uji-cr/sculta-preview-vs-blender.jpg`).
+- Jebakan yang ditemukan saat uji: (1) primitif berpusat di titik asal, jadi pakai `z0=` (alas) supaya benda berdiri di lantai, bukan `move` tebakan; (2) tanpa `--scene` hanya bagian terakhir yang diekspor; (3) `--critique` memberi peringatan `PART_INTERSECTION` untuk bagian yang saling tembus (pita besi pada peti): aman untuk render, tapi gabungkan dengan `union` kalau mau satu mesh; (4) Sculta Z-up, glTF jadi Y-up otomatis, impor Blender benar tanpa rotasi manual; (5) preview Sculta datar (tanpa bayangan) hanya untuk cek bentuk, tampilan akhir tetap dari Blender/Three.js.
 
 ## CR10 — ridho.kreator: 5 skill Claude (14 rb, 71 dtk)
 
@@ -165,7 +167,8 @@ Transkrip: `transkrip/CR13-aishift-qwen4.txt`. Paling penting dari Reel ini adal
   3. Rim light dari belakang memisahkan tokoh dari latar; **wajah MC butuh key light sendiri yang termotivasi** (lampu meja/monitor), kalau tidak wajah gelap.
   4. Kamera harus membingkai clutter; clutter di luar frame tidak menambah apa pun.
   5. Bevel kecil (0,03) + variasi noise pada warna dan roughness membuat permukaan menangkap cahaya.
-- Tidak bisa diuji di sini: render Three.js (sandbox tanpa Chrome; unduhan browser diblokir jaringan) dan pemasangan Sculta (ditolak pengecekan keamanan; perlu izin pemilik).
+- Tidak bisa diuji di sini: render Three.js (sandbox tanpa Chrome; unduhan browser diblokir jaringan).
+- **Audio Reel (20 Des, setelah pemilik setuju "Pasang semua"):** unduh audio dari halaman Instagram lalu transkrip di Chrome pemilik tetap ditolak pengecekan keamanan meski pemilik sudah setuju. Tidak dicari jalan lain. Rating narasi tetap 8,5; isi kata sudah lengkap dari teks layar, yang belum adalah intonasi dan warna suara.
 
 ## Rating pemahaman (jujur)
 
@@ -184,6 +187,6 @@ Transkrip: `transkrip/CR13-aishift-qwen4.txt`. Paling penting dari Reel ini adal
 | HyperFrames (plugin Claude Code) | Video dari HTML: caption kinetik, motion graphics, narasi | github heygen-com/hyperframes (Apache 2.0) | belum dipasang |
 | Agent Browser (skill) | Claude mengendalikan browser | skills.sh vercel-labs/agent-browser | belum dipasang |
 | Frontend Design (skill) | Desain halaman/viewer yang tidak "AI banget" | skills.sh (anthropics/skills) | belum dipasang |
-| Sculta (npm `sculta-3d` + MCP) | Prop 3D keras dari resep pendek → GLB | github wrong-nebula/sculta (GPL-3.0) | pemasangan di workspace ditolak pengecekan keamanan |
+| Sculta (npm `sculta-3d` + MCP) | Prop 3D keras dari resep pendek → GLB | github wrong-nebula/sculta (GPL-3.0) | **terpasang di workspace cloud dan teruji 20 Des** (lihat CR9) |
 | Keyframes / Animated Shorts Studio | Produk berbayar | situs penjual | tidak dibeli |
 | Find Skills, Grill Me | — | — | sudah terpasang (`find-skills`, `grilling`) |

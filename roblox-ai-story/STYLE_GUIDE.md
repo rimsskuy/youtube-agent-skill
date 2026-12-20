@@ -57,6 +57,9 @@ Sumber: `riset/continuous/2026-12-19-batch3-instagram-14-reels-cr.md`. Bukti uji
 5. **Satu lampu praktis** yang terlihat (lampu meja, jendela bulan, obor), hangat; isi dingin redup. Malam: rasio kunci:isi ≈ 8:1.
 6. **Kamera:** push-in pelan (2–5% per detik) atau dolly kecil; jangan diam.
 
+### 10.1b Prop keras pakai Sculta (teruji 20 Des)
+- Peti, lampu, mesin, perabot: tulis resep Sculta (`box(...) | bevel(all, 0.04) | mat(...)`, alas pakai `z0=`), ekspor `--scene --out x.glb`, cek `--critique`, lalu tata di Blender/Three.js dengan cahaya kita. Contoh: `riset/continuous/uji-cr/sculta-peti-lampu.sculta`. Tokoh dan set organik tetap Blender.
+
 ### 10.2 Aturan cahaya hasil uji (bukan dari Reel, terbukti saat render)
 - Ruang dalam **tertutup** (plafon + 4 dinding) dan kamera di dalam; celah membuat cahaya langit bocor.
 - Dinding terang di ruang tertutup menghapus kesan satu lampu: albedo dinding ≈ 0,35, cahaya langit ≤ 0,03.
