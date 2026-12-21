@@ -1,6 +1,6 @@
 # Folder riset Roblox AI Story (indeks)
 
-Riset terakhir: 19 Des 2026 (plus riset berkelanjutan di `continuous/`: 11 YouTube C1–C11, 11 TikTok CT1–CT11, 24 Reels Instagram). Total yang dibedah: **38 video YouTube** (V1–V38, 2,8–44 jt view)
+Riset terakhir: 19 Des 2026 (plus riset berkelanjutan di `continuous/`: YouTube C1–C20 termasuk batch 4 21 Des (R6Rants, Xenost, MemeBlock), TikTok CT1–CT12, 38 Reels Instagram, 2 tutorial T1–T2). Total yang dibedah: **38 video YouTube** (V1–V38, 2,8–44 jt view)
 + **20 video TikTok** (13 pada 6 Des, 7 pada 19 Des, 4–113 jt view) + 331 Shorts untuk
 format unggah + 7 tutorial + alat/pipeline kreator.
 

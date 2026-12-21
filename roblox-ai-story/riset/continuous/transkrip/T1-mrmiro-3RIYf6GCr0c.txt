@@ -1,0 +1,22 @@
+# T1 mr miro — "How To Make Viral "In This Town" Roblox Shorts with Claude (Free Skill)" — 3RIYf6GCr0c — 31,763 views, 438 likes, Nov 26 2026, 8:49
+# Catatan (parafrase, bukan salinan) dari transkrip YouTube; angka disalin persis.
+- 0:51 contoh hit: "secrets turn to mice" (disebut ~6 juta saat itu; dicek 20 Des: 9.27 juta), "You're not allowed to speak" (~6 juta).
+- 0:58 klaim: mempelajari 58 Shorts dari 13 channel, membandingkan hit vs flop tiap channel.
+- 1:05 (1) aturan di detik pertama; kata pertama di 0:00; tanpa intro/logo; wajah tokoh utama di layar saat aturan diucapkan.
+- 1:18 (2) aturan yang bisa DIGAMBAR, tentang sesuatu yang dimiliki semua orang (suara, mood, bayangan, kebohongan); kalau tak bisa digambar, penonton tanpa suara tidak paham.
+- 1:32 (3) suara cepat ~260 kata/menit (bicara normal ~150); orang pertama, kalimat pendek, lelucon tiap beberapa detik; "suara lambat membunuh Short".
+- 1:44 (4) ada yang dipertaruhkan: tokoh mempertaruhkan sesuatu demi teman; channel terbaik punya ini di sebagian besar hit terbesar dan tidak ada di yang terlemah.
+- 1:53 (5) makin buruk lalu twist di ~70% durasi; aturan berbalik: siapa menang / apa harga sebenarnya.
+- 1:59 (6) penutup kembali ke aturan; 44 dari 58 penutup memanggil kalimat pertama.
+- 2:10 gambar: hard cut ~tiap 1,5 dtk; separuh shot close-up wajah; kamera tak pernah diam.
+- 2:18 tiruan channel besar gagal karena terlalu pendek: lebih sedikit kata, cut, tanpa payoff; panjangkan dengan cerita, BUKAN dengan bicara lebih lambat.
+- 3:20 dua versi (browser vs Blender) dinilai hampir sama oleh dua kritikus; skor terendah keduanya = GERAK. Mesin render saja tidak membuat lebih baik.
+- 3:40 versi Blender: matahari golden hour, kabut, latar blur seperti lensa, motion blur, baju berlipat, mainan tampak dipakai.
+- 3:51 akting: kaki menapak saat jalan (tidak meluncur), mata bergerak sebelum kepala, karakter bereaksi di setiap kata.
+- 4:14 QA otomatis: cek frame uji dengan angka (kamera masuk dinding? wajah tertutup? karakter tembus?) sebelum render panjang.
+- 4:28 jangan render penuh tiap perubahan: frame uji tunggal dulu, render penuh di akhir.
+- 6:26 algoritma: Short dulu ke grup kecil; YouTube = "viewed vs swiped away" dulu, lalu durasi tonton, tonton ulang, like, share; TikTok mirip (watch time, selesai, ulang, share).
+- 7:08 semua yang memakai skill gratis yang sama mulai dengan tampilan sama → kalau mirip semua, tak ada alasan bertahan.
+- 7:17 perbaiki SKILL-nya, bukan cuma Short-nya; file pelajaran (lessons) agar Short ke-10 mulai dari akhir Short ke-9.
+- 7:43 suara termurah: whoosh di setiap cut, pop di setiap aksi.
+- Konten promosi (komunitas berbayar, tautan) diabaikan; tidak ada yang diunduh/dipasang.

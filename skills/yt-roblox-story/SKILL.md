@@ -108,8 +108,10 @@ The first remake felt weak mainly because it missed these:
 6. **Render and build** with `python3 build.py <take> narration.mp3 second-voice.mp3 out.mp4`.
 7. Deliver the MP4 directly to the owner. He does not want to go looking for files.
 8. **Prepare three native uploads** (YouTube Shorts, TikTok, Instagram Reels) from the same clean
-   4K60 file, no other app's watermark. Give the owner one title per platform = the world rule as a
-   sentence + one emoji, 2–5 hashtags, and for TikTok a caption question that uses a story detail.
+   4K60 file, no other app's watermark. Give the owner one title per platform = either the world rule as a
+   sentence or a short noun + one emoji ("The Granter 🧞"; both proven 9–16M, PLAYBOOK §10.11), never a copied
+   viral title, 2–5 hashtags, and for TikTok a caption question that uses a story detail. After ~8 Shorts, also
+   prepare an own 10–40 min YouTube compilation (PLAYBOOK §10.12).
    The same video got 1.4M on TikTok and 10.77M on Instagram (`riset/continuous/2026-12-19-batch2-tiktok-instagram.md`),
    so never judge an idea from one platform. If a video takes off, make the sequel within 1–3 days.
 
@@ -140,6 +142,23 @@ The first remake felt weak mainly because it missed these:
 - Visuals: in-world text in many shots, a prop for every concrete noun said, a glowing floor circle for the rule's
   forced action, keyword caption colour = colour of the named thing.
 - Never: adult innuendo with a naive kid narrator, swearing, gore, or copying another creator's lines.
+
+### Batch 4 checklist (PLAYBOOK §10, STYLE_GUIDE §11 — check every item too)
+- Third narration style allowed: story-dialogue 235–260 wpm (short quoted lines, first person). Never slow the
+  voice to fill time; add story instead.
+- Someone the MC risks something for is named in lines 2–4, with what can be lost and a deadline.
+- Main twist at 60–80% of a 100–150 s story (optional second twist at 85–95%); twist uses the world rule against
+  its owner or makes it run backwards; the solution comes from a planted object or line.
+- A one-word refrain repeated on every failure/victim (best if it turns from funny to sad); an antagonist
+  catchphrase 2–3×; Arka's "Noted." 1–2×.
+- 3–6 failed tries, one setup line + one break line each, 1–3 of them current memes; a numbered ladder if the rule
+  has a scale; the twist's secret planted 3 times in different ways.
+- Last line = the rule phrase or a planted line with a new meaning.
+- Micro option: title = rule = line 1, two absurd escalations, MC tries the loophole, rule runs backwards, a comment
+  CTA that is part of the rule. Optional wordless POV format (≤ 40 s, one repeated reaction sound) for reach only.
+- Acting/QA: planted feet, eyes lead head by 3–6 frames, every character reacts every line, half the shots face
+  close-ups, cut ~1.5 s, CONSTANT keys at cut frames, whoosh on cuts + pop on actions, single test frames checked
+  by numbers (camera in wall, face hidden, overlap, sliding feet), preview every 6th frame before the full render.
 
 ## Notes
 

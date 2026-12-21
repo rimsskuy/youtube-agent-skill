@@ -207,6 +207,27 @@ Aturan: kalau satu video kita berhasil, video berikutnya boleh memakai urutan be
 titik balik, dan jenis penutup yang sama; ganti unsur (api/air/angka/cermin), tempat,
 nama tokoh, dan semua kalimat. Tabel perbandingan lengkap: `continuous/2026-12-19-batch1-8-video-baru.md`.
 
+## 10c. Tambahan riset berkelanjutan batch 4 (C16–C20, T1–T2, 21 Des 2026)
+
+Sumber: `continuous/2026-12-21-batch4-r6rants-xenost-memeblock.md`. Aturan lengkap ada di PLAYBOOK §10; berikut kerangka naskahnya.
+
+**Kerangka "Granter" (150 dtk, 245 wpm):**
+1. 0–7 dtk: aturan + celah + "It's never happened."
+2. 7–25 dtk: tiga korban, masing-masing ditutup refrein yang sama ("Then it ate him.").
+3. 25–42 dtk: tanam emosional (orang tersayang + kalimatnya + benda buatannya).
+4. 42–90 dtk: MC terpilih + orang yang dipertaruhkan + 3 percobaan MC + 3 ide warga (1 meme), masing-masing dua kalimat; catchphrase antagonis di tengah.
+5. 90–100 dtk: kecelakaan kecil dengan benda tanam → ide.
+6. ~70%: permintaan paradoks; logika dua arah diucapkan pelan dan jelas.
+7. Penutup: akibat (bunyi melambat), dunia berubah (benda jadi monumen), kalimat tanam dengan makna baru.
+
+**Kerangka "Level Up" (146 dtk, 238 wpm):** aturan + 3 contoh berangka (satu angka absurd untuk dibayar di akhir) → MC + naksir + saingan + tenggat 5 hari + 3 jalur naik level → Senin–Kamis satu percobaan per hari (3 meme) + tanam rahasia 3× → Jumat: kejadian yang membuka rahasia (sprinkler) di ~75% → payoff emosional → twist komedi di ~92% → kalimat aturan dengan makna baru.
+
+**Kerangka "Mice" (100 dtk, 253 wpm):** aturan berskala + bukti + akibat sosial (tanam kucing) → MC + sahabat + 3 rahasia lucu → bahaya (badai) + dilema janji vs nyawa → 3 rahasia dipakai sebagai tangga 10/20/30 langkah → pengakuan emosional di 60% → twist "terlalu besar untuk berbisik" di 84% → balasan perasaan lewat aturan → callback kucing.
+
+**Kerangka micro Xenost (37 dtk, 248 wpm):** aturan = judul → eskalasi 1 → eskalasi 2 (absurd) → MC mencoba celah sendiri (eskalasi 3, ekstrem) → tokoh lain membalik aturan (3 langkah mundur) → CTA komentar yang merupakan aturan.
+
+**Refrein lucu → sedih (contoh RandomAI):** pakai kata refrein yang sama untuk kejadian konyol di awal lalu untuk pengorbanan di tengah; jangan ganti katanya, ganti konteksnya.
+
 ## 11. Yang dihindari
 
 - Salam/intro, "hari ini aku mau cerita".

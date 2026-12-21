@@ -360,6 +360,61 @@ Uji cepat: baca dua baris pertama keras-keras; harus ada satu pertanyaan yang in
 - Penutup Instagram boleh berupa pertanyaan pilihan A/B ("kamu pilih yang mana?") atau CTA komentar satu kata. Jangan meminta like.
 - Format "FROM THIS / TO THIS" (blockout vs jadi) cocok untuk video di balik layar channel (opsional), bukan untuk cerita.
 
+## 10. Cerita-dialog, taruhan, refrein, dan paradoks (riset batch 4, 21 Des 2026, wajib)
+
+Sumber: R6Rants "The Granter 🧞" 16,06 jt, "Level Up📈" 15,39 jt, "In This Town Secrets Turn To MICE" 9,27 jt; Xenost "Every time someone roasts me, my dad gets BIGGER!" 10,03 jt; MemeBlock "Ding Dong Ditch With Friends 💀" 68,65 jt; tutorial mr miro (58 Shorts hit vs flop) dan RandomAI. Bedah dan transkrip: `riset/continuous/2026-12-21-batch4-r6rants-xenost-memeblock.md`, `riset/continuous/transkrip/C16–C20, T1–T2`. Aturan ini melengkapi §8 dan §9; tidak menghapusnya.
+
+### 10.1 Gaya tempo ketiga: cerita-dialog 235–260 wpm
+- Empat hit bernarasi batch ini: 245, 238, 253, 248 wpm; mr miro menyebut "~260 wpm, suara lambat membunuh Short".
+- Pakai untuk cerita 100–150 dtk dengan banyak dialog: kalimat 3–8 kata, kutipan pendek di tengah narasi ("Prove it, I said."), orang pertama, lelucon tiap beberapa detik, hampir tanpa jeda panjang kecuali satu ketukan setelah refrein.
+- Daftar gaya sekarang: punchline 175–210 · **cerita-dialog 235–260** · cepat 270–295. Tetap satu gaya per video.
+- Video kepanjangan? Potong cerita, jangan pelankan suara. Video terlalu pendek? Tambah cerita (percobaan, tanam), jangan pelankan suara (tiruan yang gagal = terlalu pendek, kurang kata, tanpa payoff).
+
+### 10.2 Orang yang dipertaruhkan (wajib)
+- MC selalu mempertaruhkan sesuatu **demi orang lain** yang disebut namanya: ibu (Granter), Nova (Level Up), sahabat Milo (Mice), ayah (contoh RandomAI). Menurut mr miro, channel terbaik punya unsur ini di sebagian besar hit terbesarnya dan tidak ada di flop terlemahnya.
+- Tulis di kalimat 2–4: siapa orangnya + apa yang bisa hilang + tenggat (5 hari, satu malam badai, amplop emas Senin).
+
+### 10.3 Celah di baris pertama dan twist paradoks
+- Boleh mengucapkan **syarat menang di kalimat pertama** lalu mengunci dengan "It's never happened." (Granter). Penonton menonton untuk melihat caranya.
+- Twist terbaik memakai aturan dunia melawan pemiliknya (paradoks dua arah: "If you can get out, you failed my wish. If you can't, you're stuck. Either way, it lost.") atau membuat aturan bekerja terbalik (Xenost: pujian mengecilkan ayah).
+- Solusi MC harus berasal dari **benda/kalimat yang ditanam** sejak awal (bola basket + benteng kardus kakek), bukan muncul dari luar.
+
+### 10.4 Posisi twist
+- Twist utama di **60–80% durasi** (Granter 69%, Level Up 72–81%, Mice 60%; mr miro "~70%"). Opsional twist kedua (komedi atau balasan) di **85–95%** (Level Up 92% lunch lady 9.000; Mice 84% "a mouse that big can't whisper").
+- Ini memperluas §8.7 (55–60% atau kalimat terakhir): untuk format cerita 100–150 dtk pakai 60–80%; untuk micro tetap boleh di kalimat terakhir.
+
+### 10.5 Refrein dan catchphrase
+- **Refrein satu kata/frasa** diulang tiap kali aturan memakan korban atau percobaan gagal: "Then it ate him." (3×), "Still level one.", "Frozen.", "Shrunk.". Versi terkuat **berubah makna dari lucu ke sedih** ("Shrunk." untuk kebohongan konyol → "1 in." untuk setiap kebohongan pengorbanan ayah).
+- **Catchphrase antagonis 2–3×** di titik berbeda ("Almost. Almost. Almost." monster mengetuk jendela). R6Rants memakai frasa yang sama di dua hit berbeda → merek suara channel. Untuk kita: "Noted." milik Arka dipakai 1–2× per video di titik yang sama (setelah aturan dijelaskan, dan setelah twist).
+
+### 10.6 Percobaan gagal bertumpuk + meme
+- 3–6 percobaan, **satu kalimat setup + satu kalimat patah** per percobaan ("I wish you were a frog. Somebody tried that in 1980. It turned into a frog. Then it ate him.").
+- Struktur hari-per-hari (Senin–Jumat, satu hari satu percobaan) membuat 2,5 menit terasa cepat.
+- 1–3 percobaan boleh berupa meme yang sedang hangat ("Domain expansion", "Bunkai!", "laughing like Luffy in Gear 5", "Nah, I'd win.") sebagai lelucon cepat. Cek umur meme (§8.9, ~4–7 minggu); jangan jadikan inti cerita.
+- Aturan dengan skala → **tangga berangka** (tikus membeku setelah 10 → 20 → 30 langkah; level 1 → 2 → kembali 1).
+
+### 10.7 Tanam 3× untuk satu rahasia, dan dua orang di sekitar MC
+- Rahasia twist ditanam 3 kali dengan cara berbeda supaya twist terasa adil: Nova tidak pernah keluar saat hujan → tersenyum di balik kerudung → diam-diam mencabut sticky note "1" → berlari pulang menutup kepala saat hujan.
+- Angka/lelucon kecil di detik 5–10 dibayar di 90%+ (lunch lady level 9.000).
+
+### 10.8 Kalimat terakhir
+- Ulang **frasa aturan atau kalimat tanam dengan makna baru**: "He just never said it had to be cardboard." · "Finally, someone at my level." · "And I didn't shrink."
+- Ini wujud konkret §8.8 "bookend": mr miro menghitung 44 dari 58 penutup memanggil kalimat pertama.
+
+### 10.9 Micro dengan CTA dari aturan (Xenost)
+- Micro ≤ 40 dtk tanpa "In this world": judul = aturan = kalimat 1 ("Every time someone roasts me, my dad gets bigger.") → 2 eskalasi skala absurd → MC mencoba celah sendiri → aturan bekerja terbalik → **CTA komentar yang merupakan bagian aturan** ("Roast me in the comments."). Jangan meminta like.
+
+### 10.10 Format ke-4 opsional: POV tanpa narasi
+- "Ding Dong Ditch With Friends 💀" (MemeBlock, 68,65 jt, 40 dtk) hanya berisi suara reaksi "Huh." dan musik. Jangkauan global tertinggi di seluruh riset, tetapi like rate terendah (0,65% vs 1,2–2,5% video bercerita).
+- Boleh dipakai sesekali untuk jangkauan (Arka dalam situasi universal, ≤ 40 dtk, satu suara reaksi berulang, musik meme). Format utama tetap cerita "In this world".
+
+### 10.11 Judul YouTube
+- Dua bentuk terbukti 9–16 jt: **kata benda + emoji** ("The Granter 🧞", "Level Up📈") dan **kalimat aturan** ("In This Town Secrets Turn To MICE", "Every time someone roasts me, my dad gets BIGGER!"). Maksimal ~8 kata.
+- Jangan pernah menyalin judul atau aturan viral orang lain.
+
+### 10.12 Kompilasi sendiri
+- Kompilasi pihak ketiga dari Short orang lain meraup 0,2–1 jt per video (HOTBOY RBLX, 999 Stories, 101 Studio). Setelah ~8 Short, unggah kompilasi sendiri (10–40 menit) di YouTube supaya view itu tidak diambil channel lain.
+
 ## Sumber dan keterbatasan
 
 Diukur langsung pada 6 Desember 2026 dari halaman TikTok (transkrip + deteksi potongan per 0,2–0,25 dtk) dan
