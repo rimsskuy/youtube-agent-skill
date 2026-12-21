@@ -81,6 +81,35 @@ Sumber: `riset/continuous/2026-12-19-batch3-instagram-14-reels-cr.md`. Bukti uji
 ### 10.6 Caption (pola dari 10 Reel bernarasi)
 - Kata yang ditekan narator diberi warna/kotak (kuning atau kotak biru) tepat saat diucapkan; kata lain putih atau abu. Gaya kita (STYLE_GUIDE §6) tetap; tambahkan sorotan kata kunci 1 per kalimat.
 
+### 10.7 Lihat juga §11 (akting, potongan, QA dari riset batch 4)
+
+## 11. Akting, potongan, dan QA (riset batch 4, 21 Des 2026, wajib)
+
+Sumber: tutorial mr miro (58 Shorts hit vs flop; versi browser vs Blender dinilai kritikus, skor terendah keduanya = gerak), RandomAI, dan 5 hit di `riset/continuous/2026-12-21-batch4-r6rants-xenost-memeblock.md`.
+
+### 11.1 Akting (penyebab skor terendah adalah gerak, bukan mesin render)
+- **Kaki menapak** saat berjalan: kaki yang menyentuh lantai diam di tempatnya sampai diangkat (tanpa meluncur). Cek dengan menandai posisi telapak di 3 frame berturut-turut.
+- **Mata bergerak dulu, kepala menyusul** 3–6 frame kemudian, badan menyusul setelahnya.
+- **Semua tokoh di frame bereaksi di setiap kalimat** (kedip, tolehan, bahu, ekspresi), bukan hanya yang bicara.
+- Wajah MC sudah terlihat saat kalimat aturan diucapkan di 0:00.
+
+### 11.2 Shot dan potongan
+- Hard cut rata-rata **~1,5 dtk**; **separuh shot adalah close-up wajah**; kamera tidak pernah benar-benar diam (gabung dengan push-in §10.1 butir 6).
+- Pose kunci di frame potong memakai interpolasi **CONSTANT/step** supaya gerak shot sebelumnya tidak bocor melewati cut (catatan teknis run 12:13).
+- Aturan dunia harus **bisa digambar** dalam satu shot (angka di atas kepala, tikus muncul dari mulut, ayah membesar). Kalau tidak bisa digambar, penonton tanpa suara tidak paham.
+
+### 11.3 Suara
+- Whoosh di setiap cut, pop di setiap aksi/kemunculan (tikus "Poof!", angka "+1"), di samping aturan §10.5.
+- Suara narator: dipercepat + pitch naik (QUALITY_SETTINGS: `asetrate ×1,12` lalu `atempo 1,07`); tempo naskah mengikuti PLAYBOOK §10.1.
+
+### 11.4 QA sebelum render panjang
+- Render **frame uji tunggal** per shot dulu, perbaiki, baru render penuh di akhir.
+- Cek dengan angka di frame uji: kamera di dalam dinding? wajah tertutup objek? dua tokoh saling tembus? kaki meluncur?
+- Pratinjau: periksa **setiap frame ke-6** (10 frame per detik pada 60 fps) untuk popping, tembus, dan pose rusak (catatan teknis run 12:13).
+
+### 11.5 HUD dan teks dunia
+- Angka di atas kepala (level, ukuran, hitungan) dan perubahannya ("+1", "Minus 5", "Level 100") tampil sebagai teks dunia yang beranimasi pop, sesuai §5 dan PLAYBOOK §8.10.
+
 ## 1. Format cerita (hook & struktur)
 
 **Hook utama: "In this world / In this town..."** Satu aturan aneh yang mengubah kehidupan normal.
