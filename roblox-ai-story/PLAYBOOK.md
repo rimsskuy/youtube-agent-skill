@@ -415,6 +415,28 @@ Sumber: R6Rants "The Granter 🧞" 16,06 jt, "Level Up📈" 15,39 jt, "In This T
 ### 10.12 Kompilasi sendiri
 - Kompilasi pihak ketiga dari Short orang lain meraup 0,2–1 jt per video (HOTBOY RBLX, 999 Stories, 101 Studio). Setelah ~8 Short, unggah kompilasi sendiri (10–40 menit) di YouTube supaya view itu tidak diambil channel lain.
 
+## 11. Format E, suara terukur, dan aman monetisasi (riset batch 5, 21 Des 2026, wajib)
+
+Sumber: `riset/continuous/2026-12-21-batch5-blockcast-monetisasi.md` (C21 blockcast/Amariq Studio, C22 Lumenstick Studio, Cartoon Brew, W1 atlascloud). Status verifikasi tiap sumber ada di tabel atas file itu.
+
+### 11.1 Format E: "Well, except one time" (±150 kata, < 45 dtk)
+1. Kalimat 1 = judul = aturan: kebiasaan sehari-hari (bohong, janji, senyum) diikat ke perubahan yang **terlihat** (menyusut, menyala, menua).
+2. Contoh 1 dengan biaya kecil berangka ("Plus 5 watts"), contoh 2 biayanya naik ("60 watts", "a whole foot").
+3. Satu tokoh paling ekstrem terhadap aturan, ditutup "Not once."
+4. Engsel **"Well, except one time."**, lalu kilas balik masa kecil (umur 6–7) dengan satu benda kecil yang bisa dilihat (jari kelingking, payung kuning).
+5. Bayaran di depan umum (pernikahan, festival): aturan meledak dengan angka besar ("three whole feet", "a thousand watts"), "Everyone gasped."
+6. Kalimat terakhir 2–4 kata dari tokoh lain yang membalik arti ("I kept mine." / "Sorry I was late."). Arka sebagai narator "aku" boleh jadi tokoh ekstrem atau saksi.
+- Cari dulu di YouTube agar aturan belum dipakai channel besar; ajukan 3 judul. Format ini melengkapi format micro/short/story di §8.2 dan micro Xenost di §10.9.
+
+### 11.2 Aman monetisasi (wajib sebelum upload)
+- Uji 1 kalimat: ringkas video dalam satu kalimat; kalau terdengar seperti salah satu dari 10 video terakhir, ganti **situasi dan hasilnya**, bukan judulnya. Formula (kemasan sama) boleh, template (isi sama) dilarang. Contoh larangan YouTube: tokoh ditaruh di situasi yang sama berulang-ulang dengan hasil yang sama.
+- Setiap video punya setup, masalah, bayaran.
+- Masukkan suara channel: Arka punya opini/lelucon sendiri dan catchphrase "Noted.", bukan narator netral.
+- Simpan bukti proses per video (naskah, file proyek, rekaman suara) di repo/drive; sesekali Short behind-the-scenes.
+- Halaman About menulis siapa yang membuat channel dan bagaimana.
+- Jangan buka channel klon atau re-upload video lintas channel (channel terkait bisa didemonetisasi bersama). Tidak memakai logo Roblox atau kesan resmi.
+- Mulai **1 Feb 2027** (Cartoon Brew, dicek langsung): channel baru butuh **20 jt qualified Shorts views/90 hari** untuk masuk YPP lewat Shorts; anggota lama butuh **10 jt/90 hari bergulir** untuk tetap dapat iklan Shorts Feed (di bawahnya hanya pendapatan Shorts yang berhenti, video panjang tidak terpengaruh). Karena itu pertahankan juga video panjang/kompilasi (§10.12).
+
 ## Sumber dan keterbatasan
 
 Diukur langsung pada 6 Desember 2026 dari halaman TikTok (transkrip + deteksi potongan per 0,2–0,25 dtk) dan

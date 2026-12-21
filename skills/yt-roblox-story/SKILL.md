@@ -160,6 +160,23 @@ The first remake felt weak mainly because it missed these:
   close-ups, cut ~1.5 s, CONSTANT keys at cut frames, whoosh on cuts + pop on actions, single test frames checked
   by numbers (camera in wall, face hidden, overlap, sliding feet), preview every 6th frame before the full render.
 
+### Batch 5 checklist (PLAYBOOK §11, STYLE_GUIDE §12 — check every item too)
+- Format E option (~150 words, <45 s): rule = title = line 1 (everyday habit tied to a visible change) → two
+  examples with rising numbered cost → the extreme person ("Not once.") → "Well, except one time." + a childhood
+  flashback with one small visible object → the rule goes off in public with a big number, "Everyone gasped." →
+  a 2–4 word last line from another character that flips the meaning. Search YouTube first so the rule is unused.
+- Every cut and every action lands on its spoken word (word timings from STT); number pop-ups appear on that word.
+- Narrator pitch chosen by mood: the ×1.12 factor is only a start; measure base F0, pick the factor that lands in
+  the band (comedy 224–250 Hz, heartfelt 190–207 Hz, dark 168–186 Hz), measure F0 and wpm of the final file.
+- Quirky track until the flashback, soft piano from the flashback on; check music energy in the voice band;
+  music ~12 dB under the voice with ducking; SFX on the action word.
+- Frame 9:16 by the width that must fit; three.js colour management on; contact sheet of 15–20 stills before render;
+  flicker check and a small phone copy after.
+- Monetisation safety before upload: one-sentence summary must not match any of the last 10 videos (change
+  situation AND outcome); setup-problem-payoff; Arka's own voice/jokes; keep script, project file and voice file as
+  proof; no clone channels, no re-uploads, no Roblox logo. From 1 Feb 2027 Shorts-only YPP needs 20M qualified
+  Shorts views/90 days for new channels (10M to keep Shorts revenue), so keep long videos/compilations too.
+
 ## Notes
 
 - ElevenLabs file URLs cannot be fetched from the cloud workspace. Get the audio files

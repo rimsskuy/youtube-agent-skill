@@ -24,7 +24,7 @@ tampilan default untuk setiap video baru (riset 351 Shorts 1 juta+ view, 18 Dese
 - **Tiga look cahaya**: `cerah`, `hangat`, `malam` (nilai lengkap di `LOOKS`). Warna ikut emosi: sedih/tegang ke biru, senang ke hangat.
 - **Wajah besar muncul di detik pertama** (2,5 detik sudah telat). Satu shot per kalimat, 0,9–1,6 detik.
 - **Caption** Montserrat 900, 120 px, putih dengan kata kunci `#FFD400`, satu kata per kartu, posisi 66% (horor 18%).
-- **Suara**: pitch naik `asetrate=48000*1.12` lalu `atempo=1.07`.
+- **Suara**: pitch naik `asetrate=48000*1.12` lalu `atempo=1.07` sebagai titik awal; F0 akhir harus mendarat di pita mood (§12.2).
 - **Rumus cerita 7 langkah** dan tempo ±242 kata/menit.
 
 Kalau ada aturan lama di bawah yang berbeda, **keduanya tetap berlaku sebagai pilihan**, dan yang di
@@ -81,7 +81,7 @@ Sumber: `riset/continuous/2026-12-19-batch3-instagram-14-reels-cr.md`. Bukti uji
 ### 10.6 Caption (pola dari 10 Reel bernarasi)
 - Kata yang ditekan narator diberi warna/kotak (kuning atau kotak biru) tepat saat diucapkan; kata lain putih atau abu. Gaya kita (STYLE_GUIDE §6) tetap; tambahkan sorotan kata kunci 1 per kalimat.
 
-### 10.7 Lihat juga §11 (akting, potongan, QA dari riset batch 4)
+### 10.7 Lihat juga §11 (akting, potongan, QA dari riset batch 4) dan §12 (suara, musik, potongan per kata dari riset batch 5)
 
 ## 11. Akting, potongan, dan QA (riset batch 4, 21 Des 2026, wajib)
 
@@ -109,6 +109,26 @@ Sumber: tutorial mr miro (58 Shorts hit vs flop; versi browser vs Blender dinila
 
 ### 11.5 HUD dan teks dunia
 - Angka di atas kepala (level, ukuran, hitungan) dan perubahannya ("+1", "Minus 5", "Level 100") tampil sebagai teks dunia yang beranimasi pop, sesuai §5 dan PLAYBOOK §8.10.
+
+## 12. Suara, musik, dan potongan per kata (riset batch 5, 21 Des 2026, wajib)
+
+Sumber: `riset/continuous/2026-12-21-batch5-blockcast-monetisasi.md` (C21 blockcast, W1 atlascloud).
+
+### 12.1 Potongan dan aksi di kata
+- Setiap potongan dan setiap aksi jatuh tepat di kata yang diucapkan (pakai waktu per kata dari STT): saat narator bilang "shrank", tokoh menyusut di kata itu dan pop-up angka ("−3 ft", "+60 W") muncul bersamaan. Shot ±1,5 dtk (sama dengan §11.2).
+- Framing 9:16 diukur dari **lebar** dunia yang harus muat, bukan tinggi. Color management three.js wajib menyala (tanpa itu warna pucat). Sembunyikan objek penghalang kamera di wide shot. Cek teks papan nama tidak terbalik dari sisi kamera, kepala tidak melayang di atas bahu, tokoh tidak terpotong di tepi frame.
+
+### 12.2 Pitch narator diukur per mood (faktor ×1,12 hanya titik awal)
+- Ukur F0 median suara dasar, lalu pilih faktor pitch supaya hasil akhir mendarat di pita mood (`riset/NARASI_INTONASI.md`): komedi absurd 224–250 Hz (narator channel jenis Gneef ~230 Hz, ~250 wpm), haru 190–207 Hz, gelap 168–186 Hz. Contoh blockcast: suara storyteller biasa pitch ×1,6, speed ×1,25.
+- Ukur F0 dan wpm file akhir sebelum render; kalau di luar pita (atau di luar gaya tempo PLAYBOOK §8.3/§10.1), ulangi.
+
+### 12.3 Musik dan SFX
+- Satu lagu ceria/quirky untuk aturan + contoh; pindah ke piano lembut tepat di kilas balik sampai akhir.
+- Ukur energi musik di pita suara (±300 Hz–3,4 kHz); kalau menutupi narator, potong pita itu atau turunkan musik (patokan ±12 dB di bawah suara + ducking saat narator bicara).
+- SFX di kata aksi yang sama: jatuh kartun saat menyusut, squeak saat pop-up, gasp kerumunan.
+
+### 12.4 QA tambahan
+- Sebelum render: contact sheet 15–20 still untuk persetujuan tampilan. Setelah render: cari frame berkedip, buat salinan kecil untuk dicek di layar HP. Caption dan wajah tetap di atas zona bawah YouTube (judul, tombol, nama channel).
 
 ## 1. Format cerita (hook & struktur)
 

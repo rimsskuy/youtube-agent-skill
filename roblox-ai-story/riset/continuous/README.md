@@ -10,6 +10,7 @@ Folder ini diisi oleh sesi riset yang berjalan terus. Penomoran video: C1, C2, �
 | `2026-12-19-batch3-instagram-14-reels-cr.md` | CR1–CR13: 14 Reels kiriman pemilik (cara membuat): 6 lapis set, 6 baris gerak berangka, 4 langkah naskah, catatan Fix/Keep, skill/repo/alat, uji render + rating pemahaman |
 | `2026-12-20-praktik-cr-arka.md` | Praktik semua teknik CR1–CR13 pada Arka: 6 lapis kamar, lompat robot vs directed dengan suara, rig idle/jalan/pukul + 360°, 4 gaya, jalan basah, studio, gltfpack, status alat per Reel |
 | `2026-12-21-batch4-r6rants-xenost-memeblock.md` | C16–C20 (R6Rants Granter 16,06 jt, Level Up 15,39 jt, Secrets→Mice 9,27 jt; Xenost 10,03 jt; MemeBlock Ding Dong Ditch 68,65 jt tanpa narasi) + T1–T2 tutorial (mr miro 58 Shorts hit vs flop, RandomAI): tempo cerita-dialog 235–260 wpm, orang yang dipertaruhkan, twist 60–80%, refrein, catchphrase, percobaan gagal + meme, paradoks, judul, kompilasi, akting & QA. Metode: panel Show transcript YouTube di browser cloud |
+| `2026-12-21-batch5-blockcast-monetisasi.md` | C21 blockcast/Amariq (Format E "Well, except one time", suara ~230 Hz/~250 wpm, cut di kata, musik quirky→piano), C22 Lumenstick (demonetisasi "inauthentic content", formula vs template), aturan Shorts 1 Feb 2027 (Cartoon Brew), W1 atlascloud, W2–W3 belum terverifikasi; tabel status verifikasi di atas file |
 | `contoh-naskah-4-langkah-arka.md` | Naskah Arka sebelum/sesudah 4 langkah CR4 |
 | `uji-cr/` | Bukti uji: render realisme blockout vs 6 lapis, pendaratan Arka prompted vs directed, skrip bpy |
 | `transkrip/C*.txt` | Transkrip lengkap per kalimat dengan detik, suara tokoh, jeda |
@@ -21,3 +22,5 @@ Semua aturan dari folder ini sudah ditanam lengkap ke `PLAYBOOK.md` §8, `STYLE_
 Batch 3 (CR) ditanam ke `PLAYBOOK.md` §9, `STYLE_GUIDE.md` §10, `QUALITY_SETTINGS.md`, `directed.js` (+ tes), `mc-arka/NOTES.md`, dan `skills/yt-roblox-story/SKILL.md`.
 
 Batch 4 ditanam ke `PLAYBOOK.md` §10, `STYLE_GUIDE.md` §11, `riset/NASKAH.md` §10c, dan `skills/yt-roblox-story/SKILL.md` (langkah 8 + checklist batch 4).
+
+Batch 5 ditanam ke `PLAYBOOK.md` §11, `STYLE_GUIDE.md` §12, `QUALITY_SETTINGS.md` (catatan pitch), dan `skills/yt-roblox-story/SKILL.md` (checklist batch 5).

@@ -98,6 +98,8 @@ const CAPTION = { fontFamily: 'Montserrat', fontWeight: 900, fontSize: 120,
 ## Suara dan master 4K60
 ```bash
 ffmpeg -i voice.wav -af "asetrate=48000*1.12,aresample=48000,atempo=1.07" voice_rbx.wav
+# 21 Des 2026: 1.12 hanya titik awal. Ukur F0 median hasil; sesuaikan faktor sampai masuk pita mood
+# (komedi 224–250 Hz, haru 190–207 Hz, gelap 168–186 Hz). Lihat STYLE_GUIDE §12.2.
 ffmpeg -framerate 60 -i frames/%05d.png -i mix.wav -vf "scale=2160:3840:flags=lanczos" \
   -c:v libx264 -preset slow -crf 16 -pix_fmt yuv420p -g 120 \
   -c:a aac -b:a 320k -movflags +faststart out_4k60.mp4
