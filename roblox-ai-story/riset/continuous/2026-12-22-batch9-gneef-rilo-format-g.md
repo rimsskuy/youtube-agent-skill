@@ -1,5 +1,7 @@
 # Riset batch 9 (22 Des 2026, run rutin 21:13 WIB): Gneef 48 Short, Rilo 47 video, Format G
 
+> Batch 10 (23 Des 2026): semua 48 Short Gneef sudah ditranskrip dan dianalisis; Format G 7 ketukan di file ini diganti Format G v2 (12 beat) di PLAYBOOK §15. Lihat `2026-12-23-batch10-gneef-48-format-g-v2.md`.
+
 > Audit 22 Des 2026: semua angka dan klaim dicek ulang terhadap halaman YouTube/web dan transkrip (`transkrip/`); hasil per sumber dan koreksi di `AUDIT-2026-12-22.md`.
 
 Dipelajari oleh run rutin 22 Des 2026 21:13 WIB; ditanam ke repo oleh thread riset pada 22 Des 2026. Angka dan kutipan dari run itu, tidak dicek ulang satu per satu.
