@@ -57,6 +57,7 @@ Non-negotiables from that research:
 - Hook = impossible world rule + three quick examples + "…except me", inside 5 seconds.
 - Child narrator (7–16) who states name and age; specific numbers; a twist seeded early.
 - Climax at night; twist on the last line; end on a cliffhanger and "Part 2".
+- (Format G v2 is the exception to the name/age, last-line-twist and Part 2 rules above: see the batch 10 checklist.)
 - Pick the lighting preset by genre (STYLE_GUIDE §4). Death, horror and mystery stories
   default to the moonlit-horror preset. Light follows the emotional arc.
 - Story beats views more than graphics: never trade a sharper script for prettier frames.
@@ -137,8 +138,9 @@ The first remake felt weak mainly because it missed these:
   pay a phrase off literally; pay the opening joke at the climax; combine two plants into the MC's plan; turn the
   MC's weakness into the weapon); a story-format epilogue pays every plant off in one sentence each.
 - Turning point at 31–37%; twist at 55–60% or the last line (closest person as the secret, misunderstood monster,
-  rule loophole, loop twist, hidden ally).
-- Ending: bookend paraphrase, identity line, joke callback, last-line twist, Part 1 cliff, or a themed CTA question.
+  rule loophole, loop twist, hidden ally). Format G uses its own positions (batch 10 checklist).
+- Ending: bookend paraphrase, identity line, joke callback, last-line twist, Part 1 cliff, or a themed CTA question
+  (Format G: no CTA).
 - Visuals: in-world text in many shots, a prop for every concrete noun said, a glowing floor circle for the rule's
   forced action, keyword caption colour = colour of the named thing.
 - Never: adult innuendo with a naive kid narrator, swearing, gore, or copying another creator's lines.
@@ -146,7 +148,8 @@ The first remake felt weak mainly because it missed these:
 ### Batch 4 checklist (PLAYBOOK §10, STYLE_GUIDE §11 — check every item too)
 - Third narration style allowed: story-dialogue 235–260 wpm (short quoted lines, first person). Never slow the
   voice to fill time; add story instead.
-- Someone the MC risks something for is named in lines 2–4, with what can be lost and a deadline.
+- Someone the MC risks something for is named in lines 2–4, with what can be lost and a deadline (Format G: by 17%
+  of the runtime is enough, see batch 10).
 - Main twist at 60–80% of a 100–150 s story (optional second twist at 85–95%); twist uses the world rule against
   its owner or makes it run backwards; the solution comes from a planted object or line.
 - A one-word refrain repeated on every failure/victim (best if it turns from funny to sad); an antagonist
@@ -193,27 +196,72 @@ The first remake felt weak mainly because it missed these:
 - The omen is paid off by the twist; the useless power is the only thing that works.
 - Epic world-story tempo: 185–210 wpm, ~400–440 words for ~2:00, 6–8 words per sentence, one style per video.
 - Title: 3–6 words + exactly 1 emoji (world rule/event); no all-caps drama titles.
-- Arka names himself every video; plan videos as a series in one world.
+- Arka names himself every Format F video (in Format G the name is optional, one line in beat 4); plan videos as a
+  series in one world.
 - Rehook about every 10 s.
 - Word timings before animation; no key on a cut frame; camera on the side the character faces; rider and ridden share keyframe type; a fill light per character, warm key; first 40 s approved before the rest; 3 stills per shot in the proof sheet.
 
 ### Batch 8 checklist (PLAYBOOK §14, STYLE_GUIDE §15 — check every item too)
 - Premise is a dystopian town rule + moral dilemma, or a power with a numeric limit, or "Ever since <Name> was a kid, he/she could…"; death/loss signs score best.
 - Social conflict or betrayal lands before second 5.
-- Twist at 60–77% of the runtime.
+- Twist at 60–77% of the runtime (Format G: main twist 53–68% + last reversal 81–91%, batch 10).
 - Mission text (≤5 words, top of frame) appears when the conflict starts and leaves when the goal is reached.
 - A serialised episode ends with a dilemma question to the viewer.
 - Supporting characters use fixed universe names across videos.
 - A split town gives each zone its own palette and weather; deadpan Arka only 1–2 times per video.
 
 ### Batch 9 checklist (PLAYBOOK §15, STYLE_GUIDE §16 — check every item too)
-- Pick the format on purpose: E (<45 s), F (~2 min, 10 beats), "In this town" (60–100 s), or G (2:15–2:58, 7 beats, 650–790 words at ~260–290 wpm, "You see," within 10 s, first reveal at 26–45%, 2–3 escalation steps). Always under 3:00.
+- Pick the format on purpose: E (<45 s), F (~2 min, 10 beats), "In this town" (60–100 s), or G v2 (2:15–2:58, 12 beats, 650–790 words at 255–290 wpm, "You see," at 1.5–6 s; full checklist in batch 10 below). Always under 3:00.
 - Format G title: 1–3 words + 1 emoji; world series use "<Thing> World"; never another channel's title or premise.
 - One-element world with at least 1 scale shot (creature 5–20× the character's height) and 1 sunset shot riding toward the horizon.
 - One sentence per shot; change prop, action or location every 1–2 sentences; visible action, not feelings.
-- Hard scenes (mirrors, crowd fights) become reaction close-ups + sound; cut right after the twist.
+- Hard scenes (mirrors, crowd fights) become reaction close-ups + sound. Short formats cut right after the twist;
+  Format G ends after the last reversal + 1–3 consequence lines + 1 callback line (batch 10).
 - The camera moves slowly in every shot; no static shots.
-- (Optional A/B test) small white centred caption at 55–60% height vs our default.
+- (Optional A/B test) small white centred caption at 55–60% height vs our default (merged with the batch 10 caption test).
+
+### Batch 10 checklist (Format G v2, camera/grade/caption; PLAYBOOK §15, STYLE_GUIDE §17, NARASI_INTONASI §8 — check every item too)
+Script (48 Gneef transcripts; beat positions are one reader's manual coding, so treat them as targets, not laws):
+- 650–790 words, 145–176 s, 255–290 wpm (Gneef 234–293, median 268); never slow the voice to fill time.
+- Line 1 = "In this world/town/house/city, <rule>." done by 3.5 s; "You see," + how it works + the consequence at
+  1.5–6 s; the consequence is said by 10 s. One world element.
+- World proof (6–14%): 3 drawable social adaptations + 1 hard physical property that later solves the climax
+  (+ optional one rare object/legend, one deadpan joke).
+- Narrator "I" enters by 14% with his place in the system (the "except me" comes here, not in the hook); the person
+  at stake + a concrete shared routine by 17%. Arka's name is optional (one line in beat 4 if used).
+- Trigger with a time marker ("Then one night…", "Last week…", a birthday deadline) at 20–32%; first realisation =
+  a concrete wrong detail + "Wait," at 32–45%; plan with an ally + a promise at 45–61%.
+- Main twist at 53–68% in ≤ 2 short sentences (betrayal by a trusted person + "I'm sorry" is the most common, 30/48;
+  also rule faked by those in power, identity, narrator caused it, rule reinterpreted).
+- Climax at 61–86% uses the beat-3 property or turns the rule on the villain; "Okay, think." is allowed; 1–3
+  sound-word sentences. Last reversal (price, villain's answer, or new info) at 81–91%.
+- Ending: 1–3 consequence lines, then a 4–10 word last line that reuses a planted phrase (44/48). No CTA. Warm,
+  ironic and dark endings are all fine (16/48 end badly for the narrator); no gore (PLAYBOOK §8.11).
+- At least one 4–7 word phrase said twice ≥ 30 s apart; 2–5 plants; average 7–10 words per sentence, 10–20% of
+  sentences ≤ 3 words, 0–3 questions, 3–8 speech verbs; supporting names 1–2 syllables, ≤ 3 named non-family people.
+- "You" (general) only in the first 25%, then "I". No SensBlox markers ("only one rule", "weird part").
+- Title 1–3 words + 1 emoji, the rule's core word, ideally also the twist/ending keyword; short "The X" is fine.
+- Never reuse a Gneef premise, name, key object, title or line; check the premise against big channels first.
+Production (W10/W11 numbers come from anonymised videos; our defaults stay unless marked):
+- 4K60 master, always (W10's own references are all 2160×3840 @60 fps).
+- Format G shots median ~1.4 s (p25–p75 0.97–1.88 s), cut on the spoken word, hard cuts; white flash (2–3 frame
+  ramp, 0.2 s hold) for big turns, never a fade to black or a dissolve.
+- Frame 0 mid-whip with −14…−32° roll settling in 3–5 frames, caption on frame 0, first hard cut at 1.5–2.0 s.
+- No static shot; push-in +10–25% per shot (`d_end = d_start / (1 + push)`), linear on still subjects, spring
+  follow on moving ones; roll ≥ 2° on about a third of shots, some tilt/pan, ~9% whips, crash push (+40% or more)
+  on shock faces/key props with a face swap; shake only on impacts.
+- Sun/key from behind the camera onto faces. Blender route: AgX (exterior Medium High Contrast, interior Punchy),
+  fog-glow bloom threshold 0.85; Three.js route keeps ACES and our LOOKS. Compare frame luma/contrast/saturation
+  with the W10 day/night targets in STYLE_GUIDE §17.3.
+- A/B options only (default stays ours): FOV 70° vs our 55°/38°; DOF only on close-ups; caption white lowercase
+  Open Sans ExtraBold at 68% with no keyword colour vs our Montserrat 900 + yellow keyword at 66%.
+- Face decal changes every 1–2 shots and on key words, 1 frame before the body reacts; whoosh/pop on every cut and
+  face change, hit on every impact.
+- Voice: never speed a take past 1.35× (regenerate faster instead), never speed twice; pitch range ≥ 12 semitones;
+  first word by 0.06 s; sentence-end pause default 0.45–0.6 s, W11's 0.13–0.24 s only as an A/B test. Prefer our own
+  read + Speech-to-Speech over a stock voice as-is. Ask the owner which voice source first.
+- Music/SFX in the file must be claim-free: any active copyright claim blocks a > 1 min Short worldwide (W17). Mix:
+  music ~12 dB under the voice with ducking (default), −14 LUFS, true peak ≤ −1.5 dB.
 
 ## Notes
 

@@ -1,6 +1,6 @@
 # Riset berkelanjutan (continuous)
 
-Folder ini diisi oleh sesi riset yang berjalan terus. Penomoran video: C1, C2, … (tidak bentrok dengan V1–V38 dan TT1–TT20 di `riset/`). Data tren Virlo memakai VL1, VL2. Nomor berikutnya: C36 / CT13 / CI4 / CR14 / W10 / VL3.
+Folder ini diisi oleh sesi riset yang berjalan terus. Penomoran video: C1, C2, … (tidak bentrok dengan V1–V38 dan TT1–TT20 di `riset/`). Data tren Virlo memakai VL1, VL2. Nomor berikutnya: C36 / CT13 / CI4 / CR14 / W18 / VL3.
 
 | File | Isi |
 |---|---|
@@ -15,10 +15,13 @@ Folder ini diisi oleh sesi riset yang berjalan terus. Penomoran video: C1, C2, �
 | `2026-12-22-batch7-sensblox-template.md` | C28 Higgsfield (3 gaya faceless, rehook 10 dtk, 61 dtk vs 30 dtk), C29–C31 SensBlox 38/33/28 jt (template 10 ketukan, 188–210 wpm, ±420 kata/2 menit), CH1 data channel SensBlox 49 Short, C32 Kreelux (bedah SensBlox: 10 langkah Blender, 3 aturan kunci, judul 3–6 kata + 1 emoji, seri satu dunia) |
 | `2026-12-22-batch8-virlo-tren.md` | VL1–VL2 data tren Virlo (premis distopia + dilema, kekuatan + batas angka, hook "Ever since <Nama>…", konflik sebelum detik 5), C33 kompilasi (video sudah dihapus YouTube; ringkasan tidak terverifikasi), W4 ThePrint (Roblox edit India, situasi lokal, kontras deadpan) |
 | `2026-12-22-batch9-gneef-rilo-format-g.md` | C34 Gneef 48 Short (median 4,31 jt, semua 2:15–2:58, judul 1–3 kata + emoji), C35 Rilo 47 video ("In This Town" median 107 rb → "<Benda> World" median 2,22 jt), W5–W9 panduan web (disiplin naskah, asal tren, suara narator tak terkonfirmasi): Format G, dunia satu unsur; + transkrip 13 Short Gneef dan 6 Short Rilo (Format G = 654–785 kata, ±269 wpm) |
+| `2026-12-23-batch10-gneef-48-format-g-v2.md` | C34 semua 48 transkrip Gneef dihitung (636–793 kata, 234–293 wpm median 268, "You see," 47/48, twist utama median 61%, pembalikan terakhir 86%, callback akhir 44/48, CTA 0/48, narator tanpa nama 0/48) → Format G v2 12 beat; C35 transkrip Rilo 45/45 Short (analisis menyusul); W10–W17 cara produksi (W10 skill ukur 20 Short 18–36 jt: shot 1,4 dtk, push-in 80%, flash putih, AgX, caption putih 68%; W11 gerbang suara 4,05–4,65 kata/dtk, ≥ 12 semitone, maks 1,35×; W17 klaim hak cipta Short > 1 menit) |
+| `audit-2026-12-22/analisis-naskah-48-gneef.md` | Analisis kuantitatif 48 Short Gneef: angka per video (Lampiran A), pembuka, peta beat, taksonomi twist, penutup, perangkat bertimestamp, judul, korelasi (n = 37), resep Format G v2 + 2 kerangka original, konflik dengan aturan repo (§10). Skrip: `audit-2026-12-22/ga/` |
+| `audit-2026-12-22/cara-produksi-web.md` | Riset web cara produksi kanal top "In this town/world": pipeline, suara, caption, kamera, editing, musik, naskah, upload; legenda ✓/? per klaim; daftar konflik dan klaim pemasaran (sumber S1–S4 = W10–W13) |
 | `contoh-naskah-4-langkah-arka.md` | Naskah Arka sebelum/sesudah 4 langkah CR4 |
 | `uji-cr/` | Bukti uji: render realisme blockout vs 6 lapis, pendaratan Arka prompted vs directed, skrip bpy |
 | `AUDIT-2026-12-22.md` | Audit semua riset 19–22 Des: nilai per bagian, status verifikasi tiap sumber, koreksi, dan yang di luar jangkauan |
-| `transkrip/` | C1–C32, C34 (13 Short Gneef), C35 (6 Short Rilo), CT1–CT12, CI1, CR1–CR13, T1–T2. Short cerita = transkrip penuh per segmen; tutorial panjang (C21–C28, C32, T1–T2) = catatan parafrase bercap waktu dengan angka persis. C33 = hanya header (video dihapus). CI2 = video yang sama dengan CT5 (pakai transkrip CT5). CI3 tidak ada transkrip (Instagram tidak menyediakan, versi TikTok tidak ditemukan tanpa login) |
+| `transkrip/` | C1–C32, C34 (48/48 Short Gneef), C35 (45/45 Short Rilo; 2 kompilasi panjang tidak ditranskrip karena berisi ulang Short yang sama), CT1–CT12, CI1, CR1–CR13, T1–T2. Short cerita = transkrip penuh per segmen; tutorial panjang (C21–C28, C32, T1–T2) = catatan parafrase bercap waktu dengan angka persis. C33 = hanya header (video dihapus). CI2 = video yang sama dengan CT5 (pakai transkrip CT5). CI3 tidak ada transkrip (Instagram tidak menyediakan, versi TikTok tidak ditemukan tanpa login) |
 
 Cara ukur sama dengan `riset/cmp/metrics.py` dan PR #3 (gerak 24×24 luma, cut > 28, waktu kata ASR).
 
@@ -37,3 +40,5 @@ Batch 7 ditanam ke `PLAYBOOK.md` §13, `STYLE_GUIDE.md` §14, dan `skills/yt-rob
 Batch 8 ditanam ke `PLAYBOOK.md` §14, `STYLE_GUIDE.md` §15, dan `skills/yt-roblox-story/SKILL.md` (checklist batch 8).
 
 Batch 9 ditanam ke `PLAYBOOK.md` §15, `STYLE_GUIDE.md` §16, dan `skills/yt-roblox-story/SKILL.md` (checklist batch 9).
+
+Batch 10 ditanam ke `PLAYBOOK.md` §15 (Format G v2, ditulis ulang) dan koreksi silang di §8.3/§8.4/§8.7/§8.8/§10.1/§10.2/§10.4/§10.5/§12.4/§13.1/§13.2/§13.3/§14.3, `STYLE_GUIDE.md` §17 (baru) + §12.2/§16, `QUALITY_SETTINGS.md` (catatan batch 10), `riset/NASKAH.md` §1/§5/§7/§8, `riset/NARASI_INTONASI.md` §8 (baru), dan `skills/yt-roblox-story/SKILL.md` (checklist batch 10).

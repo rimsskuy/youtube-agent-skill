@@ -5,7 +5,7 @@ Disusun dari video referensi milik pemilik repo dan riset format Roblox story ya
 
 ---
 
-## 00. Riset terbaru 19–22 Des 2026: `riset/README.md` dan `riset/continuous/` (audit: `riset/continuous/AUDIT-2026-12-22.md`)
+## 00. Riset terbaru 19–23 Des 2026: `riset/README.md` dan `riset/continuous/` (audit: `riset/continuous/AUDIT-2026-12-22.md`)
 
 33 video YouTube + 20 video TikTok dibedah per kalimat, dengan ukuran gerak, nada, dan jeda.
 Aturan wajib ada di `riset/NASKAH.md`, `riset/NARASI_INTONASI.md`, `riset/ANIMASI_KAMERA_MODEL.md`,
@@ -119,7 +119,7 @@ Sumber: `riset/continuous/2026-12-21-batch5-blockcast-monetisasi.md` (C21 blockc
 - Framing 9:16 diukur dari **lebar** dunia yang harus muat, bukan tinggi. Color management three.js wajib menyala (tanpa itu warna pucat). Sembunyikan objek penghalang kamera di wide shot. Cek teks papan nama tidak terbalik dari sisi kamera, kepala tidak melayang di atas bahu, tokoh tidak terpotong di tepi frame.
 
 ### 12.2 Pitch narator diukur per mood (faktor ×1,12 hanya titik awal)
-- Ukur F0 median suara dasar, lalu pilih faktor pitch supaya hasil akhir mendarat di pita mood (`riset/NARASI_INTONASI.md`): komedi absurd 224–250 Hz (narator channel jenis Gneef ~230 Hz, ~250 wpm), haru 190–207 Hz, gelap 168–186 Hz. Contoh blockcast: suara storyteller biasa pitch ×1,6, speed ×1,25.
+- Ukur F0 median suara dasar, lalu pilih faktor pitch supaya hasil akhir mendarat di pita mood (`riset/NARASI_INTONASI.md`): komedi absurd 224–250 Hz (narator channel jenis Gneef ~230 Hz, ~250 wpm; perkiraan batch 5, transkrip 48 Short Gneef memberi median 268 wpm, lihat NARASI_INTONASI §8), haru 190–207 Hz, gelap 168–186 Hz. Contoh blockcast: suara storyteller biasa pitch ×1,6, speed ×1,25.
 - Ukur F0 dan wpm file akhir sebelum render; kalau di luar pita (atau di luar gaya tempo PLAYBOOK §8.3/§10.1), ulangi.
 
 ### 12.3 Musik dan SFX
@@ -174,9 +174,77 @@ Sumber: `riset/continuous/2026-12-21-batch5-blockcast-monetisasi.md` (C21 blockc
 - Cahaya: dunia terang dan hangat; momen hidup penting (kelahiran, pulang) pakai amber hangat + depth of field (latar kabur); perjalanan pakai senja kuning-oranye dengan siluet kota.
 - Sudut: kamera tinggi menukik untuk bayi/benda kecil di tengah ruang; low angle untuk makhluk raksasa; wide shot tokoh di punggung makhluk menuju cakrawala.
 - Skala makhluk 5–20× tinggi tokoh; makhluk low-poly bersaturasi tinggi (merah, hijau) di dunia blocky.
-- Kamera selalu bergerak pelan (push-in/drift) di setiap shot; shot berganti tiap 1–3 dtk (patokan §5 0,9–1,6 dtk tetap untuk Format E/F).
-- Caption alternatif (teramati di Gneef dan Rilo): satu kata putih tebal, garis hitam tipis + bayangan lembut, tengah horizontal di ±55–60% tinggi layar, huruf lebih kecil (±3% tinggi frame). Gaya kita (Montserrat 900, 120 px, kata kunci kuning `#FFD400`, posisi 66%) tetap default; uji A/B gaya kecil ini di 2–3 video Format G sebelum mengganti.
+- Kamera selalu bergerak (push-in/drift) di setiap shot; angka terukur ada di §17.2. Shot Format G: median ±1,4 dtk (§17.1, menggantikan perkiraan kasar "1–3 dtk"); patokan §5 0,9–1,6 dtk tetap untuk Format E/F.
+- Caption alternatif (teramati di Gneef dan Rilo): satu kata putih tebal, garis hitam tipis + bayangan lembut, tengah horizontal di ±55–60% tinggi layar, huruf lebih kecil (±3% tinggi frame). Gaya kita (Montserrat 900, 120 px, kata kunci kuning `#FFD400`, posisi 66%) tetap default; uji A/B gaya kecil ini di 2–3 video Format G sebelum mengganti. Uji ini digabung dengan opsi caption W10 di §17.4.
 - Narasi: tetap aturan §11–15. Suara narator asli "In this town" tidak pernah dikonfirmasi (bukan pasti "Adam"); musik/suara latar ±15% di bawah narasi cocok dengan aturan musik pelan kita (§12.3).
+
+## 17. Kamera, potongan, grade, caption gaya kanal top (batch 10, 23 Des 2026)
+
+Sumber: W10 (skill terbuka yang mengukur 20 Short "In this town" 18–36 jt frame per frame, 1.448 shot), W11 (skill rblx-animates, 4–6 Short 16–34 jt), W12 (gaya pegas Potemer), W17 (YouTube Help). Detail dan URL: `riset/continuous/2026-12-23-batch10-gneef-48-format-g-v2.md`, `riset/continuous/audit-2026-12-22/cara-produksi-web.md`.
+**Kekuatan bukti:** video yang diukur W10/W11 disamarkan, jadi angka ini belum bisa dicek per kanal dan belum kita ukur sendiri. Pakai sebagai target QC dan bahan uji A/B. Kalau bentrok dengan default kita, baris "Konflik" menyebut mana yang dipakai. Aturan 4K60 tidak berubah: W10 menyuruh render 1080p, padahal semua 17 video referensinya sendiri 2160×3840 @60 fps.
+
+### 17.1 Potongan dan transisi
+- Shot median **1,4 dtk** (p10 0,65 · p25 0,97 · p75 1,88 · p90 2,4), ±40 cut per menit; dua video referensi lebih cepat (median 0,8–0,88 dtk). Cut di kata narasi (sama dengan §12.1), hard cut.
+- Belokan besar (twist, pembalikan): **flash putih** (naik 2–3 frame, tahan 0,2 dtk). **Tidak pernah fade hitam**, tanpa dissolve. Wipe di dalam dunia (pintu, tubuh lewat lensa) boleh untuk menyembunyikan cut.
+- Hook: **frame 0 sudah di tengah whip dengan roll −14…−32°**, kabur, mapan dalam 3–5 frame; caption muncul di frame 0; hard cut pertama di 1,5–2,0 dtk (cocok dengan aturan "maksimal satu cut dalam 1,5 dtk pertama").
+- Dilarang di W10: shot diam, ease Bezier, DOF kuat, slow-mo/speed ramp/freeze, dissolve, emoji, overlay UI.
+- Konflik: §16 menulis "shot berganti tiap 1–3 dtk" untuk Format G (diamati dari 3 frame per video, kasar). **Default Format G sekarang: median ±1,4 dtk dengan p25–p75 0,97–1,88 dtk**, satu kalimat per shot (8,6 kata ≈ 1,9 dtk; kalimat panjang dipecah jadi 2 shot). Format E/F tetap §5 (0,9–1,6 dtk).
+
+### 17.2 Kamera
+| Ukuran (W10) | Nilai |
+|---|---|
+| Shot diam | 0% |
+| Push-in / pull-out | 80% / 12% shot |
+| Besar push | median +16,6% per shot (p25 10,6 · p75 24,9), 12,7% per dtk |
+| Rumus dolly | `jarak_akhir = jarak_awal / (1 + push)` (3 m → 2,57 m dalam 1,4 dtk); FOV ikut menyempit 2–4° |
+| Interpolasi | linear tanpa easing, kecuali crash push (cepat lalu mapan) |
+| Crash push | 11% dari push, +40% s.d. +290%, di wajah kaget/prop kunci, sering bersamaan dengan ganti wajah |
+| Roll | ≥ 2° di 37% shot, median 4,6°, 3,3°/dtk, arah acak |
+| Tilt / pan / whip | 36% (64% ke atas) / 29% / 8,6% |
+| Shake | hanya benturan/aksi/klimaks, ±15–25% shot, ±0,5% lebar frame, 0,2–0,5 dtk; handheld 0,2–0,3° di shot tenang |
+| Ukuran shot | MS 25%, WS 15%, CU 10%, insert 10%, FS 9%, MCU 8%, ECU 3%, EWS 2% |
+| Sudut / tinggi | mata 58%, low 17%, high 11% / mata 36%, pinggang 19%, dada 16%, tinggi 12% |
+| Lensa | normal 77%, wide 21%; FOV vertikal default 70°, wide 80–90°, wajah 45–55° |
+| DOF | tidak ada di 82% shot, ringan 15% |
+| Pejalan kaki | kamera di depan setinggi lutut/pinggang, mundur ±70% kecepatan pejalan |
+
+Konflik dengan default kita:
+- **Kecepatan push**: QUALITY_SETTINGS "5–15% jarak per detik" cocok dengan 12,7%/dtk. Tambahan: target per shot +10–25% (median +16,6%).
+- **Easing**: W10 linear vs QUALITY_SETTINGS "kamera menyusul target lewat pegas 1,5–2,5 Hz" vs W12 Potemer ease-out eksponensial 0,85/frame. **Default: pegas tetap untuk kamera yang mengikuti tokoh bergerak; push-in/pull-out pada subjek yang diam memakai linear (W10).** Ease-out W12 hanya untuk gaya pegas/komedi Potemer.
+- **"Push-in pelan terasa mati" (§13.1, C27)**: tidak bertentangan dengan W10 kalau push-in linear digabung roll/tilt acak dan cut ±1,4 dtk; yang mati adalah push lambat panjang tanpa variasi.
+- **FOV**: default kita normal 55°, close-up 38° (QUALITY `CAMERA`). W10 70° / wajah 45–55°. **Default tetap 55°/38°**; uji A/B 70° di 2–3 video Format G.
+- **DOF**: W10 tanpa DOF di 82% shot; look `hangat` kita DOF hanya close-up, `malam` DOF di semua shot, §4 dan §16 memakai DOF di momen penting. **Default tetap LOOKS kita**; uji A/B Format G dengan DOF hanya di close-up dan momen kunci (≤ ±20% shot).
+- **Shake/handheld**: QUALITY 0,3–0,8° (horor 1,5–3°) vs W10 0,2–0,3°. Default tetap QUALITY; jangan di bawah 0,2°.
+
+### 17.3 Cahaya, grade, render
+- **Matahari dari belakang kamera ke wajah** (W10: tes pertama dengan matahari di belakang rumah membuat wajah gelap dan gambar abu-abu dingin). Tidak bentrok; menguatkan §10.2 dan §13.3 (wajah selalu kena key).
+- Jalur Blender: **AgX** (eksterior "Medium High Contrast", interior "Punchy"), bloom fog-glow compositor **threshold 0,85**, kabut tipis. Jalur Three.js kita tetap ACES exposure 0,82 dan bloom threshold 0,9–0,93 (§4, QUALITY `LOOKS`). Konflik hanya beda mesin, bukan beda arah: **default per mesin**.
+- Target grade json W10 (skala 0–1 dari json; cara hitungnya tidak dijelaskan, jadi pakai untuk membandingkan frame kita, bukan untuk menyalin):
+
+| | porsi layar | luma | kontras | saturasi | black | white | lain |
+|---|---|---|---|---|---|---|---|
+| Siang | 66% | 0,42 | 0,225 | 0,54 | 0,038 | 0,855 | highlight hangat +0,163 |
+| Malam | 34% | 0,19 | 0,156 | 0,69 | — | 0,62 | hue 234° |
+| Vignette | | | | | | | 0,91 |
+
+- W11: key hangat dari sisi kamera + rim dingin dari belakang + fill rendah; bloom → saturasi/kontras → split-tone (bayangan dingin, highlight hangat); saturasi ≤ 1,25 agar kulit tidak hijau/ungu; 6–10 prop berbeda per lokasi.
+- Profil render Blender W10 yang terbukti cepat: Cycles 16 sampel, adaptive threshold 0,045, denoise GPU (OptiX/OIDN) RGB + albedo + normal, bounces 6/3/2, motion blur vektor di compositor, persistent data, texture limit 2048. Untuk kita tetap output 4K60.
+
+### 17.4 Caption
+- **Opsi W10**: 1 kata, huruf kecil sesuai ucapan, **Open Sans ExtraBold** (alternatif Nunito Black / Montserrat ExtraBold), **putih #FFFFFF tanpa kata kunci berwarna**, outline 6–8 px pada lebar 1080 (±12–16 px pada 2160), bayangan gelap lembut 6–10 px ke bawah, x-height 2,6% tinggi frame (ascender→baseline 3,5%), baseline 69,5%, **tengah 68% dari atas**, tanpa animasi.
+- **Default kita tetap**: Montserrat 900, 120 px, putih dengan kata kunci kuning `#FFD400`, posisi 66%, pop (QUALITY "Teks Remotion", §6). Alasan: W10 tidak bisa dicek per kanal; W11 dan blog alat justru memakai kuning/putih atau kata punch kuning; posisi 68% hampir sama dengan 66% kita.
+- **Uji A/B**: satu uji di 2–3 video Format G yang menggabungkan opsi §16 (putih kecil ±55–60%) dan opsi W10 (putih polos lowercase 68%) melawan default. Ganti default hanya kalau retensi/views menang jelas di ketiga platform.
+
+### 17.5 Musik, SFX, mix
+- **Aturan klaim (W17)**: Short > 1 menit dengan klaim hak cipta aktif apa pun diblokir global. Format G dan semua cerita > 60 dtk hanya memakai musik/SFX bebas klaim; lagu tren ditambahkan di TikTok/Reels saat upload (PLAYBOOK §15.6).
+- W11: SFX whoosh/pop di **setiap cut dan setiap ganti wajah**, hit di setiap benturan (cocok dengan §11.3). SFX dari ElevenLabs atau disintesis; klip meme bajakan dilarang.
+- Mix W11: bed ±7 dB di bawah suara, dip 8 dB di tiap hit, true peak ≤ −1,5 dB, −14 LUFS. Konflik: §12.3 ±12 dB dengan ducking; QUALITY/NARASI 21 dB; W15 18–22 dB. **Default tetap §12.3 (±12 dB + ducking)**; master −14 LUFS dan TP ≤ −1,5 dB sama di semua sumber.
+- Trek "Numbers" (TEMPOREX) adalah bed bawaan di beberapa alur terbuka (W11, W13). Arah beat ritmisnya tetap boleh (§7), tetapi trek itu sendiri sudah dipakai banyak kanal; pilih trek bebas klaim yang belum umum (PLAYBOOK §12.1).
+
+### 17.6 Wajah dan aset (jalur Blender)
+- Wajah decal diganti tiap 1–2 shot dan di kata kunci, tanpa lip-sync (W10). Cocok dengan 26 decal Arka dan aturan QUALITY "ganti per shot"; ganti wajah 1 frame sebelum badan bereaksi (W12).
+- Aset gratis yang dipakai alur-alur ini: SoftGB Starter Rigs + "Roblox HD Faces", Quaternius Universal Animation Library 1+2, KayKit, ambientCG 2K, HDRI Poly Haven (`kloofendal_48d_partly_cloudy_puresky` siang, `kloppenheim_02` malam), Mixamo opsional; model Sketchfab CC-BY dengan kredit di deskripsi. Arka tetap model kita sendiri (`MASCOT.md`).
+- W10 "R6 saja" vs W13 Blocky R15: tokoh pendukung kita tetap proporsi R6 (§2).
 
 ## 1. Format cerita (hook & struktur)
 

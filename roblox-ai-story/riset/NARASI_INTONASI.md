@@ -132,3 +132,43 @@ banyak suku kata), jadi ukur **suku kata per detik**, bukan kata per menit: targ
 dengan Inggris ≈ 5,5–6,5 suku kata/dtk saat bicara. Naskah Pedang Terkutuk (±175 kata dalam
 52 dtk ≈ 200 kata/menit) masih di bawah target bila dihitung dengan suku kata; padatkan
 kalimat dan hilangkan jeda yang tidak berfungsi.
+
+## 8. Format G (Gneef) dan gerbang suara W11 (batch 10, 23 Des 2026)
+
+Sumber: `continuous/2026-12-23-batch10-gneef-48-format-g-v2.md`, `continuous/audit-2026-12-22/analisis-naskah-48-gneef.md` (C34), `continuous/audit-2026-12-22/cara-produksi-web.md` (W11, W13, W14, W16).
+
+### 8.1 Angka naskah Gneef (C34, 48 transkrip, dihitung mesin)
+| Ukuran | min / median / maks | Catatan |
+|---|---|---|
+| Kata per menit | **234 / 268 / 293** | 34/48 di 260–290, 10/48 di bawah 260, 0/48 di bawah 230. wpm tidak membedakan video atas dan bawah (ρ ≈ 0) |
+| Kata per video | 636 / 727 / 793 | durasi 135 / 161 / 177 dtk |
+| Rata-rata kata per kalimat | 6,2 / **8,6** / 11,6 | dari tanda baca otomatis YouTube, jadi perkiraan; cocok dengan §5 (5–12 kata) |
+| Kalimat 1–3 kata | 3% / 13,5% / 29,5% | kata bunyi ("Click.", "Splash.") sebagai kalimat sendiri ±72 kali di 26 video |
+| Kalimat tanya | 0 / 1 / 6 | |
+| "you" per 100 kata | 2,9 di 25% awal, 0,6 sesudahnya | "you" umum untuk menjelaskan hukum, lalu cerita "I" (7,2 per 100 kata) |
+
+- Hanya teks yang dianalisis. Nada (F0), jeda, dan suara Gneef **belum diukur**. Angka "narator channel jenis Gneef ~230 Hz, ~250 wpm" di STYLE_GUIDE §12.2 adalah perkiraan batch 5; untuk tempo, pakai median transkrip 268 wpm.
+- Untuk Format G pakai satu pita **255–290 wpm** (PLAYBOOK §15.7). Video kepanjangan: potong cerita, jangan pelankan suara.
+
+### 8.2 Gerbang suara W11 (skill rblx-animates; diukur pada 4 Short 16–34 jt yang disamarkan, belum kita ukur sendiri)
+| Ukuran | Target W11 | Bandingkan dengan aturan kita |
+|---|---|---|
+| Tempo | 4,05–4,65 kata/dtk (243–279 wpm) | cocok dengan Format G 255–290 dan §1 (median 270) |
+| Jeda setelah titik | ±0,18 dtk (0,13–0,24) | **Konflik** dengan §1/§2 "jeda akhir kalimat 0,45–0,6 dtk" (diukur di V21–V33) |
+| Akhir kalimat berjeda > 0,3 dtk | ≤ 10% | |
+| Jeda 0,3–0,6 dtk | ≤ 3,5 per menit | |
+| Rentang nada | **≥ 12 semitone** ("Adam" polos hanya 8–10 = terdengar robot) | cocok dengan §1 (10–14 semitone); target bawah sekarang 12 |
+| Kata pertama | mulai ≤ 0,06 dtk | tanpa hening di awal file |
+
+- Keputusan konflik jeda: **default tetap §1 (0,45–0,6 dtk)** sampai jeda Short Gneef diukur langsung dari audionya. Untuk Format G boleh uji A/B versi jeda pendek W11 (0,13–0,24 dtk); ukur keduanya dengan `riset/cmp/metrics.py` dan bandingkan retensi.
+- **Jangan percepat take lebih dari 1,35×** (W11: take dipercepat 1,6–1,9× terukur 9,3 semitone dan terdengar robot). Kalau masih lambat, buat ulang take dengan kecepatan TTS lebih tinggi. Jangan mempercepat dua kali (di TTS lalu di editor) (W16). W13 memakai 1,35–1,4×; batas W11 yang menang karena terukur. Default kita (`atempo 1,07`, QUALITY_SETTINGS) jauh di bawah batas ini.
+
+### 8.3 Resep suara W11 (rujukan, bukan default)
+Aturan pemilik tetap berlaku: tanyakan sumber suara dulu (§6), dan suara kita harus milik sendiri, bukan suara stok apa adanya (PLAYBOOK §12.1).
+- Narator "In this town" W11: ElevenLabs premade "Adam – Dominant, Firm" `pNInz6obpgDQGcFmaJgB` + efek "alien":
+  `asetrate=44100*1.1892,aresample=44100,atempo=0.8409,vibrato=f=5.5:d=0.08` (= +3 semitone, tempo tetap, getar halus). "Adam" dipakai banyak kanal (W14, W16), jadi jangan dipakai polos.
+- Rute `v3`: `eleven_v3`, stability 0.0, similarity 0.75, style 0.35, speaker boost; satu request per paragraf; jeda dalam dipotong ke 0,12 dtk; target 4,75 kata/dtk (faktor 0,80–1,35); loudnorm −14 LUFS.
+- Rute `v2`: `eleven_multilingual_v2`, stability 0.30, style 0.45, speed 1.2.
+- Rute `sts`: pemilik membaca naskah dengan energi ke HP, lalu Speech-to-Speech ke suara pilihan. Timing dan melodi asli manusia; W11 menilainya paling orisinal. Paling cocok dengan PLAYBOOK §12.1 ("suara narator sendiri").
+- Arahan baca W11 (dari penilaian Gemini atas satu kreator, bukti lemah): ekspresif di setup, datar di baris absurd; tekan kata benda/angka ("FIFTY firefighters"); setup naik, payoff turun datar; koma napas sebelum angka/twist; aturan/taruhan sedikit lebih lambat, aksi cepat; baris pertama paling berenergi. Tag `[excited] [deadpan] [whispers] [shouting] [sad]`.
+- W14: tempo 3 video asli "In this town" 226, 240, 263 wpm (video tidak disebut); preset 1,3× ≈ 264 wpm.

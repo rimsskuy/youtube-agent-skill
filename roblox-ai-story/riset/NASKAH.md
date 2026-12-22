@@ -9,6 +9,8 @@ jangan disalin ke video kita.
 1. **Aturan + pengecualian dalam satu napas** (paling sering):
    "In this world, whenever you die, whatever killed you is what you become. And I'm the
    only kid in town who hasn't died yet." (V23, 3,1 dtk)
+   Pengecualian: Format G (PLAYBOOK §15.7) tidak memakai pola ini di hook. Gneef menaruh narator di 2 kalimat
+   pertama hanya di 4/48; hook-nya hukum + "You see," + akibat (median 7 dtk), lalu "kecuali aku" di ±14% durasi.
 2. **Kemampuan pribadi + jangkar umur**: "Ever since Noah was eight, he could see
    everyone's real shadow." (V21, 44 jt; juga @cannonanimates 21 jt "Ever since Asher was a
    kid, he could phase through anything.")
@@ -82,6 +84,8 @@ contoh.
 
 - Kalimat penanda: "Then one morning", "until one day", "Then on Thursday", "Then, in a storm".
 - Posisi titik balik di 40 video: 17–60% durasi, paling sering 35–47%.
+- Format G (48 Short Gneef, batch 10, coding manual): pemicu 27% (Q1–Q3 20–32), ungkapan pertama 40% (32–45),
+  twist utama 61% (53–68), pembalikan terakhir 86% (81–91).
 - Hari demi hari sebagai mesin eskalasi: Senin–Jumat (V31, TT5), "The next morning ... The
   morning after that ... by the end of the week" (TT3), pertumbuhan makhluk per hari (V30).
 - Jam/tenggat: hitung mundur 23:59:59 dan 7:59 (V27), pindah hari Sabtu (V26), lonceng tengah
@@ -118,6 +122,9 @@ contoh.
 - **Dipotong**: di tengah kalimat ("And"), atau kata kunci yang tidak diucapkan ("she screamed
   one word.") → loop dan komentar.
 - Video ≤ 60 dtk biasanya berhenti tepat di kalimat twist tanpa CTA.
+- Format G (Gneef 2:15–2:58): **tanpa CTA** (0/48). Setelah pembalikan terakhir ada 1–3 kalimat akibat, lalu
+  kalimat terakhir 4–10 kata yang memakai ulang frasa tanam (44/48). Kelas penutup Gneef: ironi 16, hangat 15,
+  gelap 7, twist kalimat terakhir 6, komik 3, cliffhanger 1.
 
 ## 8. Kerangka per durasi (persen durasi)
 
@@ -132,6 +139,13 @@ Sisipkan audio tren atau chant khas bila relevan.
 bagian 2) · 25–35% luka tokoh + 2 tanaman · ~35–47% titik balik · 47–70% eskalasi hari demi
 hari + bukti bahaya pada orang lain · 70–85% klimaks memakai tanaman · 85–95% twist ·
 95–100% penutup bookend/CTA bertema.
+
+**Format G v2, 2:15–2:58 (Gneef, batch 10; lengkapnya PLAYBOOK §15.1)**: 0–2% hukum · 2–6% "You see," + akibat ·
+6–14% bukti dunia (3 adaptasi + 1 sifat keras untuk klimaks) · ≤ 14% narator masuk · ≤ 17% orang dipertaruhkan +
+rutinitas · 20–32% pemicu bertanda waktu · 32–45% ungkapan pertama (detail konkret yang salah) · 45–61% rencana ·
+**53–68% twist utama** · 61–86% klimaks memakai tanaman · **81–91% pembalikan terakhir** · 86–100% resolusi +
+kalimat callback, tanpa CTA. Beda dengan kerangka 130–175 dtk di atas: twist besar ada di tengah, klimaks
+datang sesudahnya, dan "twist 85–95%" di kerangka atas setara dengan pembalikan terakhir di sini.
 
 ## 9. Gaya kalimat
 

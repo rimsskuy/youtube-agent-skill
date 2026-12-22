@@ -200,11 +200,14 @@ Mayoritas jutaan view tetap 120–177 dtk. Mulai seri baru dengan format cerita;
   (understatement), bukan heboh. Contoh: Dragon Rarity 177 wpm 8 jeda; Monster 209 wpm 11 jeda; Number 183 wpm.
 - Meme "In this town" komedi pendek (15–30 dtk): suara muda, datar, energi rendah, satu ketukan hening setelah
   tiap baris (panduan tren Clippie).
+- **Format G (§15, batch 10):** satu pita 255–290 wpm (Gneef 234–293, median 268); gaya yang sama melintasi pita cepat
+  dan cerita-dialog, jadi untuk Format G tidak perlu memilih salah satunya.
 
 ### 8.4 Hook dan detik pertama
 1. Kalimat pertama = aturan dunia, selesai ≤ 3,5 dtk. Pembuka boleh "In this world", "In my world",
    "In this city", "In this town", "On this team" (semua jutaan).
 2. **Pengecualian MC dalam 1–2 kalimat berikutnya**, total hook ≤ 4,3 dtk ("I walked out, and the fire didn't.").
+   Format G (§15.7): hook = hukum + "You see," + akibat ≤ 10 dtk; pengecualian MC datang di beat 4 (≤ 14% durasi).
 3. **Atau aturan dibuka sepotong-sepotong** dengan taruhan naik tiap kalimat ("the monster dances first. Then it
    points at something. If it doesn't like your dance, it eats you. First.").
 4. **Implikasi gelap di akhir aturan** ("if your phone never rings, everyone knows what it means. You didn't live
@@ -254,7 +257,8 @@ Mayoritas jutaan view tetap 120–177 dtk. Mulai seri baru dengan format cerita;
 
 ### 8.7 Titik balik, twist, dan tokoh
 1. Titik balik di **31–37%** (Fire World 34%, Streets Move 34%, Fear Monster 31%, School Bell 37%); twist di 55–60%
-   atau kalimat terakhir.
+   atau kalimat terakhir. Format G (§15, 48 Short Gneef, coding manual): pemicu 20–32%, twist utama **53–68% (median 61%)**,
+   lalu pembalikan terakhir **81–91% (median 86%)**.
 2. **Orang terdekat sebagai pelaku/rahasia** adalah twist horor/misteri paling sering di jutaan view: ibu yang
    menempel poster ("She didn't even look surprised."), orang tua yang ternyata monster ("Sweetheart, you weren't
    supposed to see this."), kakak yang memakai satu-satunya teleponnya ("It was never my voice, it was hers."),
@@ -286,7 +290,8 @@ Mayoritas jutaan view tetap 120–177 dtk. Mulai seri baru dengan format cerita;
    yang belum dibayar disimpan untuk Part 2 (flare merah).
 6. **CTA bertema** (pertanyaan memakai istilah dunia: "What rarity would your dragon be? Tell me in the comments.";
    pilihan dua: "Would you run away with a spirit like Mara or let them lock her away?"; ancaman lucu: "Like and
-   subscribe, or it stops smiling."). Video < 60 dtk biasanya tanpa CTA.
+   subscribe, or it stops smiling."). Video < 60 dtk biasanya tanpa CTA. **Format G tanpa CTA** (Gneef 0/48; W11 melarang
+   CTA di format In-this-town); CTA bertema tetap opsi untuk format lain, seri bersambung, dan Part 1.
 6b. **Judul Part 1 berupa pertanyaan moral** ("would you pull the plug? (part 1)", 1,8 jt) dan cerita berhenti tepat sebelum MC memilih.
 6c. **Pengungkapan lewat benda yang dihitung** ("There wasn't one present. There were 40… 'Happy 13th birthday, Zane'") dan pesan untuk diri
    sendiri yang terpotong di tengah kata sebagai bukti siklus.
@@ -367,12 +372,13 @@ Sumber: R6Rants "The Granter 🧞" 16,06 jt, "Level Up📈" 15,39 jt, "In This T
 ### 10.1 Gaya tempo ketiga: cerita-dialog 235–260 wpm
 - Empat hit bernarasi batch ini: 245, 238, 253, 248 wpm; mr miro menyebut "~260 wpm, suara lambat membunuh Short".
 - Pakai untuk cerita 100–150 dtk dengan banyak dialog: kalimat 3–8 kata, kutipan pendek di tengah narasi ("Prove it, I said."), orang pertama, lelucon tiap beberapa detik, hampir tanpa jeda panjang kecuali satu ketukan setelah refrein.
-- Daftar gaya sekarang: punchline 175–210 · **cerita-dialog 235–260** · cepat 270–295. Tetap satu gaya per video.
+- Daftar gaya sekarang: punchline 175–210 · **cerita-dialog 235–260** · cepat 270–295. Tetap satu gaya per video. (Daftar lengkap terbaru: §13.2; Format G memakai satu pita 255–290, §15.7.)
 - Video kepanjangan? Potong cerita, jangan pelankan suara. Video terlalu pendek? Tambah cerita (percobaan, tanam), jangan pelankan suara (tiruan yang gagal = terlalu pendek, kurang kata, tanpa payoff).
 
 ### 10.2 Orang yang dipertaruhkan (wajib)
 - MC selalu mempertaruhkan sesuatu **demi orang lain** yang disebut namanya: ibu (Granter), Nova (Level Up), sahabat Milo (Mice), ayah (contoh RandomAI). Menurut mr miro, channel terbaik punya unsur ini di sebagian besar hit terbesarnya dan tidak ada di flop terlemahnya.
 - Tulis di kalimat 2–4: siapa orangnya + apa yang bisa hilang + tenggat (5 hari, satu malam badai, amplop emas Senin).
+- Format G (§15): orang dipertaruhkan tetap wajib (Gneef 46/48), tetapi cukup disebut ≤ 17% durasi (median kalimat ke-12; hanya 3/48 di kalimat 1–4).
 
 ### 10.3 Celah di baris pertama dan twist paradoks
 - Boleh mengucapkan **syarat menang di kalimat pertama** lalu mengunci dengan "It's never happened." (Granter). Penonton menonton untuk melihat caranya.
@@ -382,10 +388,12 @@ Sumber: R6Rants "The Granter 🧞" 16,06 jt, "Level Up📈" 15,39 jt, "In This T
 ### 10.4 Posisi twist
 - Twist utama di **60–80% durasi** (Granter 69%, Level Up 72–81%, Mice 60%; mr miro "~70%"). Opsional twist kedua (komedi atau balasan) di **85–95%** (Level Up 92% lunch lady 9.000; Mice 84% "a mouse that big can't whisper").
 - Ini memperluas §8.7 (55–60% atau kalimat terakhir): untuk format cerita 100–150 dtk pakai 60–80%; untuk micro tetap boleh di kalimat terakhir.
+- Format G 2:15–2:58 (§15): twist utama 53–68% (median 61%; 16/48 Gneef bahkan < 55%, termasuk Sorry 34%) + pembalikan terakhir 81–91% (median 86%, ada di 40/48). Posisi ini coding manual satu pembaca.
 
 ### 10.5 Refrein dan catchphrase
 - **Refrein satu kata/frasa** diulang tiap kali aturan memakan korban atau percobaan gagal: "Then it ate him." (3×), "Still level one.", "Frozen.", "Shrunk.". Versi terkuat **berubah makna dari lucu ke sedih** ("Shrunk." untuk kebohongan konyol → "1 in." untuk setiap kebohongan pengorbanan ayah).
 - **Catchphrase antagonis 2–3×** di titik berbeda ("Almost. Almost. Almost." monster mengetuk jendela). R6Rants memakai frasa yang sama di dua hit berbeda → merek suara channel. Untuk kita: "Noted." milik Arka dipakai 1–2× per video di titik yang sama (setelah aturan dijelaskan, dan setelah twist).
+- Format G (§15.7): Gneef jarang memakai refrein lucu→sedih; yang dipakai adalah frasa tanam 4–7 kata diulang 2× berjarak ≥ 30 dtk (40/48) + callback di kalimat terakhir (44/48), dan motif bunyi. Refrein ×3 tetap opsi.
 
 ### 10.6 Percobaan gagal bertumpuk + meme
 - 3–6 percobaan, **satu kalimat setup + satu kalimat patah** per percobaan ("I wish you were a frog. Somebody tried that in 1980. It turned into a frog. Then it ate him.").
@@ -456,7 +464,7 @@ Sumber: `riset/continuous/2026-12-22-batch6-saturasi-blender-shotdirector.md` (C
 ### 12.4 Naskah dulu, uji taruhan
 - Naskah ±120 kata untuk 45–60 dtk, aturan di kalimat 1, naik ke masalah, twist di akhir. Naskah disetujui (minta hook lebih kuat/twist lebih gelap sampai bagus) sebelum suara dan visual. "Animasi tidak menentukan viral, naskah yang menentukan."
 - Uji satu kalimat: penonton pertama harus bisa menyebut apa yang dipertaruhkan dalam satu kalimat; kalau tidak, tulis ulang.
-- Pola andalan: tokoh yang terlihat pecundang punya kelemahan lucu yang ditanam di awal (naga kecil yang hanya bisa bersin salju), lalu kelemahan itu menyelamatkan semua orang di klimaks.
+- Pola andalan: tokoh yang terlihat pecundang punya kelemahan lucu yang ditanam di awal (naga kecil yang hanya bisa bersin salju), lalu kelemahan itu menyelamatkan semua orang di klimaks. Ini pola, bukan syarat: di Format G 16/48 berakhir buruk untuk narator tanpa views turun (§15.7).
 
 ### 12.5 Upload dan musik
 - Satu video bagus per hari lebih baik daripada 10 salinan. Jangan unggah beruntun; kalau lebih dari satu sehari, beri jarak ≥3 jam (kasus C23: video yang diunggah terlalu cepat hanya dapat 4 views).
@@ -483,16 +491,18 @@ Sumber: `riset/continuous/2026-12-22-batch7-sensblox-template.md` (C28–C32, CH
 - "Copy the structure, never the story": dunia, larangan, kelemahan, dan benda harus milik kita (§12.2 cek ide tetap wajib).
 - Aturan dunia harus visual dan punya kelemahan bawaan; kekuatan "tak berguna" harus jadi satu-satunya yang bekerja saat bencana.
 - Firasat di ketukan 5 wajib terjawab oleh twist (bukan hiasan).
+- Penanda ketukan 4–5 ("only one rule", "weird part") dan akhir hangat ketukan 10 milik Format F. Jangan dicampur ke Format G (§15.7: "only one rule" sebagai kalimat 2 hanya 3/48 Gneef, "weird part" 0/48).
 - Variasi loop: ganti ketukan 6–7 dengan 4–6 petunjuk bertumpuk tentang identitas MC (tudung, tak pernah kedinginan, telinga gatal, kalung dari ibu) → twist identitas.
 
-### 13.2 Tempo keempat: cerita-dunia epik 185–210 wpm
+### 13.2 Tempo keempat: cerita-dunia epik (Format F, SensBlox) 185–210 wpm
 - Tiga hit: 193, 188, 210 wpm; 397–438 kata; 1:59–2:16; rata-rata 6–8 kata per kalimat.
-- Daftar gaya sekarang: punchline 175–210 · **cerita-dunia epik 185–210 (±420 kata/2 menit)** · cerita-dialog 235–260 · cepat 270–295. Tetap satu gaya per video.
+- Daftar gaya sekarang: punchline 175–210 · **cerita-dunia epik Format F 185–210 (±420 kata/2 menit)** · cerita-dialog 235–260 · cepat 270–295 · **Format G 255–290 (Gneef 234–293, median 268; ±727 kata/2:41, §15)**. Tetap satu gaya per video. Gneef juga cerita-dunia tetapi jauh lebih cepat; sebut "Format F" atau "Format G", jangan hanya "cerita-dunia".
 - Pakai untuk Format F dengan aksi besar dan momen haru; jeda hanya di 1–2 ketukan yang direncanakan (setelah "Mom." / setelah twist).
 
 ### 13.3 Judul, identitas, seri
 - Judul YouTube/TikTok: 3–6 kata frasa aturan/peristiwa dunia + tepat 1 emoji ("The Ocean Pulls Back 🌊", "Don't Cross The Blue Line 🌊"). Jangan judul kapital drama ("MY SISTER HIT ME…") — di channel yang sama 10–100× lebih rendah. Bentuk "The <Noun> <emoji>" (§10) tetap boleh.
-- Narator = Arka, menyebut nama sendiri di ketukan 6 setiap video ("My name is Arka."); MC yang sama di semua video (seri), dunia boleh berganti. Rencanakan beberapa video di dunia yang sama.
+- Narator = Arka, menyebut nama sendiri di ketukan 6 setiap video Format F ("My name is Arka."); MC yang sama di semua video (seri), dunia boleh berganti. Rencanakan beberapa video di dunia yang sama.
+- Format G: nama opsional (Gneef 0/48 menyebut nama narator); kalau dipakai, satu kalimat di beat 4 (§15.7). Keputusan merek tetap milik pemilik kanal.
 - Rehook tiap ±10 dtk (pertanyaan, SFX, ganti tempat, atau kalimat penanda baru).
 
 ## 14. Tren premis Des 2026 dan bentuk hook (riset batch 8, 22 Des 2026, wajib)
@@ -517,45 +527,99 @@ Sumber: `riset/continuous/2026-12-22-batch8-virlo-tren.md` (VL1–VL2 data Virlo
 - Episode bersambung ditutup dilema terbuka sebagai pertanyaan ke penonton ("Selamatkan Lily atau tetap aman?") untuk memancing komentar dan episode berikutnya.
 - Taruhan keluarga (mencari ibu/ayah, pengkhianatan oleh orang yang paling dipercaya) muncul di ringkasan kompilasi C33 (sumber dihapus, tidak terverifikasi) dan di transkrip Gneef (Old Souls, Sorry); pakai bersama §12.3 Emosi.
 - Twist di 60–77% durasi untuk Short (sejalan dengan 60–75% batch 4). Cerita 2–7 menit hanya untuk kompilasi.
+- Format G (§15): twist utama 53–68% (median 61%) + pembalikan terakhir 81–91% (median 86%).
 
 ### 14.4 Versi Indonesia
 - Situasi lokal yang akrab (arisan, mudik, RT, pernikahan) dan audio lokal membuat konten terasa akrab, seperti Roblox edit India (W4; artikel itu menyebut yang membuat orang berhenti scroll adalah usaha manusia di balik lelucon). Tetap memakai suara dan gaya Arka sendiri.
 
-## 15. Format G: Short panjang judul pendek, dan dunia satu unsur (riset batch 9, 22 Des 2026, wajib)
+## 15. Format G v2: Short panjang judul pendek, dan dunia satu unsur (riset batch 9 + batch 10, 22–23 Des 2026, wajib)
 
-Bukti: Gneef 48 Short (4–21 Des 2026) median 4,31 jt, terendah 679 rb, 9 ≥ 10 jt, semua 2:15–2:58; Rilo naik dari median 107 rb (judul "In This Town, …") ke median 2,22 jt (4 judul "<Benda> World", 2:42–2:49). Detail: `riset/continuous/2026-12-22-batch9-gneef-rilo-format-g.md`.
+Bukti: Gneef 48 Short (4–21 Des 2026) median 4,31 jt, terendah 679 rb, 9 ≥ 10 jt, semua 2:15–2:58; **semua 48 transkrip dibaca dan dihitung** (batch 10); Rilo naik dari median 107 rb (judul "In This Town, …") ke median 2,22 jt (4 judul "<Benda> World", 2:42–2:49). Detail: `riset/continuous/2026-12-22-batch9-gneef-rilo-format-g.md`, `riset/continuous/2026-12-23-batch10-gneef-48-format-g-v2.md`, analisis lengkap `riset/continuous/audit-2026-12-22/analisis-naskah-48-gneef.md` (§9 resep, §10 konflik).
+Catatan kekuatan bukti: angka kata/wpm/kalimat dihitung mesin dari 48 transkrip; posisi beat, jenis twist, dan kelas penutup adalah coding manual satu pembaca (konsisten, tetapi tafsiran). Yang ditiru hanya fungsi tiap beat dan angkanya; premis, nama, benda kunci, judul, dan kalimat Gneef dilarang (§12.2).
 
-### 15.1 Format G (2:15–2:58, ±650–790 kata, ±260–290 wpm)
-- Angka dari transkrip 9 Short Gneef teratas (audit 22 Des): 654–785 kata, median 744, median 269 wpm. Buka dengan "In this world, …" lalu "You see," dalam 10 dtk pertama (9 dari 9); ungkapan pertama di 26–45% durasi.
-- Pakai kerangka 7 ketukan "In this world": hukum → "You see," cara kerjanya → dunia/rutinitas → orang yang dipertaruhkan → hukum dilanggar → eskalasi (2–3 tingkat) → twist pada cara kerja hukum atau dilema terbuka.
-- Durasi di bawah 3:00 (batas Short YouTube). Panjang bukan pengungkit: video 2:15 dan 2:58 sama-sama bisa 20 jt; yang menentukan premis. Jangan memanjangkan cerita tanpa ketukan baru.
+### 15.1 Format G v2 (2:15–2:58, 650–790 kata, 255–290 wpm)
+- Angka 48 transkrip Gneef (min / median / maks): durasi 135 / 161 / 177 dtk; kata 636 / 727 / 793 (46/48 di 650–790); wpm 234 / 268 / 293 (34/48 di 260–290); rata-rata 8,6 kata per kalimat. Batch 9 (9 teratas: 654–785 kata, median 269 wpm) tetap cocok.
+- Buka dengan "In this world, …" (40/48; town/house/city juga dipakai) lalu **"You see,"** pada 1,5–6 dtk (**47/48**; angka lama "9 dari 9" benar untuk 9 teratas saja).
+- Durasi di bawah 3:00 (batas Short YouTube). Panjang bukan pengungkit: video 2:15 (Tangled 21,3 jt) dan 2:58 (Game Over 10,0 jt) sama-sama ≥ 10 jt; yang menentukan premis. Jangan memanjangkan cerita tanpa beat baru, dan jangan pelankan suara untuk mengisi durasi.
 - Cerita rentang hidup boleh (lahir → dewasa), contoh pola "Old Souls" (19 jt): bayi lahir dengan tanda, kejutan di usia 18. Jangan meniru premis/judulnya (peniru 1–2 rb views).
-- Versi pendek tetap tersedia: Format E/F dan "In this town" 60–100 dtk (180–280 kata). Pilih G hanya kalau premis punya cukup eskalasi untuk 2+ menit.
+- Versi pendek tetap tersedia: Format E/F dan "In this town" 60–100 dtk (180–280 kata). Pilih G hanya kalau premis punya cukup bahan untuk 12 beat.
+- Kerangka 7 ketukan versi batch 9 (hukum → "You see," → dunia → taruhan → hukum dilanggar → eskalasi → twist pada cara kerja hukum/dilema) **diganti** oleh 12 beat di bawah. Alasan: twist "pada cara kerja hukum" hanya 10/48 dan akhir dilema terbuka hanya 1/48; 7 ketukan tidak memuat posisi narator, pemicu bertanda waktu, ungkapan pertama, klimaks dari tanaman, pembalikan terakhir, dan kalimat callback.
+
+**12 beat** (acuan 160 dtk ≈ 725 kata pada ~270 wpm; % = posisi median di 48 video, rentang = Q1–Q3 atau target resep). Beat 7, 9, dan 11 adalah momen; katanya masuk beat di sekitarnya.
+
+| # | Beat | % / dtk | Kata | Kalimat | Isi wajib |
+|---|---|---|---|---|---|
+| 1 | Hukum | 0–2% / 0–3 | 8–16 | 1 | "In this world/town/house/city, <hukum>." Satu bentuk: syarat maut, larangan, kategori lahir, syarat → akibat, struktur dunia, atau batas hitungan. Satu unsur dunia (§15.3). |
+| 2 | "You see," | 2–6% / 1,5–6 | 25–45 | 2–4 | Cara kerja + **akibat** (≤ 10 dtk, idealnya ≤ 3). "you" umum. |
+| 3 | Bukti dunia | 6–14% / 6–22 | 60–90 | 5–9 | 3 adaptasi sosial yang bisa digambar + **1 sifat fisik keras yang nanti menyelesaikan klimaks** + opsional 1 benda/legenda langka ("only works once") + satu lelucon deadpan. |
+| 4 | Narator masuk | ≤ 14% / ≤ 22 | 15–35 | 2–3 | "I/my" + posisinya di sistem (terendah, satu-satunya tanpa X, kelemahan yang nanti berguna). Di sinilah pola "kecuali aku" Format G. Nama Arka opsional (§15.7). |
+| 5 | Orang dipertaruhkan + rutinitas | ≤ 17% / ≤ 27 | 50–80 | 5–8 | "My best friend <Nama 1–2 suku kata>" atau ayah/ibu/kakak; satu **rutinitas berdua** yang konkret (callback akhir); satu janji atau kalimat khas tokoh. |
+| 6 | Pemicu | 27% (20–32) / 32–51 | 80–110 | 8–12 | "Then one <hari/malam>…", "Until one…", jangkar waktu ("Last week", "This year"), atau tenggat ulang tahun. Bahaya ditunjukkan pada orang lain dulu. |
+| 7 | Ungkapan pertama | 40% (32–45) / 51–72 | — | — | **Detail konkret yang salah** + "Wait," / "That's when …". Narator mulai menyelidiki. |
+| 8 | Rencana/penyelidikan | 45–61% / 72–98 | 130–170 | 14–18 | Rencana dengan sekutu, satu janji ("I promise."), bukti kedua. Re-hook tiap 10–15 dtk (pertanyaan baru, bunyi, ganti tempat). |
+| 9 | Twist utama | **61% (53–68)** / 85–109 | — | — | Pilih satu: pengkhianatan orang dipercaya + "I'm sorry" (30/48), hukum dipalsukan penguasa (16), identitas (11), narator penyebab (10), hukum ditafsir ulang (10). Ucapkan dalam ≤ 2 kalimat pendek. |
+| 10 | Klimaks | 61–86% / 98–138 | 150–180 | 16–22 | "Okay, think." → narator memakai **sifat/benda dari beat 3** atau membalik hukum ke penjahat (26/48). 1–3 kata bunyi sebagai kalimat sendiri. |
+| 11 | Pembalikan terakhir | **86% (81–91)** / 130–146 | — | — | Harga yang dibayar, balasan penjahat, atau info baru (40/48 punya). |
+| 12 | Resolusi + kalimat akhir | 86–100% / 138–160 | 60–100 | 6–10 | 1–3 kalimat akibat, lalu **kalimat terakhir 4–10 kata yang memakai ulang frasa beat 1/3/5** (44/48). Bentuk yang terbukti: "<Dia> spent … Now …", "Sorry, <Nama>. <kalimat si pengkhianat>.", "Two years ago … This time …". Tanpa CTA. |
+
+**Daftar cek terukur Format G v2** (semua harus lulus sebelum rekam suara):
+- [ ] Kata 650–790; durasi 145–176 dtk; tempo 255–290 wpm (Gneef 234–293, median 268).
+- [ ] Kalimat 1 selesai ≤ 3,5 dtk (44/48); "You see," pada 1,5–6 dtk (47/48); akibat hukum ≤ 10 dtk (29/48, median 7 dtk).
+- [ ] "you" umum hanya di 25% awal (~3 per 100 kata), lalu "I" (~7 per 100 kata).
+- [ ] Kalimat "aku" pertama ≤ 14%; orang dipertaruhkan ≤ 17% (lebih cepat lebih baik: sinyal korelasi terkuat, ρ −0,34 / −0,40, tetapi n = 37 dan bisa kebetulan).
+- [ ] Pemicu 20–32% dengan penanda waktu; ungkapan pertama 32–45%; twist utama 53–68%; pembalikan terakhir 81–91%.
+- [ ] 2–5 tanaman; minimal 1 frasa 4–7 kata diucapkan dua kali berjarak ≥ 30 dtk (40/48); solusi klimaks berasal dari tanaman.
+- [ ] Rata-rata 7–10 kata per kalimat; 10–20% kalimat ≤ 3 kata; 0–3 kalimat tanya; 1–4 kata bunyi sebagai kalimat sendiri; 3–8 kata kerja ujaran (said, whispered…).
+- [ ] Nama tokoh 1–2 suku kata; maksimal 3 tokoh bernama selain keluarga.
+- [ ] Kalimat terakhir 4–10 kata (Gneef median 7) yang memakai ulang frasa tanam.
+- [ ] Judul 1–3 kata + 1 emoji (§15.2).
+- [ ] Kekerasan di luar layar lewat bunyi ("Gulp.", "The jaws slammed shut."), sesuai §8.11.
+- [ ] Musik dan suara tidak bisa diklaim (§15.6).
+
+Contoh kerangka original ("Bells 🔔", "Full Moon 🌕") ada di `analisis-naskah-48-gneef.md` §9.3.
 
 ### 15.2 Judul
-- Judul YouTube 1–3 kata + 1 emoji, kata benda/konsep ("Sorry ⚡️", "Old Souls 🪐", "Desert World 🏜️"). Tidak perlu "In This Town" di judul; kalimat aturan cukup di detik pertama narasi. Ini melengkapi §13.3 (3–6 kata + 1 emoji): untuk Format G pakai 1–3 kata.
+- Judul YouTube 1–3 kata + 1 emoji, kata benda/konsep ("Sorry ⚡️", "Old Souls 🪐", "Desert World 🏜️"). Gneef 47/48 memakai 1–3 kata (pengecualian 5 kata "The Girl In The Tower", 10,3 jt); semua tepat 1 emoji. Tidak perlu "In This Town" di judul; kalimat aturan cukup di detik pertama narasi. Ini melengkapi §13.3 (3–6 kata + 1 emoji): untuk Format G pakai 1–3 kata.
+- Pilih kata inti hukum; sebisa mungkin kata itu juga menjadi kata kunci twist atau penutup (judul seperti itu median 11,93 jt vs 3,81–4,68 jt untuk kelas lain, tetapi n = 8 dan coding dilakukan setelah tahu views, jadi hanya penentu pilihan, bukan aturan).
 - Seri dunia: "<Benda> World" (Desert, Jungle, Bone, Potion) membentuk seri yang mudah dikenali; tiap episode dunia baru.
-- Judul misteri "The <BENDA>…" di kanal kecil lemah (median 62 rb); hindari sebagai judul utama.
+- Judul "The <BENDA>…": **bergantung kanal**. Di kanal kecil Rilo lemah (median 62 rb, judul misteri panjang); di Gneef judul "The X" pendek median 4,27 jt vs 4,68 jt lainnya, praktis sama. Untuk kita: boleh dalam bentuk "The X" 1–3 kata; hindari judul misteri panjang "The <BENDA> You …".
 
 ### 15.3 Dunia satu unsur (premis visual)
-- Seluruh dunia dibangun di sekitar satu unsur: gurun → makhluk raksasa yang jadi rumah/kendaraan; hutan → bayi dibesarkan hewan; tulang; ramuan.
-- Tampilkan skala: makhluk 5–20× tinggi tokoh, minimal 1 shot tokoh menunggangi makhluk menuju cakrawala saat senja.
+- Seluruh dunia dibangun di sekitar satu unsur: gurun → makhluk raksasa yang jadi rumah/kendaraan; hutan → bayi dibesarkan hewan; tulang; ramuan. Gneef 48/48 juga dibangun di sekitar satu unsur (kertas, tanah liat, kelereng, catur, lilin…).
+- Tampilkan skala: makhluk 5–20× tinggi tokoh, minimal 1 shot tokoh menunggangi makhluk menuju cakrawala saat senja (gaya Rilo "World"; tidak wajib untuk dunia tanpa makhluk).
 - Untuk Arka: dunia satu unsur dengan nuansa lokal boleh (mis. "Dunia Gunung Api", "Dunia Sawah"), tetap satu unsur per episode.
 
 ### 15.4 Volume dan kompilasi
 - Kanal yang menang di Des 2026 mengunggah 1–3 Short per hari; rata-rata naik karena volume, bukan satu video. Target realistis kita: 1 per hari setelah pipeline stabil (selaras §12.5: lebih dari satu sehari diberi jarak ≥3 jam).
 - Kompilasi panjang dari kanal kecil lemah (Rilo 11:30 → 30 rb, 11:51 → 1,8 rb). Tunda kompilasi sampai kanal punya beberapa Short ≥1 jt (selaras §10.12: setelah ±8 Short).
 
-### 15.5 Disiplin naskah (W5, W8)
+### 15.5 Disiplin naskah (W5, W8, batch 10)
 - Satu kalimat per shot; ganti properti, aksi, atau lokasi tiap 1–2 kalimat.
 - Tulis aksi yang terlihat, bukan perasaan.
 - Adegan sulit (cermin, perkelahian massal) diganti close-up reaksi + bunyi.
-- Potong tepat setelah twist, tanpa kalimat ringkasan (kecuali format yang memang memakai baris penutup aturan dengan makna baru, §10).
+- **Penutup Format G**: setelah twist utama cerita masih berjalan (Gneef 31 / 64,5 / 103 dtk), jadi jangan potong di twist utama. **Potong setelah pembalikan terakhir + maksimal 1–3 kalimat akibat + 1 kalimat callback** (resolusi Gneef 4 / 21,5 / 48 dtk; 44/48 ditutup callback). Aturan lama W5 "potong tepat setelah twist, tanpa kalimat ringkasan" tetap berlaku untuk format pendek (micro, E, "In this town" 60–100 dtk). Di semua format: tidak ada kalimat yang merangkum pelajaran cerita.
 - Tokoh kedua diberi label pembicara di naskah agar dapat suara berbeda.
+
+### 15.6 Musik dan hak cipta (W17, wajib untuk Short > 60 dtk)
+- YouTube: **Short lebih dari 1 menit dengan klaim hak cipta aktif apa pun diblokir di semua negara** (tidak diputar, tidak direkomendasikan, tidak dimonetisasi). Format G selalu > 1 menit, jadi file video hanya memuat musik/SFX bebas klaim (milik sendiri, YouTube Audio Library, atau lisensi yang jelas); tanpa klip meme bajakan, tanpa lagu populer (selaras §12.5).
+- Lagu Shorts Audio Library biasanya hanya bisa dipakai sampai 90 dtk di Short 3 menit (sebagian 60/30 dtk); jangan andalkan untuk seluruh durasi. Lagu tren ditambahkan di TikTok/Reels saat upload bila perlu.
+- W11 melarang trek CC BY-NC dan Kevin MacLeod untuk kanal yang dimonetisasi; ikuti.
+
+### 15.7 Bedanya dengan aturan format lain (jangan dicampur)
+Aturan di bawah ini **tetap berlaku untuk format asalnya**; di Format G diganti seperti ini:
+- **Hook (§8.4 butir 2, NASKAH §1.1):** Format G tidak memakai "aturan + kecuali aku" di hook (narator di 2 kalimat pertama hanya 4/48). Hook = hukum + "You see," + akibat ≤ 10 dtk; "kecuali aku" datang di beat 4.
+- **Orang dipertaruhkan (§10.2):** tetap wajib (46/48 punya), tetapi di Format G cukup ≤ 17% durasi (median kalimat ke-12), bukan kalimat 2–4.
+- **Posisi twist (§8.7 butir 1, §10.4, §14.3, NASKAH §5/§8):** Format G = twist utama 53–68% (median 61%) + pembalikan terakhir 81–91% (median 86%).
+- **Tempo (§8.3, §10.1, §13.2):** satu pita 255–290 wpm. Gneef melintasi pita "cepat" dan "cerita-dialog" dengan gaya yang sama (10/48 < 260, 20/48 ≥ 270); jangan memaksa memilih salah satunya. Format F (SensBlox) tetap 185–210.
+- **Penanda SensBlox (§13.1 ketukan 4–5):** "And there's only one rule." sebagai kalimat 2 hanya 3/48, "weird part" 0/48. Jangan dipakai di Format G.
+- **Nama narator (§13.3):** Gneef tidak pernah menyebut nama narator (0/48). Ini bukan bukti bahwa menyebut nama merugikan, hanya bahwa nama tidak diperlukan. Di Format G nama Arka opsional; kalau dipakai, satu kalimat di beat 4. Identitas Arka tetap dibawa wajah, "//", pinTap, dan "Noted." (§12.3).
+- **Refrein (§10.5):** di Format G yang representatif adalah frasa tanam diulang 2× berjarak ≥ 30 dtk + callback akhir (40/48), dan motif bunyi (±10 video). Refrein ×3 lucu→sedih dan catchphrase antagonis 2–3× tetap opsi, bukan syarat. "Noted." Arka 1× (setelah twist atau di resolusi) tetap boleh.
+- **Akhir (§12.4, §13.1 ketukan 10):** akhir hangat atau "kelemahan menyelamatkan semua orang" bukan syarat. 16/48 berakhir buruk untuk narator dan penutup ironi + gelap 23/48, termasuk hit terbesar (Tangled 21,3 jt, Spinning 18,5 jt). Batasnya tetap §8.11.
+- **CTA (§8.8 butir 6, NASKAH §7):** Format G tanpa CTA (Gneef 0/48; W11 juga melarang CTA di format In-this-town). CTA bertema tetap opsi untuk format pendek, seri bersambung, dan Part 1.
 
 ## Sumber dan keterbatasan
 
-Riset 19–22 Des 2026 (§8–§15): sumber per batch ada di `riset/continuous/` (C1–C35, CT1–CT12, CI1–CI3, CR1–CR13, T1–T2, W1–W9, VL1–VL2, CH1) dan transkripnya di `riset/continuous/transkrip/`. Status verifikasi tiap sumber, koreksi, dan apa yang tidak bisa diverifikasi: `riset/continuous/AUDIT-2026-12-22.md`.
+Riset 19–23 Des 2026 (§8–§15): sumber per batch ada di `riset/continuous/` (C1–C35, CT1–CT12, CI1–CI3, CR1–CR13, T1–T2, W1–W17, VL1–VL2, CH1) dan transkripnya di `riset/continuous/transkrip/`. Status verifikasi tiap sumber, koreksi, dan apa yang tidak bisa diverifikasi: `riset/continuous/AUDIT-2026-12-22.md`.
 
 
 Diukur langsung pada 6 Desember 2026 dari halaman TikTok (transkrip + deteksi potongan per 0,2–0,25 dtk) dan
