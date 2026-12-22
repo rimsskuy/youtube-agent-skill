@@ -520,6 +520,37 @@ Sumber: `riset/continuous/2026-12-22-batch8-virlo-tren.md` (V1–V2 data Virlo, 
 ### 14.4 Versi Indonesia
 - Situasi lokal yang akrab (arisan, mudik, RT, pernikahan) dan audio lokal membuat orang berhenti scroll, seperti Roblox edit India (W4). Tetap memakai suara dan gaya Arka sendiri.
 
+## 15. Format G: Short panjang judul pendek, dan dunia satu unsur (riset batch 9, 22 Des 2026, wajib)
+
+Bukti: Gneef 48 Short (4–21 Des 2026) median 4,31 jt, terendah 679 rb, 9 ≥ 10 jt, semua 2:15–2:58; Rilo naik dari median 107 rb (judul "In This Town, …") ke median 2,22 jt (4 judul "<Benda> World", 2:42–2:49). Detail: `riset/continuous/2026-12-22-batch9-gneef-rilo-format-g.md`.
+
+### 15.1 Format G (2:15–2:58, ±450–650 kata)
+- Pakai kerangka 7 ketukan "In this world": hukum → "You see," cara kerjanya → dunia/rutinitas → orang yang dipertaruhkan → hukum dilanggar → eskalasi (2–3 tingkat) → twist pada cara kerja hukum atau dilema terbuka.
+- Durasi di bawah 3:00 (batas Short YouTube). Panjang bukan pengungkit: video 2:15 dan 2:58 sama-sama bisa 20 jt; yang menentukan premis. Jangan memanjangkan cerita tanpa ketukan baru.
+- Cerita rentang hidup boleh (lahir → dewasa), contoh pola "Old Souls" (19 jt): bayi lahir dengan tanda, kejutan di usia 18. Jangan meniru premis/judulnya (peniru 1–2 rb views).
+- Versi pendek tetap tersedia: Format E/F dan "In this town" 60–100 dtk (180–280 kata). Pilih G hanya kalau premis punya cukup eskalasi untuk 2+ menit.
+
+### 15.2 Judul
+- Judul YouTube 1–3 kata + 1 emoji, kata benda/konsep ("Sorry ⚡️", "Old Souls 🪐", "Desert World 🏜️"). Tidak perlu "In This Town" di judul; kalimat aturan cukup di detik pertama narasi. Ini melengkapi §13.3 (3–6 kata + 1 emoji): untuk Format G pakai 1–3 kata.
+- Seri dunia: "<Benda> World" (Desert, Jungle, Bone, Potion) membentuk seri yang mudah dikenali; tiap episode dunia baru.
+- Judul misteri "The <BENDA>…" di kanal kecil lemah (median 62 rb); hindari sebagai judul utama.
+
+### 15.3 Dunia satu unsur (premis visual)
+- Seluruh dunia dibangun di sekitar satu unsur: gurun → makhluk raksasa yang jadi rumah/kendaraan; hutan → bayi dibesarkan hewan; tulang; ramuan.
+- Tampilkan skala: makhluk 5–20× tinggi tokoh, minimal 1 shot tokoh menunggangi makhluk menuju cakrawala saat senja.
+- Untuk Arka: dunia satu unsur dengan nuansa lokal boleh (mis. "Dunia Gunung Api", "Dunia Sawah"), tetap satu unsur per episode.
+
+### 15.4 Volume dan kompilasi
+- Kanal yang menang di Des 2026 mengunggah 1–3 Short per hari; rata-rata naik karena volume, bukan satu video. Target realistis kita: 1 per hari setelah pipeline stabil (selaras §12.5: lebih dari satu sehari diberi jarak ≥3 jam).
+- Kompilasi panjang dari kanal kecil lemah (Rilo 11:30 → 30 rb, 11:51 → 1,8 rb). Tunda kompilasi sampai kanal punya beberapa Short ≥1 jt (selaras §10.12: setelah ±8 Short).
+
+### 15.5 Disiplin naskah (W5, W8)
+- Satu kalimat per shot; ganti properti, aksi, atau lokasi tiap 1–2 kalimat.
+- Tulis aksi yang terlihat, bukan perasaan.
+- Adegan sulit (cermin, perkelahian massal) diganti close-up reaksi + bunyi.
+- Potong tepat setelah twist, tanpa kalimat ringkasan (kecuali format yang memang memakai baris penutup aturan dengan makna baru, §10).
+- Tokoh kedua diberi label pembicara di naskah agar dapat suara berbeda.
+
 ## Sumber dan keterbatasan
 
 Diukur langsung pada 6 Desember 2026 dari halaman TikTok (transkrip + deteksi potongan per 0,2–0,25 dtk) dan
