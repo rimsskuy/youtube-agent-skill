@@ -437,6 +437,89 @@ Sumber: `riset/continuous/2026-12-21-batch5-blockcast-monetisasi.md` (C21 blockc
 - Jangan buka channel klon atau re-upload video lintas channel (channel terkait bisa didemonetisasi bersama). Tidak memakai logo Roblox atau kesan resmi.
 - Mulai **1 Feb 2027** (Cartoon Brew, dicek langsung): channel baru butuh **20 jt qualified Shorts views/90 hari** untuk masuk YPP lewat Shorts; anggota lama butuh **10 jt/90 hari bergulir** untuk tetap dapat iklan Shorts Feed (di bawahnya hanya pendapatan Shorts yang berhenti, video panjang tidak terpengaruh). Karena itu pertahankan juga video panjang/kompilasi (§10.12).
 
+## 12. Lepas dari format jenuh: identitas, emosi, loop (riset batch 6, 22 Des 2026, wajib)
+
+Sumber: `riset/continuous/2026-12-22-batch6-saturasi-blender-shotdirector.md` (C23–C27).
+
+### 12.1 Kenapa video baru macet di ±1.000 views
+- Ribuan video "In This Town" diunggah per hari dari skill gratis yang sama: tokoh sama, kamera sama, cerita sejenis, suara Fish Audio "Roblox Rant", lagu "In This Town music". Video yang terlihat seperti punya orang lain tidak didorong, sebagus apa pun. Channel besar sudah lebih dulu dan kualitasnya naik tiap video.
+- Maka setiap video wajib punya satu hal yang hanya milik kita: Arka (wajah, pin rambut "//", "Noted.", pinTap), suara narator sendiri (bukan "Roblox Rant"/"Little Dude 2" apa adanya), kalimat pembuka khas, realisme 6 lapis. Jangan memakai lagu "In This Town music".
+
+### 12.2 Cek ide sebelum menulis
+- Minta 10 ide pola "aturan aneh + satu anak + twist", lalu cek setiap ide terhadap judul channel besar (Gneef, Xenost, Sensbloxx, R6Rants, baseplate) dan pencarian YouTube. Ide yang sudah ada dibuang, bukan diganti judulnya.
+
+### 12.3 Emosi, identitas, loop (minimal satu, idealnya tiga)
+1. Emosi nyata: taruhan yang terhubung ke hidup penonton (nenek/kakek, orang tua, sahabat, hewan peliharaan yang bisa hilang). Rasa "sesuatu yang buruk akan terjadi" sudah terasa di shot pertama.
+2. Identitas: tanda tangan yang sama di setiap video (cara Arka membuka cerita, "Noted.", pinTap), seperti aksen pembuka yang membuat channel "call center" dikenali.
+3. Loop tonton ulang: benda kunci (jarum emas, kunci, cincin) terlihat samar sejak awal di frame, penonton ikut mencari, terungkap di akhir ("ada di rambut nenek sejak awal") → menonton ulang. Tanam di awal, bayar di akhir.
+
+### 12.4 Naskah dulu, uji taruhan
+- Naskah ±120 kata untuk 45–60 dtk, aturan di kalimat 1, naik ke masalah, twist di akhir. Naskah disetujui (minta hook lebih kuat/twist lebih gelap sampai bagus) sebelum suara dan visual. "Animasi tidak menentukan viral, naskah yang menentukan."
+- Uji satu kalimat: penonton pertama harus bisa menyebut apa yang dipertaruhkan dalam satu kalimat; kalau tidak, tulis ulang.
+- Pola andalan: tokoh yang terlihat pecundang punya kelemahan lucu yang ditanam di awal (naga kecil yang hanya bisa bersin salju), lalu kelemahan itu menyelamatkan semua orang di klimaks.
+
+### 12.5 Upload dan musik
+- Satu video bagus per hari lebih baik daripada 10 salinan. Jangan unggah beruntun; kalau lebih dari satu sehari, beri jarak ≥3 jam (kasus C23: video yang diunggah terlalu cepat hanya dapat 4 views).
+- Jangan menanam lagu populer di file video (klaim hak cipta). Di file: musik bebas royalti/milik sendiri; lagu tren ditambahkan di editor YouTube/TikTok saat upload bila perlu.
+
+## 13. Template SensBlox 10 ketukan dan tempo cerita-dunia (riset batch 7, 22 Des 2026, wajib)
+
+Sumber: `riset/continuous/2026-12-22-batch7-sensblox-template.md` (C28–C32, CH1). Tiga hit SensBlox 38,6 jt / 33,3 jt / 27,8 jt memakai kerangka dan kalimat penanda yang sama persis. Melengkapi §8–§12, tidak menghapusnya.
+
+### 13.1 Kerangka 10 ketukan (Format F, cerita-dunia ±2 menit)
+| # | Detik (dari 2:00) | Ketukan | Kalimat penanda (EN, terjemahkan bila perlu) |
+|---|---|---|---|
+| 1 | 0–5 | Aturan dunia yang visual | "In this world, …" |
+| 2 | 5–18 | 2–3 contoh lucu/visual | "You see, …" |
+| 3 | 18–22 | Satu lelucon kecil warga | (mis. "It was full of sand. He's still happy about it.") |
+| 4 | 20–25 | Satu larangan | "And there's only one rule. …" |
+| 5 | 25–30 | Firasat aneh | "But here's the weird part. …" |
+| 6 | 28–40 | Perkenalan MC + kelemahan/hobi pecundang + ejekan | "My name is Arka. …" |
+| 7 | 38–48 | Tanam benda/kalimat dari orang tua/kakek | kalimat yang nanti diulang |
+| 8 | 48–70 | Peristiwa besar; kekuatan kuat gagal semua | SFX di kata ("Whoosh!", "Boom!") |
+| 9 | 60–85 | Twist yang menjelaskan firasat (±50–60%) + twist kedua opsional (±70–75%) | "That's when I understood…" |
+| 10 | 80–130 | Kelemahan/benda tanam menyelamatkan semua; orang tua di detik genting; akhir = ejekan berbalik / benda jadi ritual / rahasia jadi kebanggaan | kalimat terakhir pendek, hangat |
+
+- "Copy the structure, never the story": dunia, larangan, kelemahan, dan benda harus milik kita (§12.2 cek ide tetap wajib).
+- Aturan dunia harus visual dan punya kelemahan bawaan; kekuatan "tak berguna" harus jadi satu-satunya yang bekerja saat bencana.
+- Firasat di ketukan 5 wajib terjawab oleh twist (bukan hiasan).
+- Variasi loop: ganti ketukan 6–7 dengan 4–6 petunjuk bertumpuk tentang identitas MC (tudung, tak pernah kedinginan, telinga gatal, kalung dari ibu) → twist identitas.
+
+### 13.2 Tempo keempat: cerita-dunia epik 185–210 wpm
+- Tiga hit: 193, 188, 210 wpm; 397–438 kata; 1:59–2:16; rata-rata 6–8 kata per kalimat.
+- Daftar gaya sekarang: punchline 175–210 · **cerita-dunia epik 185–210 (±420 kata/2 menit)** · cerita-dialog 235–260 · cepat 270–295. Tetap satu gaya per video.
+- Pakai untuk Format F dengan aksi besar dan momen haru; jeda hanya di 1–2 ketukan yang direncanakan (setelah "Mom." / setelah twist).
+
+### 13.3 Judul, identitas, seri
+- Judul YouTube/TikTok: 3–6 kata frasa aturan/peristiwa dunia + tepat 1 emoji ("The Ocean Pulls Back 🌊", "Don't Cross The Blue Line 🌊"). Jangan judul kapital drama ("MY SISTER HIT ME…") — di channel yang sama 10–100× lebih rendah. Bentuk "The <Noun> <emoji>" (§10) tetap boleh.
+- Narator = Arka, menyebut nama sendiri di ketukan 6 setiap video ("My name is Arka."); MC yang sama di semua video (seri), dunia boleh berganti. Rencanakan beberapa video di dunia yang sama.
+- Rehook tiap ±10 dtk (pertanyaan, SFX, ganti tempat, atau kalimat penanda baru).
+
+## 14. Tren premis Des 2026 dan bentuk hook (riset batch 8, 22 Des 2026, wajib)
+
+Sumber: `riset/continuous/2026-12-22-batch8-virlo-tren.md` (V1–V2 data Virlo, C33 kompilasi 12 cerita, W4). Angka Virlo adalah data pihak ketiga; dipakai untuk arah premis, bukan angka pasti.
+
+### 14.1 Premis yang paling kuat sekarang
+- Prioritas: aturan kota distopia + dilema moral bertaruhan tinggi. Aturan yang memberi TANDA kematian/kehilangan unggul ("In this town, the day before you die, your shadow disappears." 7,8 jt).
+- Premis kekuatan wajib punya BATAS angka, karena batas itulah sumber konflik ("bisa membangun apa saja dari udara, tapi hanya 100 balok sehari" 9,9 jt).
+- Alternatif bila "In this town" terasa jenuh (§12.1): hook kekuatan tokoh, "Ever since <Nama> was a kid, he/she could <kemampuan>." (21,2 jt).
+- Premis "pemilahan diri penonton" (kekuatan per huruf awal nama, per bulan lahir) mendorong komentar; tutup dengan pertanyaan seperti "Huruf namamu apa?".
+- Jika premis membagi kota (musim, kaya/miskin), tiap zona wajib beda palet dan cuaca.
+
+### 14.2 Lima detik pertama dan pengulangan premis
+- Konflik sosial atau pengkhianatan sudah masuk sebelum detik 5 (melengkapi hook 2 detik §8).
+- Satu premis milik sendiri yang terbukti boleh diulang dengan cerita berbeda (contoh: tembok kaya-miskin dua kali hit 5,6 jt dan 7,6 jt). Premis atau judul milik channel lain tetap dilarang (§10, §12.2).
+- Akun kecil bisa meraih views 100× jumlah pengikutnya; format dan naskah yang menentukan, bukan ukuran akun.
+
+### 14.3 Seri dan semesta bersama
+- Tokoh pendukung Arka memakai nama tetap lintas video (mis. satu sahabat, satu adik), sehingga kompilasi (§10.12) terasa satu semesta.
+- Episode bersambung ditutup dilema terbuka sebagai pertanyaan ke penonton ("Selamatkan Lily atau tetap aman?") untuk memancing komentar dan episode berikutnya.
+- Taruhan keluarga (mencari ibu/ayah, pengkhianatan oleh orang yang paling dipercaya) muncul di 4 dari 12 cerita kompilasi; pakai bersama §12.3 Emosi.
+- Twist di 60–77% durasi untuk Short (sejalan dengan 60–75% batch 4). Cerita 2–7 menit hanya untuk kompilasi.
+
+### 14.4 Versi Indonesia
+- Situasi lokal yang akrab (arisan, mudik, RT, pernikahan) dan audio lokal membuat orang berhenti scroll, seperti Roblox edit India (W4). Tetap memakai suara dan gaya Arka sendiri.
+
 ## Sumber dan keterbatasan
 
 Diukur langsung pada 6 Desember 2026 dari halaman TikTok (transkrip + deteksi potongan per 0,2–0,25 dtk) dan
