@@ -177,6 +177,35 @@ The first remake felt weak mainly because it missed these:
   proof; no clone channels, no re-uploads, no Roblox logo. From 1 Feb 2027 Shorts-only YPP needs 20M qualified
   Shorts views/90 days for new channels (10M to keep Shorts revenue), so keep long videos/compilations too.
 
+### Batch 6 checklist (PLAYBOOK §12, STYLE_GUIDE §13 — check every item too)
+- Anti-saturation: the video has one thing only we have (Arka, our own narrator voice, our own opening line, 6-layer realism). Never the stock Fish Audio "Roblox Rant" voice or the "In This Town music" track as-is.
+- Idea check before writing: 10 ideas (strange rule + one kid + twist), each checked against big channels' titles (Gneef, Xenost, Sensbloxx, R6Rants) and a YouTube search; drop ideas that exist.
+- At least one of EMOTION (real-life stake: grandparent, parent, friend, pet), IDENTITY (Arka's opening, "Noted.", pinTap), LOOP (key object faintly visible from the first shots, revealed at the end → rewatch).
+- Script approved before voice; one-sentence stake test passes; ~120 words for 45–60 s.
+- Camera: close-up when something hits, wide when the world matters; orbit/follow/crane/quick zoom, never the same move twice in a row; follow moving characters and swing round when they turn; never below the floor or inside a body; small handheld shake; effects never aimed at the camera.
+- Proof sheet of one still per shot checked (empty, too dark, floating, camera behind a wall) before the full render; full render in a resumable background process.
+- Light/face: no grey skin (light too strong), no blue bloom glow, angry = inner brows down, laugh shows teeth.
+- No long pauses (~0.1 s between words except planned beats); captions match the audio words.
+- Upload: one good video a day; ≥3 h apart if more; no popular song baked into the file.
+
+### Batch 7 checklist (PLAYBOOK §13, STYLE_GUIDE §14 — check every item too)
+- Format F script follows the 10 SensBlox beats: "In this world…" → "You see," 2–3 visual examples → one small joke → "And there's only one rule." → "But here's the weird part." omen → "My name is Arka." + weakness/loser hobby + nickname → planted object/line from a parent or grandparent → disaster where every strong power fails → twist that explains the omen (~50–60%) → weakness/planted object saves everyone; parent at the critical second; ending flips the nickname / turns the object into a ritual / turns the secret into pride.
+- The omen is paid off by the twist; the useless power is the only thing that works.
+- Epic world-story tempo: 185–210 wpm, ~400–440 words for ~2:00, 6–8 words per sentence, one style per video.
+- Title: 3–6 words + exactly 1 emoji (world rule/event); no all-caps drama titles.
+- Arka names himself every video; plan videos as a series in one world.
+- Rehook about every 10 s.
+- Word timings before animation; no key on a cut frame; camera on the side the character faces; rider and ridden share keyframe type; a fill light per character, warm key; first 40 s approved before the rest; 3 stills per shot in the proof sheet.
+
+### Batch 8 checklist (PLAYBOOK §14, STYLE_GUIDE §15 — check every item too)
+- Premise is a dystopian town rule + moral dilemma, or a power with a numeric limit, or "Ever since <Name> was a kid, he/she could…"; death/loss signs score best.
+- Social conflict or betrayal lands before second 5.
+- Twist at 60–77% of the runtime.
+- Mission text (≤5 words, top of frame) appears when the conflict starts and leaves when the goal is reached.
+- A serialised episode ends with a dilemma question to the viewer.
+- Supporting characters use fixed universe names across videos.
+- A split town gives each zone its own palette and weather; deadpan Arka only 1–2 times per video.
+
 ## Notes
 
 - ElevenLabs file URLs cannot be fetched from the cloud workspace. Get the audio files

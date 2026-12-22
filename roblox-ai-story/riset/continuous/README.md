@@ -11,6 +11,9 @@ Folder ini diisi oleh sesi riset yang berjalan terus. Penomoran video: C1, C2, �
 | `2026-12-20-praktik-cr-arka.md` | Praktik semua teknik CR1–CR13 pada Arka: 6 lapis kamar, lompat robot vs directed dengan suara, rig idle/jalan/pukul + 360°, 4 gaya, jalan basah, studio, gltfpack, status alat per Reel |
 | `2026-12-21-batch4-r6rants-xenost-memeblock.md` | C16–C20 (R6Rants Granter 16,06 jt, Level Up 15,39 jt, Secrets→Mice 9,27 jt; Xenost 10,03 jt; MemeBlock Ding Dong Ditch 68,65 jt tanpa narasi) + T1–T2 tutorial (mr miro 58 Shorts hit vs flop, RandomAI): tempo cerita-dialog 235–260 wpm, orang yang dipertaruhkan, twist 60–80%, refrein, catchphrase, percobaan gagal + meme, paradoks, judul, kompilasi, akting & QA. Metode: panel Show transcript YouTube di browser cloud |
 | `2026-12-21-batch5-blockcast-monetisasi.md` | C21 blockcast/Amariq (Format E "Well, except one time", suara ~230 Hz/~250 wpm, cut di kata, musik quirky→piano), C22 Lumenstick (demonetisasi "inauthentic content", formula vs template), aturan Shorts 1 Feb 2027 (Cartoon Brew), W1 atlascloud, W2–W3 belum terverifikasi; tabel status verifikasi di atas file |
+| `2026-12-22-batch6-saturasi-blender-shotdirector.md` | C23 Soggywaffle (channel baru 100% Claude, 25 rb views/hari, jeda upload), C24–C26 Sajawal Gigabyte (format jenuh, Emosi/Identitas/Loop, Claude+Blender 8 langkah + proof sheet + bug kamera/cahaya/wajah), C27 Full YT Tutorial (Sensbloxx 124 jt/30 Short, shot director, naskah naga) |
+| `2026-12-22-batch7-sensblox-template.md` | C28 Higgsfield (3 gaya faceless, rehook 10 dtk, 61 dtk vs 30 dtk), C29–C31 SensBlox 38/33/28 jt (template 10 ketukan, 188–210 wpm, ±420 kata/2 menit), CH1 data channel SensBlox 49 Short, C32 Kreelux (bedah SensBlox: 10 langkah Blender, 3 aturan kunci, judul 3–6 kata + 1 emoji, seri satu dunia) |
+| `2026-12-22-batch8-virlo-tren.md` | V1–V2 data tren Virlo (premis distopia + dilema, kekuatan + batas angka, hook "Ever since <Nama>…", konflik sebelum detik 5), C33 kompilasi 12 cerita (semesta bersama, dilema penutup, twist 58–77%), W4 ThePrint (Roblox edit India, situasi lokal, kontras deadpan) |
 | `contoh-naskah-4-langkah-arka.md` | Naskah Arka sebelum/sesudah 4 langkah CR4 |
 | `uji-cr/` | Bukti uji: render realisme blockout vs 6 lapis, pendaratan Arka prompted vs directed, skrip bpy |
 | `transkrip/C*.txt` | Transkrip lengkap per kalimat dengan detik, suara tokoh, jeda |
@@ -24,3 +27,9 @@ Batch 3 (CR) ditanam ke `PLAYBOOK.md` §9, `STYLE_GUIDE.md` §10, `QUALITY_SETTI
 Batch 4 ditanam ke `PLAYBOOK.md` §10, `STYLE_GUIDE.md` §11, `riset/NASKAH.md` §10c, dan `skills/yt-roblox-story/SKILL.md` (langkah 8 + checklist batch 4).
 
 Batch 5 ditanam ke `PLAYBOOK.md` §11, `STYLE_GUIDE.md` §12, `QUALITY_SETTINGS.md` (catatan pitch), dan `skills/yt-roblox-story/SKILL.md` (checklist batch 5).
+
+Batch 6 ditanam ke `PLAYBOOK.md` §12, `STYLE_GUIDE.md` §13, dan `skills/yt-roblox-story/SKILL.md` (checklist batch 6).
+
+Batch 7 ditanam ke `PLAYBOOK.md` §13, `STYLE_GUIDE.md` §14, dan `skills/yt-roblox-story/SKILL.md` (checklist batch 7).
+
+Batch 8 ditanam ke `PLAYBOOK.md` §14, `STYLE_GUIDE.md` §15, dan `skills/yt-roblox-story/SKILL.md` (checklist batch 8).

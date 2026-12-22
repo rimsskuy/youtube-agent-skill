@@ -130,6 +130,45 @@ Sumber: `riset/continuous/2026-12-21-batch5-blockcast-monetisasi.md` (C21 blockc
 ### 12.4 QA tambahan
 - Sebelum render: contact sheet 15–20 still untuk persetujuan tampilan. Setelah render: cari frame berkedip, buat salinan kecil untuk dicek di layar HP. Caption dan wajah tetap di atas zona bawah YouTube (judul, tombol, nama channel).
 
+## 13. Kamera, proof sheet, cahaya wajah (riset batch 6, 22 Des 2026, wajib)
+
+### 13.1 Kamera ikut cerita
+- Close-up saat sesuatu menghantam (reveal, kaget, twist); wide saat kota/dunia penting. Wajah membaca kaget, marah, takut, gembira dalam satu detik.
+- Variasi gerak per shot: orbit, follow, crane, quick zoom (ditambah push-in §10.1). Gerak yang sama tidak boleh dua kali berturut-turut; jangan hanya zoom-in pelan ("terasa mati"). Shot ≤2 dtk (patokan §5 tetap 0,9–1,6 dtk).
+- Kamera mengikuti tokoh yang bergerak dan ikut berputar saat tokoh berbalik supaya wajah tetap terlihat; tokoh tidak boleh berjalan melewati kamera diam sampai terlihat belakang kepala.
+- Kamera tidak pernah di bawah lantai (clamp y di atas tanah untuk low angle) dan tidak pernah di dalam tokoh/objek.
+- Goyangan kamera kecil (handheld shake) seperti semua channel besar; amplitudo kecil, naik di momen kaget/aksi.
+- Efek (api, ledakan, asap) tidak pernah diarahkan ke kamera; rekam dari samping.
+
+### 13.2 Proof sheet otomatis sebelum render penuh
+- Render satu still kecil per shot, susun jadi satu lembar, cek: frame kosong, terlalu gelap, tokoh melayang, kamera di balik tembok/di dalam objek, wajah tertutup. Perbaiki dan render ulang shot itu sebelum render penuh (melengkapi contact sheet §5/§12.4).
+- Render penuh di proses terpisah di latar belakang yang bisa dilanjutkan dari frame terakhir kalau terputus.
+
+### 13.3 Cahaya dan wajah
+- Kulit abu-abu = cahaya terlalu kuat mencuci warna → turunkan intensitas sampai kulit terlihat seperti kulit. Kilau biru pada highlight = bloom/glare di pasca-proses → turunkan/matikan.
+- Marah: ujung dalam alis turun (kalau terbalik terlihat sedih). Tertawa: gigi terlihat, tidak tertutup garis mulut. Rambut jangan berbentuk seperti headphone. Cek ekspresi Arka terhadap aturan ini.
+- Mesh efek (asap) yang tidak muncul tanpa error: cek normal terbalik (recalculate normals).
+
+### 13.4 Suara
+- Tidak ada jeda panjang setelah kalimat; jeda antar kata ±0,1 dtk kecuali ketukan diam yang direncanakan (§10.5). Kalau TTS mengucapkan kata berbeda dari naskah, ubah teks caption agar sama dengan audio.
+- Caption 1–3 kata per potongan dengan kata penting ditandai (warna/pop), satu kata per kali untuk momen cepat.
+
+## 14. Produksi gaya SensBlox (riset batch 7, 22 Des 2026, wajib)
+
+- Timing per kata (Whisper/forced alignment) dibuat SEBELUM animasi; setiap cut dan setiap ganti ekspresi jatuh di sebuah kata.
+- Tidak pernah ada keyframe di frame cut (melengkapi kunci CONSTANT §11).
+- Kamera selalu di sisi arah hadap tokoh (jangan merekam dari belakang); simpan "rig facts" Arka (arah hadap, sumbu tiap tulang) di prompt sebelum staging.
+- Benda yang ditunggangi (perahu, kuda, kereta) dan penunggangnya memakai tipe interpolasi keyframe yang sama supaya tidak bergeser.
+- Tiap tokoh punya lampu sendiri (fill kecil) supaya wajah tidak pernah gelap; cahaya utama hangat (paling terbaca di HP), dalam batas §13.3 (bukan kulit abu-abu).
+- Bangun 40 dtk pertama dulu sampai benar, baru sisanya. QA: preview resolusi 25%, lalu 3 still per shot (awal, tengah, akhir) masuk proof sheet §13.2; perbaiki penyebab di skrip, render ulang shot yang salah saja. Render final tetap 4K60.
+- Caption satu kata besar, putih outline hitam, tepat di suara; musik pelan di bawah narasi.
+- Gaya 2D-di-3D (jika dipakai): cahaya, bayangan, dan blur dunia juga mengenai tokoh; kamera tidak pernah diam.
+
+## 15. Teks layar dan kontras deadpan (riset batch 8, 22 Des 2026, wajib)
+
+- Mission text: saat konflik dimulai, tampilkan teks tujuan kecil di bagian atas layar (≤5 kata, mis. "Temukan ibu sebelum fajar"); hilang setelah tujuan tercapai. Jangan menutup wajah dan tetap di luar zona bawah YouTube (§12.4).
+- Kontras deadpan: di momen komedi, Arka boleh diam tanpa ekspresi saat semua orang panik, 1–2 kali per video, bukan sepanjang video. Di bagian non-komedi tetap pakai aturan akting §11 dan wajah §13.3.
+
 ## 1. Format cerita (hook & struktur)
 
 **Hook utama: "In this world / In this town..."** Satu aturan aneh yang mengubah kehidupan normal.
