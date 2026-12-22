@@ -169,6 +169,15 @@ Sumber: `riset/continuous/2026-12-21-batch5-blockcast-monetisasi.md` (C21 blockc
 - Mission text: saat konflik dimulai, tampilkan teks tujuan kecil di bagian atas layar (≤5 kata, mis. "Temukan ibu sebelum fajar"); hilang setelah tujuan tercapai. Jangan menutup wajah dan tetap di luar zona bawah YouTube (§12.4).
 - Kontras deadpan: di momen komedi, Arka boleh diam tanpa ekspresi saat semua orang panik, 1–2 kali per video, bukan sepanjang video. Di bagian non-komedi tetap pakai aturan akting §11 dan wajah §13.3.
 
+## 16. Grafis Format G dan caption gaya kanal besar (riset batch 9, 22 Des 2026)
+
+- Cahaya: dunia terang dan hangat; momen hidup penting (kelahiran, pulang) pakai amber hangat + depth of field (latar kabur); perjalanan pakai senja kuning-oranye dengan siluet kota.
+- Sudut: kamera tinggi menukik untuk bayi/benda kecil di tengah ruang; low angle untuk makhluk raksasa; wide shot tokoh di punggung makhluk menuju cakrawala.
+- Skala makhluk 5–20× tinggi tokoh; makhluk low-poly bersaturasi tinggi (merah, hijau) di dunia blocky.
+- Kamera selalu bergerak pelan (push-in/drift) di setiap shot; shot berganti tiap 1–3 dtk (patokan §5 0,9–1,6 dtk tetap untuk Format E/F).
+- Caption alternatif (teramati di Gneef dan Rilo): satu kata putih tebal, garis hitam tipis + bayangan lembut, tengah horizontal di ±55–60% tinggi layar, huruf lebih kecil (±3% tinggi frame). Gaya kita (Montserrat 900, 120 px, kata kunci kuning `#FFD400`, posisi 66%) tetap default; uji A/B gaya kecil ini di 2–3 video Format G sebelum mengganti.
+- Narasi: tetap aturan §11–15. Suara narator asli "In this town" tidak pernah dikonfirmasi (bukan pasti "Adam"); musik/suara latar ±15% di bawah narasi cocok dengan aturan musik pelan kita (§12.3).
+
 ## 1. Format cerita (hook & struktur)
 
 **Hook utama: "In this world / In this town..."** Satu aturan aneh yang mengubah kehidupan normal.
