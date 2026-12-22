@@ -1,0 +1,20 @@
+# C25 Sajawal Gigabyte — "Why Your "In This Town" Videos Get 1,000 Views (And How to Fix It)" — rVN6aNUIkR8 — 20,275 views, 492 likes, Dec 7 2026, 6:28 (dibaca 22 Des 2026)
+# Catatan (parafrase, bukan salinan) dari transkrip YouTube; angka disalin persis.
+- 0:00 tutorial "in this town" sebelumnya lewat 100.000 views (tanpa Roblox Studio, tanpa Blender, hanya Claude); ribuan orang membuat video dengannya.
+- 0:13 "Everyone is now using the exact same method. Same characters, same camera, same kind of story." Video macet di 1.200 views (transkrip; judul: 1,000) bukan karena jelek, tapi karena terlihat sama dengan milik semua orang.
+- 0:36 metode lama "simple, basic", berhasil karena tren masih baru.
+- 0:49 skill versi upgrade: kamera "moves with the story. Close-ups when something hits. Wide shots when the town matters."; wajah: shock, anger, fear, joy — penonton merasakan yang dirasakan tokoh. Versi upgrade ada di komunitas berbayar (GigaByte AI Lab); skill gratis membuat versi normal.
+- 1:27 langkah 1: unduh skill gratis, jangan di-unzip. Langkah 2: Claude → Settings → Capabilities → code execution aktif → Skills → upload zip.
+- 1:44 langkah 3 "write your story" = langkah paling penting: chat baru, tempel prompt pertama, ide dalam satu baris, minta NASKAH dulu; baca; kalau membosankan minta "a stronger hook", "a darker twist"; jangan lanjut sebelum suka.
+- 2:05 langkah 4: prompt kedua → Claude membangun adegan, tokoh, kamera, caption di dalam chat. Langkah 5: koreksi dengan kalimat biasa ("Make her face sad in scene three. Make the camera slower. Change his shirt to red.").
+- 2:27 langkah 6: unduh video; suara "Roblox Rant" di Fish Audio; musik "in this town music" di YouTube; gabung di CapCut.
+- 2:42 membuat itu mudah; membuat orang menonton yang sulit.
+- 2:51 "Your animation does not decide if your video goes viral. Your script does. Simple animation with a great story will beat amazing animation with a boring story every single time."
+- 3:03 contoh 1 EMOSI — "Would you follow the one you love?": sejak awal ada nenek + firasat buruk; semua punya nenek/kakek dan takut kehilangan → langsung terkait; pemicu emosi yang terhubung ke hidup nyata → ditonton sampai habis. "Normal stories don't work anymore. Give people something they feel."
+- 3:34 contoh 2 IDENTITAS — "First day at a call center": dibangun dari meme "Do not redeem it"; pembeda = aksen India + kalimat pembuka itu + tokoh orang India → jadi tanda tangan; komentar menunjukkan orang berhenti scroll karena itu; tidak menciptakan format baru, memberi format yang sama identitas. "A voice, an accent, a type of character, a way you always open your videos."
+- 4:09 contoh 3 LOOP — "Everybody digs for one golden needle": video terus memperlihatkan jarum emas; di akhir jarum ada di rambut nenek sejak awal → orang menonton ulang mencarinya → retensi tinggi. "Plant something early. Pay it off at the end. Make people want to replay."
+- 4:37 jangan menyalin channel lain, jangan memposting hal sama yang sudah diposting seribu orang ("YouTube sees it. your views drop to nothing"); jangan spam 10 video sehari: "One good video a day beats 10 copies."
+- 4:49 rekap: emosi, identitas, loop — satu saja sudah membuatmu di depan kebanyakan channel.
+- 5:06 isi komunitas berbayar: skill Roblox story upgrade, skill cartoon short 2D/3D, skill "Blender Roblox cinema", cara menulis naskah, feedback; 25+ kreator.
+- 5:42 jujur: skill hanya ±70–80%, sisanya cerita dan gaya kamu; jangan buang uang (apalagi uang orang tua), pakai skill gratis.
+# Deskripsi: tiga video contoh milik kreator lain, dipakai untuk komentar/pengajaran; tidak ada ID/angka views contoh di deskripsi.

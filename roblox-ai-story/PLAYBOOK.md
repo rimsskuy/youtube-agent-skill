@@ -149,8 +149,8 @@ Suara: tanyakan sumbernya ke user setiap kali (ElevenLabs / Google AI Studio Zen
 
 ## 8. Formula FYP lintas platform (riset berkelanjutan 19 Des 2026, wajib)
 
-Sumber: 11 video YouTube baru (C1–C11, 918 rb–13,6 jt), 11 TikTok baru (CT1–CT11, 1,4–15,3 jt),
-24 Reels Instagram (2 dibedah penuh, CI1–CI2, 9,6–10,8 jt). Bedah per detik dan transkrip lengkap:
+Sumber: 15 video YouTube baru (C1–C15, 918 rb–13,6 jt), 12 TikTok baru (CT1–CT12, 1,4–15,3 jt),
+24 Reels Instagram (3 dibedah, CI1–CI3, 2,5–10,8 jt; CI2 = video yang sama dengan CT5). Bedah per detik dan transkrip lengkap:
 `riset/continuous/2026-12-19-batch1-8-video-baru.md`, `riset/continuous/2026-12-19-batch2-tiktok-instagram.md`,
 `riset/continuous/transkrip/`. Aturan di bawah ini ditulis lengkap; ikuti semuanya, bukan sebagian.
 
@@ -497,7 +497,7 @@ Sumber: `riset/continuous/2026-12-22-batch7-sensblox-template.md` (C28–C32, CH
 
 ## 14. Tren premis Des 2026 dan bentuk hook (riset batch 8, 22 Des 2026, wajib)
 
-Sumber: `riset/continuous/2026-12-22-batch8-virlo-tren.md` (V1–V2 data Virlo, C33 kompilasi 12 cerita, W4). Angka Virlo adalah data pihak ketiga; dipakai untuk arah premis, bukan angka pasti.
+Sumber: `riset/continuous/2026-12-22-batch8-virlo-tren.md` (VL1–VL2 data Virlo, C33 kompilasi — video sudah dihapus YouTube, ringkasan tidak terverifikasi — dan W4). Angka Virlo adalah data pihak ketiga; dipakai untuk arah premis, bukan angka pasti.
 
 ### 14.1 Premis yang paling kuat sekarang
 - Prioritas: aturan kota distopia + dilema moral bertaruhan tinggi. Aturan yang memberi TANDA kematian/kehilangan unggul ("In this town, the day before you die, your shadow disappears." 7,8 jt).
@@ -512,19 +512,21 @@ Sumber: `riset/continuous/2026-12-22-batch8-virlo-tren.md` (V1–V2 data Virlo, 
 - Akun kecil bisa meraih views 100× jumlah pengikutnya; format dan naskah yang menentukan, bukan ukuran akun.
 
 ### 14.3 Seri dan semesta bersama
+- Dasar (dicek audit 22 Des): C22 13:58 — seri dengan tokoh sama boleh asal alur tiap video berbeda (bukan template); C27 11:28 "same characters, same camera system, new idea"; SensBlox (CH1) memakai satu MC di semua video. Contoh dari kompilasi C33 di bawah hanya ilustrasi karena videonya sudah dihapus.
 - Tokoh pendukung Arka memakai nama tetap lintas video (mis. satu sahabat, satu adik), sehingga kompilasi (§10.12) terasa satu semesta.
 - Episode bersambung ditutup dilema terbuka sebagai pertanyaan ke penonton ("Selamatkan Lily atau tetap aman?") untuk memancing komentar dan episode berikutnya.
-- Taruhan keluarga (mencari ibu/ayah, pengkhianatan oleh orang yang paling dipercaya) muncul di 4 dari 12 cerita kompilasi; pakai bersama §12.3 Emosi.
+- Taruhan keluarga (mencari ibu/ayah, pengkhianatan oleh orang yang paling dipercaya) muncul di ringkasan kompilasi C33 (sumber dihapus, tidak terverifikasi) dan di transkrip Gneef (Old Souls, Sorry); pakai bersama §12.3 Emosi.
 - Twist di 60–77% durasi untuk Short (sejalan dengan 60–75% batch 4). Cerita 2–7 menit hanya untuk kompilasi.
 
 ### 14.4 Versi Indonesia
-- Situasi lokal yang akrab (arisan, mudik, RT, pernikahan) dan audio lokal membuat orang berhenti scroll, seperti Roblox edit India (W4). Tetap memakai suara dan gaya Arka sendiri.
+- Situasi lokal yang akrab (arisan, mudik, RT, pernikahan) dan audio lokal membuat konten terasa akrab, seperti Roblox edit India (W4; artikel itu menyebut yang membuat orang berhenti scroll adalah usaha manusia di balik lelucon). Tetap memakai suara dan gaya Arka sendiri.
 
 ## 15. Format G: Short panjang judul pendek, dan dunia satu unsur (riset batch 9, 22 Des 2026, wajib)
 
 Bukti: Gneef 48 Short (4–21 Des 2026) median 4,31 jt, terendah 679 rb, 9 ≥ 10 jt, semua 2:15–2:58; Rilo naik dari median 107 rb (judul "In This Town, …") ke median 2,22 jt (4 judul "<Benda> World", 2:42–2:49). Detail: `riset/continuous/2026-12-22-batch9-gneef-rilo-format-g.md`.
 
-### 15.1 Format G (2:15–2:58, ±450–650 kata)
+### 15.1 Format G (2:15–2:58, ±650–790 kata, ±260–290 wpm)
+- Angka dari transkrip 9 Short Gneef teratas (audit 22 Des): 654–785 kata, median 744, median 269 wpm. Buka dengan "In this world, …" lalu "You see," dalam 10 dtk pertama (9 dari 9); ungkapan pertama di 26–45% durasi.
 - Pakai kerangka 7 ketukan "In this world": hukum → "You see," cara kerjanya → dunia/rutinitas → orang yang dipertaruhkan → hukum dilanggar → eskalasi (2–3 tingkat) → twist pada cara kerja hukum atau dilema terbuka.
 - Durasi di bawah 3:00 (batas Short YouTube). Panjang bukan pengungkit: video 2:15 dan 2:58 sama-sama bisa 20 jt; yang menentukan premis. Jangan memanjangkan cerita tanpa ketukan baru.
 - Cerita rentang hidup boleh (lahir → dewasa), contoh pola "Old Souls" (19 jt): bayi lahir dengan tanda, kejutan di usia 18. Jangan meniru premis/judulnya (peniru 1–2 rb views).
@@ -552,6 +554,9 @@ Bukti: Gneef 48 Short (4–21 Des 2026) median 4,31 jt, terendah 679 rb, 9 ≥ 1
 - Tokoh kedua diberi label pembicara di naskah agar dapat suara berbeda.
 
 ## Sumber dan keterbatasan
+
+Riset 19–22 Des 2026 (§8–§15): sumber per batch ada di `riset/continuous/` (C1–C35, CT1–CT12, CI1–CI3, CR1–CR13, T1–T2, W1–W9, VL1–VL2, CH1) dan transkripnya di `riset/continuous/transkrip/`. Status verifikasi tiap sumber, koreksi, dan apa yang tidak bisa diverifikasi: `riset/continuous/AUDIT-2026-12-22.md`.
+
 
 Diukur langsung pada 6 Desember 2026 dari halaman TikTok (transkrip + deteksi potongan per 0,2–0,25 dtk) dan
 Instagram (frame + caption tertanam; IG tidak menyediakan transkrip). View IG adalah angka grid profil saat tidak login.

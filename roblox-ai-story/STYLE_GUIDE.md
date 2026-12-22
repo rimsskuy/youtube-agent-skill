@@ -5,7 +5,7 @@ Disusun dari video referensi milik pemilik repo dan riset format Roblox story ya
 
 ---
 
-## 00. Riset terbaru 19 Des 2026: `riset/README.md`
+## 00. Riset terbaru 19–22 Des 2026: `riset/README.md` dan `riset/continuous/` (audit: `riset/continuous/AUDIT-2026-12-22.md`)
 
 33 video YouTube + 20 video TikTok dibedah per kalimat, dengan ukuran gerak, nada, dan jeda.
 Aturan wajib ada di `riset/NASKAH.md`, `riset/NARASI_INTONASI.md`, `riset/ANIMASI_KAMERA_MODEL.md`,
@@ -95,7 +95,7 @@ Sumber: tutorial mr miro (58 Shorts hit vs flop; versi browser vs Blender dinila
 
 ### 11.2 Shot dan potongan
 - Hard cut rata-rata **~1,5 dtk**; **separuh shot adalah close-up wajah**; kamera tidak pernah benar-benar diam (gabung dengan push-in §10.1 butir 6).
-- Pose kunci di frame potong memakai interpolasi **CONSTANT/step** supaya gerak shot sebelumnya tidak bocor melewati cut (catatan teknis run 12:13).
+- Pose kunci di frame potong memakai interpolasi **CONSTANT/step** supaya gerak shot sebelumnya tidak bocor melewati cut (praktik internal; audit 22 Des tidak menemukan sumber web untuk aturan ini).
 - Aturan dunia harus **bisa digambar** dalam satu shot (angka di atas kepala, tikus muncul dari mulut, ayah membesar). Kalau tidak bisa digambar, penonton tanpa suara tidak paham.
 
 ### 11.3 Suara
@@ -105,7 +105,7 @@ Sumber: tutorial mr miro (58 Shorts hit vs flop; versi browser vs Blender dinila
 ### 11.4 QA sebelum render panjang
 - Render **frame uji tunggal** per shot dulu, perbaiki, baru render penuh di akhir.
 - Cek dengan angka di frame uji: kamera di dalam dinding? wajah tertutup objek? dua tokoh saling tembus? kaki meluncur?
-- Pratinjau: periksa **setiap frame ke-6** (10 frame per detik pada 60 fps) untuk popping, tembus, dan pose rusak (catatan teknis run 12:13).
+- Pratinjau: periksa **setiap frame ke-6** (10 frame per detik pada 60 fps) untuk popping, tembus, dan pose rusak (praktik internal; audit 22 Des tidak menemukan sumber web untuk aturan ini).
 
 ### 11.5 HUD dan teks dunia
 - Angka di atas kepala (level, ukuran, hitungan) dan perubahannya ("+1", "Minus 5", "Level 100") tampil sebagai teks dunia yang beranimasi pop, sesuai §5 dan PLAYBOOK §8.10.

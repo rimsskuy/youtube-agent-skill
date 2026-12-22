@@ -207,7 +207,7 @@ The first remake felt weak mainly because it missed these:
 - A split town gives each zone its own palette and weather; deadpan Arka only 1–2 times per video.
 
 ### Batch 9 checklist (PLAYBOOK §15, STYLE_GUIDE §16 — check every item too)
-- Pick the format on purpose: E (<45 s), F (~2 min, 10 beats), "In this town" (60–100 s), or G (2:15–2:58, 7 beats, 450–650 words, 2–3 escalation steps). Always under 3:00.
+- Pick the format on purpose: E (<45 s), F (~2 min, 10 beats), "In this town" (60–100 s), or G (2:15–2:58, 7 beats, 650–790 words at ~260–290 wpm, "You see," within 10 s, first reveal at 26–45%, 2–3 escalation steps). Always under 3:00.
 - Format G title: 1–3 words + 1 emoji; world series use "<Thing> World"; never another channel's title or premise.
 - One-element world with at least 1 scale shot (creature 5–20× the character's height) and 1 sunset shot riding toward the horizon.
 - One sentence per shot; change prop, action or location every 1–2 sentences; visible action, not feelings.

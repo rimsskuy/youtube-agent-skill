@@ -1,0 +1,27 @@
+# C23 Soggywaffle — "I Asked AI to Make Viral Roblox Stories" — JVskIm_HykQ — 109,204 views, 2,117 likes, Nov 27 2026, 8:03 (dibaca 22 Des 2026; sesi sebelumnya hari ini melihat 109,230; channel 1.07K subscribers)
+# Catatan (parafrase, bukan salinan) dari transkrip YouTube; angka disalin persis.
+- 0:00 meminta Claude membuat ulang Short Roblox yang sedang viral ("Roblox stories" / "in this world"): cerita dengan Roblox sebagai B-roll, ada caption, SFX, model, tokoh, animasi.
+- 0:21 model yang dipakai disebut "Fable 5.2" (di mode "extra"); diberi prompt panjang + beberapa gambar referensi untuk gaya.
+- 0:35 Claude disuruh meriset channel raksasa (contoh: 2 juta subscriber hanya dari Short Roblox, tiap Short jutaan views) — cara menulis cerita, animasi, model — plus satu channel lain yang sedang naik.
+- 1:07 hasil percobaan pertama: video 27 detik, dibangun penuh di Roblox Studio; Claude menambah cut, kamera, caption, suara, menulis naskah.
+- 1:44 penilaian: kamera cukup bagus, caption bagus, animasi "aren't that bad", cerita "not that bad", suara salah ("the voice was off").
+- 1:55 contoh hook: "In this town, a little raincloud follows everyone around." / 1:58 "In this world, everyone lives on their own tiny planet."
+- 2:00 koreksi: (1) cari sendiri suara yang tepat dan berikan ke Claude supaya Claude tidak mencari suara AI sendiri; (2) Claude tidak membuat "that little shake effect that all the other videos do" → minta ditambahkan.
+- 2:29 setelah catatan diberikan: percobaan berikut "pretty good" (suara dan animasi sudah ada).
+- 2:36 minta 5 Short untuk channel baru → Claude membuat 5 naskah lalu jadi Short memakai skill yang dibuat Claude sendiri, semua di Roblox Studio.
+- 2:51 masalah: beberapa Short bug di model, gerak kamera "kind of sucks" → diperbaiki dulu sebelum upload.
+- 3:06 prompt branding: nama channel + logo + banner untuk channel cerita Roblox mirip Gneef dan Baseplate (transkrip otomatis: "Ganth and base plate").
+- 3:21 hasil Claude: nama "Rulesville", logo dan banner "really garbage"; pilih nama "Bickl", minta Claude membuat logo di Adobe Illustrator.
+- 3:45 membuat 5 Short tambahan untuk "double our chances of going viral".
+- 3:53 alur suara: Claude menulis naskah → ditempel ke ElevenLabs; suara "Adam – dominant, firm", model v4 (transkrip: "11v4"), tanpa langganan (versi gratis), lalu Claude mempercepat suaranya → mirip video Gneef/Baseplate.
+- 4:15 contoh hook: "In this town, everybody falls asleep at 9:00."
+- 4:27 logo + banner versi Illustrator dipakai; channel dibuat.
+- 4:45 upload disebar sepanjang hari agar YouTube tidak curiga (bukan 10 video dalam 1 menit); "everyone says you should wait about like 2 to 3 hours" antar Short.
+- 5:12 15:30: video pertama 528 views dalam 2 jam; YouTube Studio 836 views; upload Short ke-2; kembali 2 jam 30 menit lagi.
+- 5:32 setelah 2,5 jam: belum ada yang meledak; 3.000 views dalam ±4 jam; upload Short ke-3; berikutnya 20:30.
+- 5:54 20:30: video pertama "2.4,000" views; channel 6K views; upload ke-4; berikutnya 23:00.
+- 6:13 23:00: Studio 9K views (transkrip menyebut "Roblox Studio"); upload ke-5; berikutnya 01:30.
+- 6:40 01:30: 12.000 views; upload ke-6; "I'll be back at 4:00 a.m. I really regret doing this."
+- 7:03 kesiangan, 10:00 pagi; analitik 25.000 views.
+- 7:18 video terbaru hanya 4 views; "Did I upload too fast?"; akan dihapus; "I think I should wait more before uploading"; menduga shadowban.
+- 7:36 kesimpulan: 25.000 views dalam satu hari dari channel baru; eksperimen berlanjut.

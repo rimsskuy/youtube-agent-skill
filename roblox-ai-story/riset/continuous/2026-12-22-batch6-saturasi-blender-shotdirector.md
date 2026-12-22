@@ -1,5 +1,7 @@
 # Riset batch 6 (22 Des 2026, run rutin 12:13 WIB)
 
+> Audit 22 Des 2026: semua angka dan klaim dicek ulang terhadap halaman YouTube/web dan transkrip (`transkrip/`); hasil per sumber dan koreksi di `AUDIT-2026-12-22.md`.
+
 Semua angka dan kutipan dibaca langsung dari panel Show transcript + deskripsi YouTube di browser cloud (22 Des 2026) oleh run rutin; ditanam ke repo oleh thread riset pada 22 Des 2026. Semua ID dicek dengan grep: belum ada di repo.
 
 | No | Video | Angka (22 Des) | Isi |

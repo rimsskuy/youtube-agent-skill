@@ -1,0 +1,29 @@
+# C32 Full YT Tutorial — Kreelux, "How to Make Viral 3D Roblox Shorts Using Claude (Free Workflow)" — Aghs7MBdv6M — 147,713 views, 3,327 likes, Nov 19 2026, 8:01 (dibaca 22 Des 2026; channel 4.66K subscribers)
+# Catatan (parafrase, bukan salinan) dari transkrip YouTube; angka disalin persis.
+- 0:00 Kreator (SensBlox, tidak disebut nama di transkrip; nama ada di judul bab/deskripsi) memposting animasi Roblox di YouTube Shorts: satu 25 juta views, satu 20 juta, satu 25 juta.
+- 0:08 baru posting "about 30 videos" dan menghasilkan "between 14 and $17,000 a month" (klaim Kreelux, bukan data channel).
+- 0:17 janji: tiru 1:1 dalam "under 10 minutes"; tidak perlu Roblox Studio, cukup Blender (gratis) + Claude; semua prompt di situs Kreelux (transkrip menulis "creux.com").
+- 0:34 buka situs → resources → halaman video ini; dibiarkan terbuka untuk menyalin prompt.
+- 0:42 kebutuhan: Blender, add-on Blender MCP, Roblox Starter Rigs (semua gratis); Claude Pro $20/bulan; ElevenLabs (kredit gratis untuk mulai); Polyhaven + Sketchfab untuk model 3D gratis.
+- 1:01 Langkah 1 (rumus cerita): buka channel, sort Shorts → Popular, buka 10 teratas; di tiap video "more" → "show transcript", salin teks ke satu dokumen.
+- 1:17 prompt "find the formula" + 10 transkrip → Claude memberi tabel ketukan bersama: "the same 10 every time" — dunia dengan aturan tentang kekuatan, tiga contoh cepat, "And there's only one rule", "But here's the weird part", "My name is", anak dengan kekuatan terburuk vs perundung dengan kekuatan terbaik, bencana, semua anak kuat gagal, kekuatan terburuk menyelamatkan semua.
+- 1:40 tiru strukturnya, jangan ceritanya; dunia dan tokoh sendiri.
+- 1:53 Langkah 2 (naskah): pilih aturan dunia yang visual dan punya kelemahan bawaan; kekuatan "tak berguna" harus satu-satunya yang berhasil saat bencana. Prompt "write the script": tempel tabel ketukan + aturan dunia.
+- 2:09 hasil 3 hal: naskah ±410 kata ("that's 2 minutes"); shot breakdown satu baris per kalimat (kamera, aksi, wajah); naskah bertag ElevenLabs (mis. whispers, excited) + 5 ide judul. Simpan di folder script.
+- 2:29 Langkah 3 (suara): ElevenLabs text to speech, model v3 ("understands the tags"); suara "young storyteller"; setelan stability 0.5, similarity 0.8, style 0.3, speed 1.05; generate; baris yang salah di-regenerate sendiri; unduh sebagai narration.mp3.
+- 2:58 timing: prompt "word timings" → Claude menulis skrip align_words.py memakai Whisper (gratis); jalankan pada MP3 → setiap kata dengan waktu mulai/akhir. Lakukan SEBELUM animasi: setiap cut jatuh pada salah satu kata ini.
+- 3:18 Langkah 4: satu folder dengan 5 subfolder (research, script, audio, Blender, output); pasang add-on Blender MCP, jalankan server-nya di Blender; aplikasi desktop Claude dihubungkan ke komputer dan folder proyek.
+- 3:41 prompt "project rules" dulu: simpan tiap langkah sebagai skrip, simpan log, kredit tiap model, berhenti dan bertanya bila terblokir → semua bisa dibangun ulang.
+- 3:57 jeda minta like/subscribe.
+- 4:06 Langkah 5 (karakter): unduh Roblox Starter Rigs, install add-on dari disk (zip); panel N → tab starter rigs → rig blocky. Prompt "rig facts": arah hadap rig dan cara tiap tulang bergerak — kebanyakan masalah staging datang dari melewatkan ini.
+- 4:24 rig punya >300 wajah; Claude mengganti wajah tepat pada kata (senang → kaget di ketukan).
+- 4:40 prompt "dress the characters": deskripsikan tampilan tiap tokoh; Claude mencari katalog Roblox, mengunduh item asli, memberi contact sheet — cek dulu (2 "baju" ternyata hood dan rambut); lalu baju dipetakan ke template Roblox agar pas di badan.
+- 4:58 Langkah 6 (dunia): prompt "build the world", isi lokasi; hanya model gratis: Polyhaven (pohon, batu, langit), Sketchfab (rumah, perahu). Token Sketchfab (akun gratis → settings → password and API) disimpan di file, jangan ditempel di chat. Claude render 3 still uji.
+- 5:34 semua prompt gratis di situs, ada "download all"; halaman bisa diberikan ke agent untuk setup otomatis.
+- 5:44 Langkah 7 (cahaya): minta cahaya hangat dan lampu sendiri untuk tiap tokoh agar wajah tak pernah gelap; nilai di "render settings"; cahaya hangat paling terbaca di HP.
+- 5:54 Langkah 8 (animasi): prompt "animate shots", isi nomor shot; mulai 40 detik pertama saja (transkrip: "first 40 seconds"; deskripsi menulis "the first 40 frames"). Claude memotong tiap shot pada kata dari file timing, tiap shot kamera sendiri.
+- 6:11 3 aturan di prompt: jangan pernah taruh key di frame cut; kamera di sisi arah hadap tokoh; benda yang menunggangi sesuatu (mis. perahu) memakai tipe keyframe yang sama dengan yang ditunggangi. Setelah 40 detik pertama benar, kerjakan sisanya.
+- 6:27 Langkah 9 (preview + QA): preview cepat 25% resolusi, 2 sampel, langsung MP4; lalu 3 still per shot (awal, tengah, akhir); prompt "QA round": daftar salah per shot → Claude memperbaiki penyebab di skrip dan render ulang shot itu saja; bug umum di QA checklist.
+- 6:54 Langkah 10 (render): Eevee 16 sampel; tab output (transkrip rusak: "1x 1,920 100% 24 frames persp" — terbaca sebagai 1080×1920, 100%, 24 fps); render animation; pasang ffmpeg (Windows: winget); perintah export di situs menggabung frame + suara jadi satu MP4.
+- 7:29 bagian yang "makes or breaks it": caption besar satu kata per kali, putih dengan outline hitam, tepat di suara; musik pelan di bawah; judul seperti dia: 3–6 kata + satu emoji. "Same video without this and it won't get the views."
+- 7:47 posting lalu buat berikutnya di dunia yang sama: dia tidak meledak dari satu video, dia membuat seri.
