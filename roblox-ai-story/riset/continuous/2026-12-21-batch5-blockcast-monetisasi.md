@@ -23,7 +23,7 @@ Skill gratis "blockcast": remotion + three.js + ffmpeg + model ucapan offline (w
 ### Naskah contoh 2 (dibuat skill tanpa campur tangan, ±31 menit)
 "In this world, every time you make someone smile, you glow. Hold the door for a stranger and they smile. Plus 5 watts. Make your grumpy grandpa laugh so hard he snorts. 60 watts. Owen was the darkest guy in town. At night, people walked right into him because Owen never made anybody smile. Not once. Well, except one time. When he was seven, at a rainy bus stop, he gave his only yellow umbrella to a crying girl named Lily and walked home soaked. But Lily didn't smile. She just ran off. No glow. So Owen never tried again. 20 years later, at the lantern festival, the whole town was shining. And Owen stood alone in the dark. Then a woman walked up holding an old yellow umbrella. She looked at him and smiled, and Owen lit up a thousand watts, brighter than the whole town. Everyone gasped. It was Lily. 'Sorry I was late.'"
 
-### Bentuk naskah (selalu sama, 7 ketukan) — kreator: "this is the whole video"
+### Bentuk naskah (selalu sama, 7 ketukan) — diringkas dari dua naskah contoh C21 (koreksi audit 22 Des: di sumber, 3:17, kalimat "this is the whole video" merujuk ke langkah ATURAN saja, bukan seluruh 7 ketukan)
 1. Aturan (kalimat 1 = judul): sesuatu yang dilakukan orang setiap hari (bohong, janji, senyum) diikat ke perubahan yang **terlihat** (menyusut, menyala, menua).
 2. Contoh 1 biaya kecil (angka: "+5 watts").
 3. Contoh 2 biaya lebih besar (angka naik: "60 watts", "a whole foot").
@@ -49,13 +49,15 @@ Skill gratis "blockcast": remotion + three.js + ffmpeg + model ucapan offline (w
 
 ## C22 — Demonetisasi channel animasi (Lumenstick Studio)
 
-- Kasus pembuka: channel animasi (onca, menurut Wisevoter) mencapai 1 jt subs lalu pada minggu yang sama YouTube mencabut iklan dari **semua channel tim yang sama**. Storytime, stick figure, kartun AI, bahkan satu channel animasi tangan juga kena "inauthentic content".
-- Kebijakan "inauthentic content" (pembaruan 15 Jul 2025); Tubefilter 13 Jul 2026: YouTube memperjelas konten generik/berulang, tidak memuaskan, dan "ahli" AI palsu.
+- Kasus pembuka: channel animasi onca, yang ternyata **channel cerita animasi Roblox** (0:25 di transkrip: 224 video, 1,5 M views, ±5 upload/minggu, ±70 jt views dalam 7 hari), mencapai 1 jt subs lalu pada minggu yang sama YouTube mencabut iklan dari **semua channel tim yang sama**. Storytime, stick figure, kartun AI, bahkan satu channel animasi tangan juga kena "inauthentic content".
+- Kebijakan "inauthentic content" (pembaruan 15 Jul 2025); "Juli tahun ini" (2:47; nama Tubefilter dan tanggal 13 Jul tidak disebut di video maupun deskripsi): YouTube memperjelas konten generik/berulang, tidak memuaskan, dan "ahli" AI palsu.
 - Inti (dari catatan run 12:13, sejalan dengan bab video): contoh generik/berulang = slideshow gambar, **alur cerita bertemplate**, teks bergulir dengan narasi minim, **tokoh ditaruh di situasi yang sama berulang-ulang dengan hasil yang sama**; "tidak memuaskan" = tanpa busur naratif (awal-tengah-akhir).
 - 5 alasan channel animasi kena: gaya konsisten tampak seperti mesin; klon membuat gaya terlihat produksi massal (termasuk yang asli); mesin membuat keputusan pertama; channel terkait ikut kena; Made for Kids lebih ketat.
 - Bedanya **formula** (mengulang kemasan) vs **template** (mengulang isi).
 - 4 mitos (ringkas run 12:13): AI bukan ujiannya, template-lah ujiannya; ganti judul/thumbnail saja tidak menolong; menghapus video lama sebelum banding merugikan; channel kecil juga diperiksa saat mendaftar YPP.
 - 7 langkah perlindungan dan banding (tenggat, format video banding) serta tes 5 pertanyaan dicatat run 12:13; tidak dicek ulang kata per kata.
+
+- Ditambahkan audit 22 Des (dari transkrip `transkrip/C22-XUiPZK5hYc4.txt`): Des tahun lalu channel Roblox/Minecraft massal kena flag "harmful content involving minors" dan banding ditolak otomatis (5:36); makalah Google tentang deteksi kelompok channel yang memakai template AI yang sama, ±130.000 channel dalam 6 bulan (11:06); **seri dengan tokoh yang sama boleh asal alur tiap video berbeda** (13:58) — langsung berlaku untuk Arka.
 
 ## W1 — atlascloud (Claude + three.js, Short 45 dtk) — lihat tabel verifikasi di atas.
 

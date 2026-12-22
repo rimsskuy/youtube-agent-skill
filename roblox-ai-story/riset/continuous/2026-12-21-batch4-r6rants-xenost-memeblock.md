@@ -179,7 +179,7 @@ Cek silang dengan data kita: wpm R6Rants/Xenost 238–253 (cocok "~260"); twist 
 
 - Run 12:13 mencatat bahwa judul "The <Noun> <emoji>" (R6Rants 15–16 jt) mengalahkan judul berbentuk kalimat aturan (≤ 2,3 jt). **Data sesi ini tidak mendukung batas itu:** "In This Town Secrets Turn To MICE" (kalimat aturan) 9,27 jt dan Xenost "Every time someone roasts me, my dad gets BIGGER!" (kalimat aturan) 10,03 jt.
 - Yang terbukti: dua bentuk judul sama-sama tembus 9–16 jt. R6Rants memakai **kata benda + emoji** ("The Granter 🧞", "Level Up📈") di dua hit terbarunya; Xenost dan Short R6Rants yang lebih lama memakai **kalimat aturan**.
-- Aturan untuk kita: judul pendek (≤ 6 kata), salah satu dari dua bentuk di atas, **jangan pernah menyalin judul viral** (T1: tiruan gagal; klaim angka 3–35 rb dari run 12:13 belum diverifikasi di sesi ini).
+- Aturan untuk kita: judul pendek (≤ 6 kata), salah satu dari dua bentuk di atas, **jangan pernah menyalin judul viral** (T1: tiruan gagal; klaim angka 3–35 rb dari run 12:13: sumber webnya tidak ditemukan audit 22 Des, tetapi pengecekan langsung salinan "golden needle" di YouTube memberi 1–49 rb views (±20 salinan) dan salinan "Old Souls 🪐" 1,4 rb, jadi rentangnya kurang lebih benar; T1 (2:18) juga menyebut tiruan gagal).
 
 ## Kompilasi
 

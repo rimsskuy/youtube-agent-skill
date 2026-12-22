@@ -1,5 +1,7 @@
 # Riset batch 7 (22 Des 2026, run rutin 15:13 WIB)
 
+> Audit 22 Des 2026: semua angka dan klaim dicek ulang terhadap halaman YouTube/web dan transkrip (`transkrip/`); hasil per sumber dan koreksi di `AUDIT-2026-12-22.md`.
+
 Semua angka dan kutipan dibaca langsung dari panel Show transcript + "Video details" YouTube di browser cloud (22 Des 2026) oleh run rutin; ditanam ke repo oleh thread riset pada 22 Des 2026. Semua ID dicek dengan grep: belum ada di repo. Hitungan kata/wpm dari transkrip resmi (tanpa tag [music]).
 
 | No | Video | Angka (22 Des) | Isi |
@@ -12,11 +14,11 @@ Semua angka dan kutipan dibaca langsung dari panel Show transcript + "Video deta
 | C32 | Kreelux, "How to Make Viral 3D Roblox Shorts Using Claude (Free Workflow)" `Aghs7MBdv6M` (19 Nov 2026, 8:01) | 147.150 views, 3.315 likes | bedah SensBlox: 10 ketukan, 10 langkah Claude+Blender, 3 aturan animasi |
 
 ## CH1 — data channel SensBlox (pola judul dan MC)
-- MC sama di semua video: tokoh kepala tengkorak putih (mirip "Sans") hoodie biru, narator menyebut diri "My name is Sens." → identitas tetap.
+- MC sama di semua video: tokoh kepala tengkorak putih (mirip "Sans") hoodie biru, narator menyebut diri "My name is Sens." di C29 (0:28) dan C30 (0:27), tetapi tidak di C31 (koreksi audit 22 Des) → identitas tetap lewat tokoh, nama tidak selalu diucapkan.
 - Popular: The Ocean Pulls Back 🌊 38 jt · Water And Fire Don't Mix ❌ 33 jt · Don't Cross The Blue Line 🌊 27 jt · The Stone Gives You Animal Powers ✨ 22 jt · I BECAME A ROMAN SOLDIER... 17 jt · Your Pets Turn Into Ghosts 👻 14 jt · Midnight Radio Tower 📻 11 jt · Zombies Chase Sounds 🧟 10 jt · I WOKE UP ON A GIGANTIC SHIP... 7,8 jt · A Stairway Rises 🌊 6,6 jt · Guess It Right 🧌 5,9 jt · The Thunder Scares Me ⛈️ 5,5 jt · The Ocean Freezes 🧊 4,7 jt · Powers Come From Stars 🌟 3,8 jt · Don't Get Chased By The Horse 🐎 3,6 jt · The Train Never Stops 🚂 3 jt · Never Sleep With A Controller 🎮 2,9 jt.
-- Judul lama gaya drama kapital ("MY SISTER HIT ME WITH A BASEBALL BAT!" 361 rb, "MY TEACHER SHOVED ME INTO THE BATHROOM!" 746 rb, "I ESCAPED MY CRAZY MOM!" 286 rb, "Karen says she has a boyfriend.." 156 rb) jauh di bawah judul gaya baru "<frasa aturan dunia 3–6 kata> + 1 emoji" (8 dari 10 teratas). Satu pengecualian: "I BECAME A ROMAN SOLDIER..." 17 jt.
+- Judul lama gaya drama kapital ("MY SISTER HIT ME WITH A BASEBALL BAT!" 361 rb, "MY TEACHER SHOVED ME INTO THE BATHROOM!" 746 rb, "I ESCAPED MY CRAZY MOM!" 286 rb, "Karen says she has a boyfriend.." 156 rb) jauh di bawah judul gaya baru "<frasa aturan dunia 3–6 kata> + 1 emoji" (8 dari 10 teratas). Dua pengecualian gaya lama di 10 teratas: "I BECAME A ROMAN SOLDIER..." 17 jt dan "I WOKE UP ON A GIGANTIC SHIP..." 7,8 jt (koreksi audit 22 Des).
 - Ada kompilasi panjang sendiri ("The BEST In This World ROBLOX Stories Compilation - SENSBLOX" 21:42, 178 rb views) — cocok dengan aturan kompilasi batch 4.
-- Bukti peniru: pencarian "in this town golden needle roblox" (22 Des) menunjukkan ≥5 salinan judul yang sama dengan 0–3 rb views → judul viral yang dipakai ulang tidak jalan (menguatkan aturan batch 4).
+- Bukti peniru (dicek ulang audit 22 Des, pencarian YouTube "in this town golden needle roblox"): ±20 salinan premis/judul yang sama; mayoritas 1–2,1 rb views (beberapa 1–16), tertinggi 49 rb, 30 rb, 27 rb, 25 rb, 15 rb. Tidak ada yang mendekati juta → judul/premis viral yang dipakai ulang tidak jalan (menguatkan aturan batch 4). Koreksi: repo dulu menulis "≥5 salinan 0–3 rb".
 
 ## C29 — "The Ocean Pulls Back 🌊" (38,56 jt) — naskah baris demi baris + ketukan
 - 0:00 ATURAN DUNIA: "In this world, once every 100 years, the ocean pulls back for one whole day, and you can walk on the bottom of the sea."
@@ -37,7 +39,7 @@ Semua angka dan kutipan dibaca langsung dari panel Show transcript + "Video deta
 
 ## C30 — "Water And Fire Don't Mix ❌" (33,27 jt)
 - 0:00 "In this world, there are two kingdoms. One bends fire, one bends water. And they've been at war for 300 years."
-- 0:05 "You see," 2 contoh lucu: "fire kids toast marshmallows on their fingertips. Water kids never need umbrellas. The rain just goes around them."
+- 0:02–0:10 "You see," 3 contoh lucu: "The river between the kingdoms boils half the year", "fire kids toast marshmallows on their fingertips", "Water kids never need umbrellas. The rain just goes around them." (koreksi audit: repo sebelumnya menulis 2)
 - 0:15 "And there's only one rule. Never mix. Fire marries fire. Water marries water."
 - 0:20 "But here's the weird part." firasat: gunung berapi di perbatasan "grows a little taller" tiap tahun, dua kerajaan saling menyalahkan.
 - 0:27 "My name is Sens. My mom is fire. My dad is water. They broke the rule. And I got the worst power in the world. Mud. I wave my hand and a puddle goes splat."
@@ -86,7 +88,7 @@ Semua angka dan kutipan dibaca langsung dari panel Show transcript + "Video deta
 - Contoh baris pembuka kuat: "Every human on Earth just vanished. Except you. And no, you won't starve. What kills you is much dumber." / "Four British warships, over a thousand sailors, gone in a single night."
 
 ## Pola lintas sumber (aturan baru)
-1. Template SensBlox 10 ketukan (lihat PLAYBOOK §13.1) terbukti di 3 hit 28–38 jt dengan kalimat penanda yang identik ("You see," / "And there's only one rule." / "But here's the weird part." / "My name is …").
+1. Template SensBlox 10 ketukan (lihat PLAYBOOK §13.1) terbukti di 3 hit 28–38 jt; **2 dari 3** (C29, C30) memakai keempat kalimat penanda ("You see," / "And there's only one rule." / "But here's the weird part." / "My name is …"). C31 hanya memakai "And there's one rule" (sebelum "You see,") tanpa "weird part" dan tanpa "My name is" (koreksi audit 22 Des, lihat `transkrip/C31-kVLq4xxQKUE.txt`).
 2. Tempo ke-4 "cerita-dunia epik": 188–210 wpm, ±400–440 kata, 2:00–2:16, kalimat 6–8 kata. Cerita epik dengan aksi besar viral di tempo ini; tidak perlu dipaksa 240+.
 3. Firasat di "weird part" HARUS terjelaskan oleh twist (camar terbang ke darat → ombak; gunung tumbuh → perang membuat gunung).
 4. Kelemahan MC = kunci penyelamat; kekuatan kuat semua gagal dulu (api dan air gagal, baru lumpur).
