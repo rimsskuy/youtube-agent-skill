@@ -719,9 +719,36 @@ Detail: `riset/continuous/audit-2026-12-22/kanal-baru-c36-c41.md` (batch 2: angk
 - **Format kekuatan 45–55 dtk orang ketiga masih jalan** (cannonanimates 15–17 jt): "Ever since <Nama> was a kid, he could …", 186–198 kata, satu twist di 82–95% yang membalik kata judul, tanpa lelucon. Cocok dengan hook VL1/VL2 (batch 8).
 - **Premis dan gag yang sama muncul di kanal besar berbeda** ("5 second rule" Gneef 11,25 jt dan ToasterRants 12,8 jt; "sorry" Gneef 21,6 jt dan VoidCast 17,2 jt; bersin yang "diselesaikan besok" Blocko dan VoidCast). Untuk kanal besar itu tidak menghalangi, tetapi kita tetap memakai 8 uji §16.4.
 
+## 17. Resep PurpleHat: hook biner, gestur berdua, akhir siklus (riset batch 12, 23 Des 2026, wajib untuk cerita gelap)
+
+Bukti: 3 hit PurpleHat (C42 20,0 jt, C43 16,4 jt, C44 10,6 jt) + 1 flop dari kanal dan bulan yang sama (C45 160 rb), transkrip penuh; data kanal baru "In This Town" (CH2, vidIQ) dan daftar outlier tubestats (W18). Detail, peta beat per detik, dan tabel: `riset/continuous/2026-12-23-batch12-purplehat-inthistown.md`. Angka narasi = proksi teks, bukan audio. Hit vs flop n = 1 (arah, bukan bukti).
+
+1. **Hook biner** (baris 1–2, ≤ 8 dtk): umur/momen hidup + 2 pilihan + 1 hadiah besar + 1 kehilangan permanen ("when you turn 16, you jump into one of two giant holes. The money hole makes you rich. The pit never gives you back."). Ditulis dengan kata kita sendiri.
+2. **Kebohongan masyarakat + anomali berangka** di 15–21%: kejadian rutin yang disebut kebetulan ("exactly one kid slips… for 40 years. We call it bad luck"). Twist membuka pelakunya.
+3. **Gestur/kalimat kecil berdua** (2–4 kata atau satu gerakan) ditanam ≤ 50 dtk, muncul 3–4 kali, terakhir kali maknanya terbalik (tangan di antara bahu = dorongan; "Got you" saat melepas pegangan). Untuk Arka boleh memakai pinTap.
+4. **Narator penghitung/pengamat**: angka yang ditanam di awal menjadi bukti twist atau dipakai lagi di klimaks.
+5. **Dua lapis twist**: twist fisik ±37% (gestur tanam dipakai) lalu twist makna ±54–57% ("Nobody slips. Somebody pushes."); pembalikan akhir ±89%.
+6. **Usaha keluar gagal dengan angka** (41 kali; montase hari 100/200/300) di 57–76%.
+7. **Akhir siklus** (cerita gelap): narator mengulang tindakan yang ia benci atau menjadi korban berikutnya. Maksimal 1 dari 3 video berturut (sama dengan batas twist pengkhianatan §16).
+8. **Kalimat terakhir = baris 1 diulang + 1–5 kata yang membalik** ("Black never brings you back. Neither does green.").
+9. **Twist lebih gelap, bukan lebih ramah.** Flop C45 memakai resep yang sama tetapi ancamannya ternyata baik hati dan semua selamat: 160 rb vs 16 jt (rasio like setara, jadi kalahnya di hook/premis). Twist yang menenangkan pindah ke format haru/komedi.
+10. **Kalimat sangat pendek**: rata-rata 5–7 kata per kalimat (C42–C45 5,1–6,6), minimal 6 kalimat 1–3 kata per video. Tempo 245–265 wpm, 575–640 kata untuk 2:15–2:35.
+11. **Judul 2–5 kata dari cerita** (pepatah dunia atau kalimat penutup) + 1 emoji + `#roblox #robloxstory`; deskripsi boleh kosong. PurpleHat pindah dari judul panjang + `#robloxedit` (72–180 rb) ke bentuk ini dan mencetak 3 video ≥ 10 jt dalam 20 hari.
+12. **Kanal baru**: uji juga versi 47–66 dtk berjudul "Di kota ini, <aturan>… <kejutan pribadi>" (CH2: ≤ 60 dtk median 199 rb, n 13, vs 61–90 dtk 25 rb, n 17; bias waktu belum dipisahkan). Seri bersambung "Part 2+" sebelum ada hit: 6–8 rb, jangan.
+13. **Premis lubang/sumur/pit sedang ramai** (3 dari 12 outlier Roblox Shorts Des 2026): hindari sampai Feb 2027.
+14. Kalimat PurpleHat dilarang dipakai ("Our banks open your account the day you're born", "hand flat between my shoulders", "Got you", "Everything's fine", "the pit always keeps one"). PurpleHat sendiri memakai ulang kalimat antar-video; kita tidak.
+
+**Catatan konsistensi dengan §15/§16 (ditambahkan saat pemasangan batch 12):**
+- **Judul:** butir 11 (2–5 kata) vs §15.2 (1–3 kata, Gneef 47/48). Irisan yang memenuhi keduanya: 2–3 kata + 1 emoji; 4–5 kata hanya sebagai uji.
+- **Angka naskah:** butir 10 (575–640 kata, 245–265 wpm, rata-rata 5–7 kata/kalimat) vs daftar cek §15.1 (650–790 kata, 255–290 wpm, 7–10 kata/kalimat, 10–20% kalimat ≤ 3 kata) dan §16.3.1 (rata-rata 7). Beda durasi/kanal, bukan isi: pakai angka §17 untuk naskah 2:15–2:35 yang memakai resep ini, angka §15.1 untuk Format G 2:25–2:56. Irisan: ±7 kata/kalimat, 255–265 wpm.
+- **Twist:** twist C42 adalah pengkhianatan sahabat, jadi tetap terkena batas §16.4.5 (pengkhianatan maks 1 dari 3 video berturut); gestur berdua juga bisa dipakai untuk twist sistem/salinan (C43, C44). Batas akhir siklus (butir 7) dihitung terpisah.
+- **Humor:** lelucon PurpleHat tidak diukur; §16.1 Format G (3–6 lelucon, lembah 70–80%, penutup callback) tetap berlaku.
+- **Caption:** PurpleHat 2–3 kata miring per layar (STYLE_GUIDE §21) vs default kita satu kata per kartu tanpa pop (STYLE_GUIDE §6/§20). Default tidak berubah; 2–3 kata/miring hanya kandidat A/B.
+- **Hook:** butir 1 sejalan dengan §16.2.1 (kalimat 1 ≤ 16 kata, ≤ 4 dtk; C42 = 15 kata) dan §16.2.3 (kalimat 1+2 ≤ 9 dtk). "You see," di C42–C43 tetap tidak ditiru (§16.4.6).
+
 ## Sumber dan keterbatasan
 
-Riset 19–23 Des 2026 (§8–§16): sumber per batch ada di `riset/continuous/` (C1–C41, CT1–CT12, CI1–CI3, CR1–CR13, T1–T2, W1–W17, VL1–VL2, CH1) dan transkripnya di `riset/continuous/transkrip/`. C36–C41 (kanal baru Blocko, VoidCast, Peter, ToasterRants, cannonanimates, Unlucky Guy; 18 transkrip) dirangkum di `riset/continuous/audit-2026-12-22/kanal-baru-c36-c41.md`; analisis humor/hook/orisinalitas 100 transkrip di `audit-2026-12-22/analisis-jokes-hook-orisinalitas.md`; studi grafis 6 video di `audit-2026-12-22/studi-grafis-6-video.md`. Status verifikasi tiap sumber, koreksi, dan apa yang tidak bisa diverifikasi: `riset/continuous/AUDIT-2026-12-22.md`.
+Riset 19–23 Des 2026 (§8–§17): sumber per batch ada di `riset/continuous/` (C1–C45, CT1–CT12, CI1–CI3, CR1–CR13, T1–T2, W1–W18, VL1–VL2, CH1–CH2; C42–C45 PurpleHat, CH2 kanal In This Town, W18 outlier tubestats: `2026-12-23-batch12-purplehat-inthistown.md`) dan transkripnya di `riset/continuous/transkrip/`. C36–C41 (kanal baru Blocko, VoidCast, Peter, ToasterRants, cannonanimates, Unlucky Guy; 18 transkrip) dirangkum di `riset/continuous/audit-2026-12-22/kanal-baru-c36-c41.md`; analisis humor/hook/orisinalitas 100 transkrip di `audit-2026-12-22/analisis-jokes-hook-orisinalitas.md`; studi grafis 6 video di `audit-2026-12-22/studi-grafis-6-video.md`. Status verifikasi tiap sumber, koreksi, dan apa yang tidak bisa diverifikasi: `riset/continuous/AUDIT-2026-12-22.md`.
 
 
 Diukur langsung pada 6 Desember 2026 dari halaman TikTok (transkrip + deteksi potongan per 0,2–0,25 dtk) dan
