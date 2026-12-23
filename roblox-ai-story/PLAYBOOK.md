@@ -634,14 +634,14 @@ Bukti: 100 transkrip dibaca baris per baris (Gneef C34 48, Rilo C35 45, SensBlox
 **Kekuatan bukti:** coding lelucon, tipe hook, dan label kebaruan dilakukan satu pembaca, sebagian setelah melihat views (rawan bias). Korelasi memakai video berumur ≥ 7 hari (Gneef n = 37, Rilo n = 40); |ρ| ≥ 0,33 ≈ p 0,05 untuk satu uji, padahal banyak uji dijalankan. Angka narasi dihitung mesin dari teks transkrip (cap waktu bulat detik), **bukan dari audio**: jeda dan tempo adalah proksi.
 
 ### 16.1 Humor
-Angka: 472 lelucon di 100 video. Per menit (median): Gneef 1,4, Rilo 1,8, SensBlox 2,5, R6Rants 5,3, Xenost 14,6. **Kepadatan lelucon tidak berkorelasi dengan views** (ρ +0,07 Gneef, +0,05 Rilo). Tipe terbanyak Gneef: deadpan 27%, akibat harfiah aturan 16%, gag tokoh samping 14%, ironi 14%, callback 13%. Posisi: 35–40% lelucon di 25% awal, **lembah di 70–80% durasi** (Gneef 7/204, Rilo 9/211), naik lagi di 90–100% (callback/ironi penutup).
+Angka: 472 lelucon di 100 video. Per menit (median): Gneef 1,4, Rilo 1,8 (tidak pasti: pembaca kedua menemukan 73% lebih banyak lelucon Rilo di sampel), SensBlox 2,5, R6Rants 5,3, Xenost 14,6. **Kepadatan lelucon tidak berkorelasi dengan views** (ρ +0,07 Gneef, +0,05 Rilo). Tipe terbanyak Gneef (bergantung pembaca; pembaca kedua: callback terbanyak): deadpan 27%, akibat harfiah aturan 16%, gag tokoh samping 14%, ironi 14%, callback 13%. Posisi: 35–40% lelucon di 25% awal, **lembah di 70–80% durasi** (Gneef 7/204, Rilo 9/211), naik lagi di 90–100% (callback/ironi penutup).
 
 **Format G (cerita gelap 2:15–2:58)**
 1. 3–6 lelucon per video, **1,0–2,3 per menit** (9 hit Gneef ≥ 10 jt: 0,37–2,28, median 1,07). Di atas 3 per menit = mode komedi; tidak ada hit Gneef di sana.
 2. Lelucon pertama sesudah hukum + penjelas hukum + narator masuk: **target 8–45 dtk** (hit Gneef median ±42 dtk). Aturan "gag di 20 dtk pertama" **tidak berlaku untuk Format G** (Gneef dengan lelucon ≤ 20 dtk median 4,15 jt vs 7,07 jt tanpa).
-3. 60–70% lelucon sebelum twist, di bukti dunia (1–2 dari 3 adaptasi sosial dibuat lucu) dan perkenalan tokoh.
+3. Sekitar separuh sampai dua pertiga lelucon sebelum twist (pembaca kedua 49–60%), di bukti dunia (1–2 dari 3 adaptasi sosial dibuat lucu) dan perkenalan tokoh.
 4. **70–85% durasi: tanpa lelucon baru.**
-5. Sesudah pembalikan terakhir: maksimal **1 kalimat callback atau ironi** yang memakai ulang tanaman (19/48 video Gneef). Tidak ada tipe lelucon baru.
+5. Sesudah pembalikan terakhir: maksimal **1 kalimat callback atau ironi** yang memakai ulang tanaman (angka 19/48 tidak cocok dengan sampel pembaca kedua: 8–10 dari 12; perlu dihitung ulang dengan definisi lelucon §16.6). Tidak ada tipe lelucon baru.
 6. Minimal 1 lelucon tanam → bayar yang menjadi solusi atau penutup (Gneef 26 callback, Rilo 32).
 7. Deadpan dari tokoh dewasa yang jahat/santai maksimal 1–2 per video, supaya penjahat tetap menakutkan.
 8. Meme internet/anime 0–1 per video (Gneef 3/204).
@@ -694,10 +694,24 @@ Angka: 48 premis Gneef = baru 11, campuran 21, daur 16. Median views (umur ≥ 7
 - Tiap kanal besar dikenali lewat perangkat tetap: Gneef ("In this world," + "You see,", narator tanpa nama, nama 1–2 suku kata, permintaan maaf pengkhianat, callback akhir), Rilo (pemeran tetap lintas video: Miss Fern 8 video, Pip 6, Officer Dunk 4; "Me? I'm …"), SensBlox ("My name is Sens.", pepatah mentor), R6Rants ("Almost. Almost. Almost." lintas video, angka lucu, anime). Detail: `analisis-jokes-hook-orisinalitas.md` §3.4.
 - **Perangkat kita (pakai minimal 2 per video):** wajah/rambut Arka + jepit "//", pinTap, "Noted." (1–2×, setelah hukum dijelaskan atau sesudah twist), kata pembuka penjelas hukum milik Arka (bukan "You see," setiap kali), satu refrein kanal sendiri (dipilih lalu dipakai lintas video), unsur lokal (§16.4 butir 7).
 - **Pemeran tetap Arka (usul, uji A/B):** 3–5 tokoh pendukung yang muncul lintas video (mis. guru, adik, perundung, tetangga tua). Rilo memberi sinyal (10 video dengan pemeran tetap median 195 rb vs 92 rb), tetapi bercampur era kanal, jadi bukan bukti. Nama harus milik kita, bukan Pip/Miss Fern.
+- **Usulan lengkap tanda tangan Arka:** `riset/continuous/audit-2026-12-22/usulan-tanda-tangan-arka.md` (kota tetap "Garis", Arka sebagai pencatat dengan buku saku "//", "Noted." ×2: lucu di 15–35% dan tekad di 61–86%, 5 pemeran tetap, motif bunyi "ting-ting", frame akhir buku saku "p. N", 3 seri × 3 episode yang lolos grep 180 transkrip, cek keunikan 18 butir). Pemeran tetap dan "Noted." ×2 menunggu keputusan Ikhwan (MASCOT aturan 4 dan 8); uji judul di YouTube/TikTok belum.
 - Varian G-U "<Benda> World" (§15.8) menyalin pola judul Rilo; kalau dipakai sebagai seri, beri pola judul kita sendiri.
 
-### 16.6 Catatan kanal baru C36–C41 (18 transkrip, singkat)
-Detail: `riset/continuous/audit-2026-12-22/kanal-baru-c36-c41.md`.
+### 16.6 Keandalan kode (pembaca kedua, 23 Des 2026)
+Detail: `riset/continuous/audit-2026-12-22/irr/hasil-irr.md` (sampel acak seed 42: 12 Gneef + 8 Rilo; sebagian label pembaca pertama sempat terlihat, ditandai `[TERKONTAMINASI]`).
+| Kode | Kesepakatan | Status |
+|---|---|---|
+| Tipe hook | kappa 0,87 (90%) | andal |
+| Posisi pembalikan terakhir | selisih rata-rata 5,9 poin | andal |
+| Deteksi lelucon | F1 0,79 | hati-hati |
+| Tipe lelucon | kappa 0,58 (0,70 di 5 kelompok) | hati-hati |
+| Posisi twist | selisih 10,2 poin (twist pertama) / 6,7 (twist utama) | hati-hati: catat dua kolom, "pengungkapan pertama" (±40–50%) dan "twist utama" (±54–61%) |
+| Kelas kebaruan premis | kappa 0,62 (batas atas) | tidak andal untuk hitung per label |
+- Aturan yang tetap berdiri di sampel: lelucon Format G 1,0–2,3/mnt (1,27 vs 1,15), lembah 70–80%, sesudah pembalikan hanya callback/ironi, pembalikan ±86%.
+- Definisi lelucon mulai sekarang: satu gag (meski beberapa kalimat) = 1 unit; kalimat deskriptif "imut" bukan lelucon; callback pahit-manis di penutup dihitung callback. Urutan tipe CB > AL > SD/SC > IR > DU > OT; MR hanya rujukan meme eksplisit.
+
+### 16.7 Catatan kanal baru C36–C41 (33 transkrip, singkat)
+Detail: `riset/continuous/audit-2026-12-22/kanal-baru-c36-c41.md` (batch 2: angka Popular dicek langsung di YouTube 23 Des; vidIQ melewatkan 7 dari 10 teratas VoidCast. Short terbesar VoidCast sebenarnya "You Feel Your Sibling's Pain" 20,9 jt, pola Format G penuh).
 - **Blocko** (C36, 15–40 jt): 4/4 "In this town, every(body) … has a <benda>" + "You see," ≤ 7 dtk, 2:01–2:30, 236–248 wpm (di bawah pita Format G, tetap 40 jt), penutup = refrein/lelucon tanam 4/4, tanpa CTA. Short terbesar dijadikan film panjang ("Slowpoke: The Movie", 12:24): **sekuel/seri dari hit**.
 - **VoidCast** (C37, 7–17 jt): pita durasi sempit **2:04–2:10** (vidIQ 2:03–2:11), 545–575 kata, 263–276 wpm, callback akhir 5/5, tanpa CTA. Penghitung angka di lengan baju (STYLE_GUIDE §18.4).
 - **Peter** (C38, 17–18 jt): **kekuatan orang pertama** ("everyone can upgrade … except me", "mine was zero"), kekuatan dibuka ±30%, twist 73–87%, tanpa "You see,".
