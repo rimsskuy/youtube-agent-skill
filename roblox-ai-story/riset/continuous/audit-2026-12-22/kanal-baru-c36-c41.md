@@ -65,3 +65,123 @@ Kata dan wpm dihitung tanpa tag `[music]`. Posisi twist/ungkapan = coding satu p
 - 18 video dari 6 kanal, dipilih dari Short teratas tiap kanal (bias ke video sukses).
 - Beberapa transkrip terpotong di kata terakhir panel (ditandai `[…]` di tabel).
 - Audio, visual, dan jeda tidak diukur di file ini (grafis 2 video ada di `studi-grafis-6-video.md` §5–§6).
+
+## Batch 2 (23 Des 2026 siang): 15 transkrip tambahan + angka Popular dicek di YouTube
+
+# Ringkasan kanal baru batch 2 (C36–C39), dibaca 23 Des 2026 lewat panel Show transcript YouTube
+
+| code | title | ID | views | seconds | words | wpm | first reveal/twist (m:ss, %) | line 1 opener | "You see," in first 10 s | last line | jokes |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| C36 Blocko | Fastpoke ⚡ | wYHqkJD1Hx0 | 24,106,068 | 170 | 694 | 244.9 | 0:41–0:48 attacker is future self "Fast poke" ~28% (inciting); 1:54 helmet "It was Poppy's, a year older" = he lost his Poppy ~67% (twist); 2:36 both fade "like going home" ~92% | "In this town, everybody is born with a speed dial on their belt from 1 to 10." (sequel; description "Slowpoke, part 4") | yes (0:04) | "His poppy looked up at him. Come on, Slowpoke." (echo of 0:32 refrain) | 0:11 "The ice cream truck has never once gotten away"; 0:14 "Moms turned babies down to one so they can't crawl off"; 2:36 "he put the helmet on her head on sideways" (mostly action/drama, few gags) |
+| C36 Blocko | Early Bird ☀️ | kaN6pCDq7k8 | 22,121,984 | 150 | 590 | 236.0 | 0:58 Grimby picks a hurricane ~39% (inciting); 1:36 "you can't wake up if you never fell asleep… nobody could fall asleep except me" ~64% (flaw = solution); 1:59 wakes at exactly 12:00, Grimby still on first ring ~79% | "In this town, whoever wakes up first each day gets to pick that day's weather." | yes (0:00, same segment) | "Mom said I could sleep through a hurricane. I did." (pays off 0:35 plant) | 0:23 "Mr. Ortiz's rooster hasn't won once in 9 years"; 0:31 "once standing up in the lunch line"; 2:22 "Mr. Grimby sets 40 alarms now, and he still loses. So does the rooster." |
+| C36 Blocko | Skip ⏭️ | leEth1s_fnc | 16,003,472 | 133 | 554 | 249.9 | 0:57 float driver skips, MC alone on runaway duck ~43% (inciting); 1:19 "they'll pop back in the same spot in 10 s… somebody still had to be there for it" ~59% (turn); 1:37 leans too hard on purpose → duck pond ~73% (payoff of 0:49 plant) | "In this world, everyone has a skip button on their chest." | yes (0:00, same segment) | "And nobody in the whole town touched their button. And my dad didn't skip a second." (echo of 0:32 "dad skips the middle of my jokes") | 0:07 "Kids skip broccoli and moms just wait there with the spoon"; 0:13 "My uncle popped back sitting in the middle of the road and his car got home before him"; 2:06 "It took 9 minutes. It wasn't even funny." |
+| C36 Blocko | Slowpokes 📰 | syGfwFuilgE | 11,827,751 | 176 | 717 | 244.4 | 0:54 newspaper "tomorrow's fastest kid gone" ~31% (stakes); 1:13 turns "half" click → meets alt selves (Strong / Inside Voice) ~41% (crossover); 2:16 "he only picks how fast I go. I pick which way." ~77% (turn); 2:41 "He only read the top half" ~93% (paper twist) | "In this town, everybody is born with a speed dial on their belt from 1 to 10." (sequel; "Slowpoke, part 5") | yes (0:04) | "Poppy picked the words, so she moved the flowers. Come on, slowpokes." (plural echo of refrain = title) | 0:08 "your mom turns you down to one. Click, and you have to stomp to your room"; 0:12 "The paper kid throws on 10, and he's broken nine windows"; 0:18 "when I yell for mom, I get home before the yell does" |
+| C37 VoidCast | My Sister Tagged Me It FOREVER 🏃😭 | MzdoPtbO0i4 | 2,438,377 | 129 | 644 | 299.5 | 0:58 president: "Nobody can help us… I've been it since 1983" ~45% (escalation peak); 1:04 map with his name = "trap" ~50% (false lead); 1:30 "I thought you'd chase me" — map = where she'd run ~70% (twist); 2:02 president joins "Can I play?" ~95% | other: cold open in medias res ("My little sister Mia tagged me and yelled, 'No tag backs forever.'"); rule at 0:04 "In this town, nobody messes with tag" | no | "The president got out. He was already wearing his fast shoes. 'Can I play?' He said," (callback to 0:50 president + 1:30 fast shoes; transcript cut) | 0:18 "She taught math from a tree"; 0:24 "Brock left his pudding. Brock has never left a pudding."; 0:31 "He ate dinner in there. He flossed in there." |
+| C37 VoidCast | His Name Is NOT Derek 😳💀 | u7q3znavVPs | 2,857,936 | 127 | 608 | 287.2 | 1:34 "Keith," he said. "I'm not Keith." — he never knew MC's name either ~74% (twist); 1:44 "That's why my seat says my friend" ~82% (all clues re-read); 1:52 Miss Plum also doesn't know names: "These are my… superstars" ~88% (topper) | other: NO world rule; cold-open confession "The kid who sits next to me has been my friend for 4 years and his name is not Derek." | no | "Morning, Keith. He said. Morning, Derek. I said," (deliberate wrong names kept = friendship) | 0:53 "Just sign your name… He wrote from all of us"; 0:59 lunch lady: "Here you go, sweetie… And you, sweetie… Then she looked at the principal. Sweetie."; 1:06 Jax: "And you are?" "Good. Thanks." → "First name? Good. Last name? Thanks." |
+| C37 VoidCast | Somebody Is Getting CLOSER! 📬 | IlULeeD9vlw | 1,030,261 | 127 | 621 | 293.4 | 0:55 phone "I'm getting closer… Sorry, big hill" ~43% (comic menace); 1:13 tiny sweaty man in running shoes enters ~58% (reveal); 1:27 "Tag." — 30-year game of tag ~69% (twist); 1:54 "Somebody's still it… No tag backs" ~90% → MC now it | other: cold open "My dad just ate a postcard and now we have to move again." (no world rule; same universe as the tag Short) | no | "He just sat down at the table and picked out a postcard." (loop: dad becomes the sender) | 0:13 "So we moved on to a boat. The postcard found the boat."; 0:37 "a bear got in our trash, and the bear said sorry"; 0:58 "Then it coughed. 'Sorry, big hill.'" |
+| C38 Peter | Hiding Your FACE is Illegal 🎭 | wnWzcK3_amU | 7,224,868 | 92 | 406 | 264.8 | 0:45 mugshot shows her full smiling face though hair never moved ~49% (reveal); 1:00 "Face generated" under both pictures ~65% (twist: AI framed Leo); 1:20 chief covers face → scanner "Arrest required" ~87% (ironic reversal) | "In this town, covering your face for even one second is a crime." | no | "Every officer turned toward their boss and one slowly reached for his handcuff." (rule turns on its enforcer) | 0:03 "a kid got arrested just for hiding his nose inside his hoodie"; 0:40 "'Move your hair.' 'Nope.'"; few gags — mostly tense mystery |
+| C38 Peter | Being a GENIUS is a Crime 🚨 | m1aS8rys5v8 | 10,312,634 | 80 | 367 | 275.2 | 0:19 "The sun comes back tomorrow" → arrested for predicting the future ~24% (inciting); 0:41 Siri answers "Four" → phone arrested, all smart things arrested ~51% (escalation); 0:57 his own cell door is a "smart lock" ~71% (twist); 1:13 warden "Don't be stupid… prisoners are supposed to be inside their cell" lets him walk out ~91% (payoff) | "In this world, being too smart is a crime." | no | "Prisoners are supposed to be inside their cell. And he let me walk right out. Would you play dumb to survive in this world?" (comment-bait question CTA) | 0:04 "Our math teacher tried charging her phone inside a toaster"; 0:08 "the cops arrested a stop sign for telling them what to do"; 0:24 "drove me to prison backward because he thought he could rewind time" (gag-dense: ~12 dumb-world gags in 80 s) |
+| C39 ToasterRants | If You Sneeze, You Disappear 🤧 | FtH4HbyIPhE | 4,151,635 | 157 | 703 | 268.7 | 0:55 Pip sneezes alone in the attic, he is 1 s too late ~35% (inciting); 1:10 sneezes on purpose with the sock → white void of the lost ~45% (turn); 1:56 Pip came back on purpose with the sock = sneezing works from there too ~74% (twist); 2:20 grandpa (lost 1990) in the doorway ~89% (payoff of 0:22 plant) | "In this world, every time you sneeze, you disappear." | no | "I was thinking about it. So before you sneeze, make sure to subscribe." (echo of 0:22 mom "thinking about it" + subscribe CTA) | 0:18 "My dad sneezed at his own wedding. Mom waited 4 seconds. She says she was thinking about it."; 2:05 "'She's 92. You're late,' she said."; 2:31 "One 2 3 4. Bless you, Tyler. I was thinking about it." |
+| C39 ToasterRants | My Grandma Lives in My Pocket 🤶 | 96uw945BI44 | 1,343,235 | 128 | 553 | 259.2 | 0:34 school-play video goes viral, MC grows ~27% (inciting); 0:52 Mr. Kettle forgets grandma's name ("Morning toaster") → she shrinks ~41% (stakes); 1:33 jam lid "June" = she wrote her name as a month ~73% (twist, pays off 0:22 plant); 1:52 "Her name is June" on every camera — he trades his height for hers ~88% (sacrifice) | "In this world, you're as tall as the number of people who know your name." | no | "And that's why I live in my grandma's pocket. Did you eat? Then subscribe." (inverts line 1 + subscribe CTA) | 0:10 "your mom does your name tags until you're 40"; 0:28 "40 people know my name and one of them is the goose"; 1:05 "Grandpa… All he had was honey. He forgot her name on their honeymoon." |
+| C37 VoidCast | You Feel Your Sibling’s Pain 🤕 | lNvorKsCg9Y | 20,888,064 | 125 | 551 | 264.5 | 0:48 Mount Plowmore cracks, Bean buried ~38% (inciting); 1:00 "If it hurts, she's still alive" — his pain = her tracker ~48% (rule as tool); 1:24 use the poles: a hit on her = pain in him ~67% (plan); 1:38 "Pole number 14. Ow. My left shoulder" ~78% (payoff); 1:48 "Your hands… they hurt so much it kept me awake" — little kids DO feel it back ~86% (twist, breaks 0:06 rule) | "In this town, siblings share pain." | yes (0:00, same segment) | "And for the first time ever, we both yelled, 'Ow!'" (echo of 0:14 domino "Ow!" — now shared both ways) | 0:11 "The Hendersons have 11 kids. When the youngest trips, 10 kids hit the floor like dominoes. Ow! Ow! Ow!"; 0:21 "I've fallen off 300 things I never climbed. Swings, fences, and a cow once."; 1:59 "Then Bean stood up and stubbed her toe on the fire truck." |
+| C37 VoidCast | Every Insult Comes True 😡 | _tJ2uMXMe3A | 16,194,382 | 129 | 558 | 259.5 | 0:20 "You little worm" → Dot is a worm ~16% (inciting); 0:27 Grandpa's crow grabs her to the tallest pine ~21% (stakes); 1:01 Grandpa's first nice name "You big eagle" ~47% (turn); 1:40 sorry = falling, so he refuses it ~78% (reversal of rule); 2:00 "Sorry, Winnie. Pop. My grandma… he called her an old crow" ~93% (twist: crow = grandma, pays off 0:28 "the one he feeds toast every morning") | "In this town, call someone a name, it comes true." | yes (0:00, same segment) | "You old goat. Pop. And now the whole town says sorry first except grandma." (grandma insults back — comic sting) | 0:05 "when coach called the team turtles, one lap took two hours"; 0:08 "ever since Mrs. Higs called the mayor a big baby, he runs the town from a stroller"; 1:26 "Rule one of being an eagle. Don't swallow your sister." |
+| C36 Blocko | Ten No's 🚫 | pbMBme4KEr4 | 15,346,224 | 153 | 622 | 243.9 | 1:06 Ruby spends her last no on broccoli ~43% (inciting); 1:21 Hardwick: "will you come work in my toy factory forever?" — "Yes" ~53% (stakes); 1:44 his shiny 10 never moved — nobody ever made him use one ~68% (twist: his strength = weakness); 1:49–2:08 question barrage drains him 9…0 ~71–82% (payoff of 0:36 plant "I ask about 400 a day"); 2:11 "will you give back everything?" "Yes" ~86% | "In this town, every person gets to say no 10 times in their whole life." | yes (0:00, same segment) | "He's on 02 [zero too], and he looked at me for a long time. Do I look like I want you to drive the [car]" (echo of 0:16 dad saving last no + 0:38 MC's question dodge — dad uses MC's trick; transcript cut) | 0:21 "Grandma spent all 10 of hers on Grandpa's dancing… Grandpa still isn't good."; 0:28 "No bath, no nap, no peas, no shoes, and then six more just for fun"; 2:01 "Is that your real hair? He grabbed his head and yelled, 'No.'" |
+
+# Top 10 Shorts per kanal, tab Shorts → "Popular" di YouTube (dibaca 23 Des 2026), dibanding vidIQ
+
+## C36 Blocko (@blockotown) — 345K subscribers, 52 videos
+| # | Title | ID | YouTube views (as shown) | vidIQ (snapshot 8 Dec) |
+|---|---|---|---|---|
+| 1 | Slowpoke 🐢 | iFfrPSpYHaY | 40M | 33,970,610 |
+| 2 | Off Switch 🔌 | tR_CZjmaN0k | 27M | 24,988,830 |
+| 3 | Fastpoke ⚡ | wYHqkJD1Hx0 | 24M | 16,329,138 |
+| 4 | Early Bird ☀️ | kaN6pCDq7k8 | 22M | 20,743,378 |
+| 5 | Inside Voice 🤫 | H_v-xXfyVkc | 21M | 15,782,586 |
+| 6 | Skip ⏭️ | leEth1s_fnc | 16M | — (not in vidIQ list; repo V34 said 15M) |
+| 7 | Ten No's 🚫 | pbMBme4KEr4 | 15M | — (not in vidIQ list) |
+| 8 | Heads Up ⚠️ | 9qxEJfuJSP4 | 14M | 14,157,998 |
+| 9 | Brown 🤎 | aoPCsSYiQh8 | 14M | — |
+| 10 | A Million Bucks 🦌 | VOg8FF5ZVIw | 13M | — |
+(11: Slowpokes 📰 syGfwFuilgE 11M; Hard Mode 🎮 11M; Second Place 🥈 11M)
+Note: vidIQ's top-6 omitted Skip, Ten No's, Brown, A Million Bucks (older uploads before its 6 Nov window). Order differs: Fastpoke now #3 (vidIQ had it #4 at 16.3M).
+
+## C37 VoidCast (@VoidCastRants) — Verified, 566K subscribers, 391 videos
+| # | Title | ID | YouTube views (as shown) | vidIQ (snapshot 8–9 Nov / 1 Dec) |
+|---|---|---|---|---|
+| 1 | You Feel Your Sibling’s Pain 🤕 | lNvorKsCg9Y | 20M | — (missing from vidIQ list; newer than its 8 Nov snapshot) |
+| 2 | You Can Only Say Sorry 10 Times 🙏 | TAYxdugYgzg | 17M | 15,816,229 (vidIQ called it the top) |
+| 3 | My CRUSH Sees Everything I Write ✍️😳 | XfgMosY0RCk | 16M | — |
+| 4 | Every Insult Comes True 😡 | _tJ2uMXMe3A | 16M | — |
+| 5 | Misspelled Friend ✏️ | Z29PZ0ju3Uw | 13M | — |
+| 6 | Good Dogs Grow 🐕 | F1tPEyMefO4 | 13M | — |
+| 7 | Everyone Only Gets 100 Hugs 🫂 | 98wMXrffjTg | 12M | — |
+| 8 | Getting Scared Turns You To Stone... 🤯 | 9lsjFrl8NRc | 12M | — |
+| 9 | Everyone Can Turn Into A Vehicle 🚗 | xhnJm2Uc7cM | 11M | 10,615,270 |
+| 10 | You Only Get 10 Words A Day 🤐 | FZLwz6dvjjw | 11M | — |
+Others from the vidIQ list: iN07hymZBik 10M (#15; vidIQ 7.92M), zi05zpFtyCw 8.1M (#24; vidIQ 7.08M), dvQqvGaCgfY 7.1M (#29; vidIQ 5.97M), lmsH6Mres0w 6.4M (vidIQ 6.36M).
+Note: vidIQ's 6-video list (one 48-upload window, 8 Nov) missed 7 of YouTube's top 10. "Sorry 10 Times" is #2, not the channel's top. Channel grew 482K→566K subs. Latest tab (23 Dec): the newest Shorts are a new title style ("My Pencil Got Me ENGAGED 💍😱", 154K; "Only I Understand JAX 🦷😭", 17K) and mostly under 500K; the 3 newest ≥1M are "My Sister Tagged Me It FOREVER 🏃😭" MzdoPtbO0i4 2.4M, "His Name Is NOT Derek 😳💀" u7q3znavVPs 2.8M, "Somebody Is Getting CLOSER! 📬" IlULeeD9vlw 1M (next: "Mom Said Go ASK Your Father 😭💨" GAMC6lvIGGQ 1.3M).
+
+## C38 Peter (@PetersGang) — 2.11M subscribers, 303 videos
+| # | Title | ID | YouTube views (as shown) | vidIQ (snapshot 5 Dec) |
+|---|---|---|---|---|
+| 1 | Bite = SUPER POWER ⚡ | Y9MxrqUkheQ | 24M | — |
+| 2 | Kidnapped by SNAKE Girls 🐍 | 4ZuIM25tR8k | 23M | — |
+| 3 | My CRUSH is a MAFIA Boss's Daughter 😳💘 | umwuwS0Wfy4 | 22M | — |
+| 4 | BLUE 💙 vs PINK 🩷 | 2KBToFfZ4BU | 21M | — |
+| 5 | Butcher's Knife 🔪 | 7doKZguh454 | 20M | — |
+| 6 | Born Into a SUPERHERO Family 🦸 | Bbz4TNhaQUI | 19M | — |
+| 7 | ONLY Girl is My Roommate! 😳 | ycj7IUyjCd8 | 19M | — |
+| 8 | Upgrading to ELEMENTAL Iron Man 🦸‍♂️⚡️ | 42NSiQqK768 | 18M | 13,981,810 (vidIQ's top) |
+| 9 | Haunted Seat 😰 | w5GsZoLweG8 | 17M | — |
+| 10 | NEVER Mix Spinner Colors 🌈🌀 | wi2I09KIfzg | 17M | — |
+Others: My IQ Went From ZERO to INFINITY 🧠 tNpO6HS6IWo 17M (#11; vidIQ 10.88M); CUSTOM SUPERHERO Hearts ❤️‍🔥🦸 uKn6Yga3b40 17M (#12; vidIQ 12.95M). "Hiding Your FACE is Illegal" and "Being a GENIUS is a Crime" are not in the top 45 shown (all ≥10M), so <10M (exact on watch pages below).
+Note: vidIQ's top (42NSiQqK768, 14M) is only #8 on YouTube; 7 older Shorts at 17–24M were outside vidIQ's 48-upload window. Many top titles are crush / boys-vs-girls / kidnapped-by-girls themes (brand-fit risk). Subs 1.59M→2.11M.
+
+## C39 ToasterRants (@ToasterRantsYT) — Verified, 393K subscribers, 96 videos
+| # | Title | ID | YouTube views (as shown) | vidIQ (snapshot 22 Dec) |
+|---|---|---|---|---|
+| 1 | The Five Second Rule is Real 🤯 | 6Mz-Eygrhwc | 12M | 12,780,558 |
+| 2 | EVERYONE GETS 3 LIVES ❤️ | a4xR-sx3mwg | 9.1M | 9,129,941 |
+| 3 | W Fortnite CEO🙏🗿 #robloxrant #rblx #funny | 7ik3QRbK1SQ | 4.6M | — (old meme Short) |
+| 4 | MrBeast said what?!😭🙏 #roblox #rblx #robloxrant | 45J8cEAf4CA | 4.1M | — |
+| 5 | #filterchallenge | DTqgf2uiogU | 4.1M | — |
+| 6 | If You Sneeze, You Disappear 🤧 | FtH4HbyIPhE | 4.1M | 4,151,502 |
+| 7 | #filterchallenge | 6rpAUuc-PTs | 3.8M | — |
+| 8 | I Told My Brother To Get Lost 😪 | cA98aNi5xsk | 3M | 3,081,190 |
+| 9 | #filterchallenge | F8Nct-MFpN8 | 2.5M | — |
+| 10 | #guess | 9eGyRN_0Yrk | 2.4M | — |
+Others: My Grandma Lives in My Pocket 🤶 96uw945BI44 1.3M (#16; vidIQ 1,343,218); Never Turn Off Your Porch Light On Halloween 🎃 1.2M (vidIQ 1.29M); Money Really Grows On Trees 💸 873K; Everyone Gets 100 Jumps 🤯 450K.
+Note: vidIQ's numbers for this channel match YouTube (snapshot is from 22 Dec). vidIQ's list was stories only; YouTube's top 10 also holds 6 older meme/#filterchallenge/#guess Shorts (2.4–4.6M). Only 4 rule stories passed 1M.
+
+
+## C40 cannonanimates (@cannonanimates) — Verified, 206K subscribers, 81 videos
+| # | Title (hashtags "#roblox #viral #shorts" dropped) | ID | YouTube views (as shown) | vidIQ (snapshot 22–23 Nov) |
+|---|---|---|---|---|
+| 1 | The Kid Who Could Phase Through Anything | 8WEm8GKMT4w | 21M | 21.22M (vidIQ's top) |
+| 2 | He Could See One Word Above Everyone's Head | K8vEef5_yVU | 16M | — (watch page 23 Dec: 16,644,833; transcribed C40) |
+| 3 | The Boy Who Could Borrow People's Talent | BFR-sN4jwJQ | 15M | — (watch page: 15,435,387; transcribed C40) |
+| 4 | Everything He Touched Turned to Gold | muQQI05Ns10 | 9.8M | — |
+| 5 | In This World, Mirrors Showed People's Happiest Moment | GyWVIAIqRYI | 9.7M | — (already in repo as C4-GyWVIAIqRYI) |
+| 6 | The Kid Who Could Take Away Pain | BWifO6rpyIM | 9.7M | — |
+| 7 | Everyone Could Replay Their Memories | cGqSIDJAkz0 | 8.5M | — |
+| 8 | The Boy Who Could Become Any Material | d0WnD1qUNBk | 7.9M | — |
+| 9 | He Could Return After Every Death | 5CoJtks9yQk | 7.1M | — |
+| 10 | The World Where Spirit Beasts Determine Power (Part 1) | bgZX1mZZVZA | 6.5M | — |
+(11: In This World, Everyone Can Turn Off Fear RXKmb4RZcC4 6.1M; 12: In This Town, A Game Of Tag Is Deadly💀 Miqjydp1ulM 5.5M = repo V33; 13: He Could See A Different Number Above Everyone's Head SGn12StrN1M 5.4M.)
+Note: 9 of the top 10 are the short "The Boy/Kid Who Could …" / "He Could …" power-character format (0:35–0:57), not "In this world" rule stories; the 2:00+ "In This Town…" rule stories sit lower (Spirit Beasts parts 6.5M/4M/2.9M, One Rule 2.7M, Giant Clock 2.2M). Older "#robloxrant" horror-mascot rants (Slenderman, Lily Lovebraids, Huggy Wuggy) peak at 2.1M. Subs 192K→206K since 22 Nov.
+
+## C41 Unlucky Guy (@UnluckyGuyStories) — 598K subscribers, 195 videos
+| # | Title | ID | YouTube views (as shown) | vidIQ (snapshot 8 Nov) |
+|---|---|---|---|---|
+| 1 | Never Run To The Ice Cream Truck At Night 😱 | lLT_2qEVnUk | 5.8M | 5.79M (vidIQ's top; transcribed C41) |
+| 2 | Nobody Has Left This School In 100 Years.. 💀 | FhggOFN3Nlk | 5.7M | — (watch page 23 Dec: 5,718,738; transcribed C41) |
+| 3 | You Have 60 Seconds To Get Out Of School 😱 | pn5IBoPk0mw | 5.5M | — |
+| 4 | His Pet Rock Showed Its TRUE Form 🤯 | ZPH1dM5eJVE | 2.8M | — |
+| 5 | His Drawing Comes Alive When He's In Danger 🤯 | 6OxdSL-Se5s | 2.4M | — |
+| 6 | Tooth Fairy 🦷 | a6dx1zZdtzM | 2.2M | — |
+| 7 | Buddy 🐻 | oOPyny5CbaU | 2.2M | — |
+| 8 | Where Would You Stay If All The Adults Disappeared? | vz7AV_SkDbg | 1.9M | — |
+| 9 | The Scarecrow Counts The Kids 🌾 | bxGlDXw6vzE | 1.8M | — |
+| 10 | The Mailman Delivers Your Last Day ✉️ | iQOLPm9DMd0 | 1.8M | — |
+(11: The Babysitter 🎀 Pi-ihvGNFlA 1.5M; 12: Your Superpower Is The First Thing You Drew ✏️ wMrKGNCEJlA 1.4M; 13: My Dog Growls At An Empty Corner Every Night 😨 bKpZAJndoOE 1.4M.)
+Note: only 3 Shorts pass 5M and all three are school/night horror; the rest are ≤2.8M. Title families: "His X Showed Its TRUE Form 🤯", "X SAVED Him At The Last SECOND 😱", "Which … Would You Choose? 🤔" (choice bait), and short noun titles with one emoji ("Tooth Fairy 🦷", "Buddy 🐻", "Hall Pass 🚪") that look like the newer world-rule stories. Subs 540K (8 Nov) → 598K; vidIQ's 8 Nov snapshot misses everything after that date.

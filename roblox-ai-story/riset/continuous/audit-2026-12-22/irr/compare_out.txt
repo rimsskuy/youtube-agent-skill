@@ -1,0 +1,78 @@
+Gneef c1 48 c2 41 match 35 P 0.85 R 0.73 F1 0.79 kappa tipe 0.52 (agree 0.60, n=35)
+  beda tipe: {('SD', 'SC'): 1, ('DU', 'AL'): 3, ('AL', 'DU'): 1, ('SC', 'SD'): 1, ('DU', 'IR'): 1, ('DU', 'CB'): 1, ('IR', 'DU'): 2, ('SC', 'DU'): 2, ('IR', 'CB'): 1, ('SC', 'OT'): 1}
+  hanya c1: [('ohWBYV0Nd2k', 28, 'DU'), ('ohWBYV0Nd2k', 59, 'DU'), ('4J9jkz03LyM', 16, 'DU'), ('4J9jkz03LyM', 40, 'SC'), ('4J9jkz03LyM', 106, 'DU'), ('NMUYzlVO9-E', 138, 'CB'), ('GEY1G8ewak8', 72, 'DU'), ('GEY1G8ewak8', 87, 'DU'), ('GEY1G8ewak8', 97, 'SC'), ('GEY1G8ewak8', 125, 'SC'), ('412lMN2Z1ts', 43, 'DU'), ('412lMN2Z1ts', 94, 'MR'), ('hBRQZ70F-fw', 153, 'AL')]
+  hanya c2: [('ohWBYV0Nd2k', 80, 'IR'), ('4J9jkz03LyM', 123, 'CB'), ('GEY1G8ewak8', 145, 'CB'), ('412lMN2Z1ts', 159, 'CB'), ('412lMN2Z1ts', 176, 'IR'), ('Wb65YXFMrXE', 97, 'SC')]
+Rilo c1 23 c2 30 match 21 P 0.70 R 0.91 F1 0.79 kappa tipe 0.66 (agree 0.71, n=21)
+  beda tipe: {('CB', 'OT'): 1, ('SC', 'SD'): 2, ('SC', 'DU'): 1, ('CB', 'DU'): 1, ('DU', 'OT'): 1}
+  hanya c1: [('4TqIsm8VX4w', 74, 'DU'), ('d7LtT2E8VUM', 0, 'SD')]
+  hanya c2: [('1Kgv0B37uks', 19, 'SC'), ('10zCy5GbpAs', 144, 'CB'), ('4TqIsm8VX4w', 130, 'IR'), ('9IrDGlYQCEY', 144, 'IR'), ('BQ-dw4x1Eqo', 8, 'DU'), ('d7LtT2E8VUM', 147, 'CB'), ('jkwXzwjxUAc', 110, 'DU'), ('y_fewx-cBug', 8, 'SD'), ('y_fewx-cBug', 75, 'DU')]
+Semua c1 71 c2 71 match 56 P 0.79 R 0.79 F1 0.79 kappa tipe 0.58 (agree 0.64, n=56)
+  beda tipe: {('SD', 'SC'): 1, ('DU', 'AL'): 3, ('AL', 'DU'): 1, ('SC', 'SD'): 3, ('DU', 'IR'): 1, ('DU', 'CB'): 1, ('IR', 'DU'): 2, ('SC', 'DU'): 3, ('IR', 'CB'): 1, ('SC', 'OT'): 1, ('CB', 'OT'): 1, ('CB', 'DU'): 1, ('DU', 'OT'): 1}
+  hanya c1: [('ohWBYV0Nd2k', 28, 'DU'), ('ohWBYV0Nd2k', 59, 'DU'), ('4J9jkz03LyM', 16, 'DU'), ('4J9jkz03LyM', 40, 'SC'), ('4J9jkz03LyM', 106, 'DU'), ('NMUYzlVO9-E', 138, 'CB'), ('GEY1G8ewak8', 72, 'DU'), ('GEY1G8ewak8', 87, 'DU'), ('GEY1G8ewak8', 97, 'SC'), ('GEY1G8ewak8', 125, 'SC'), ('412lMN2Z1ts', 43, 'DU'), ('412lMN2Z1ts', 94, 'MR'), ('hBRQZ70F-fw', 153, 'AL'), ('4TqIsm8VX4w', 74, 'DU'), ('d7LtT2E8VUM', 0, 'SD')]
+  hanya c2: [('ohWBYV0Nd2k', 80, 'IR'), ('4J9jkz03LyM', 123, 'CB'), ('GEY1G8ewak8', 145, 'CB'), ('412lMN2Z1ts', 159, 'CB'), ('412lMN2Z1ts', 176, 'IR'), ('Wb65YXFMrXE', 97, 'SC'), ('1Kgv0B37uks', 19, 'SC'), ('10zCy5GbpAs', 144, 'CB'), ('4TqIsm8VX4w', 130, 'IR'), ('9IrDGlYQCEY', 144, 'IR'), ('BQ-dw4x1Eqo', 8, 'DU'), ('d7LtT2E8VUM', 147, 'CB'), ('jkwXzwjxUAc', 110, 'DU'), ('y_fewx-cBug', 8, 'SD'), ('y_fewx-cBug', 75, 'DU')]
+hook kappa 0.87 agree 0.90 n=20
+  hook beda: [('Zeniths', 'e', 'h'), ('Empty Lantern', 'g', 'e')]
+novelty kappa 0.62 agree 0.75 n=12
+novelty weighted kappa 0.70
+  novelty beda: [('Hexed', 'daur', 'campuran'), ('No Speaking', 'daur', 'campuran'), ('A Rotating World', 'baru', 'campuran')]
+  sebaran c1 Counter({'daur': 6, 'baru': 3, 'campuran': 3}) c2 Counter({'campuran': 6, 'daur': 4, 'baru': 2})
+twist G Zeniths c1 65.0 c2 55 | rev c1 90.0 c2 93
+twist G 5 Second Rule c1 56.0 c2 51 | rev c1 73.0 c2 88
+twist G Ugly c1 58.0 c2 61 | rev c1 86.0 c2 91
+twist G Hexed c1 61.0 c2 62 | rev c1 79.0 c2 89
+twist G The Upgrade c1 73.0 c2 74 | rev c1 86.0 c2 88
+twist G Light Of Life c1 39.0 c2 30 | rev c1 90.0 c2 92
+twist G The Mars Project c1 64.0 c2 41 | rev c1 79.0 c2 85
+twist G No Speaking c1 48.0 c2 38 | rev c1 81.0 c2 90
+twist G Old Souls c1 55.0 c2 48 | rev c1 84.0 c2 86
+twist G Game Over c1 77.0 c2 33 | rev c1 93.0 c2 96
+twist G A Rotating World c1 64.0 c2 46 | rev c1 91.0 c2 95
+twist G Marbles c1 49.0 c2 53 | rev c1 80.0 c2 89
+twist R Say Someone's Name c1 75.0 c2 60 | rev c1 None c2 92
+twist R Ninth Bell c1 62.0 c2 64 | rev c1 None c2 82
+twist R Worst Egg c1 58.0 c2 60 | rev c1 None c2 97
+twist R Empty Lantern c1 59.0 c2 65 | rev c1 None c2 90
+twist R Scarecrow c1 81.0 c2 82 | rev c1 None c2 97
+twist R Cave World c1 81.0 c2 87 | rev c1 None c2 91
+twist R Never Stop Digging c1 56.0 c2 58 | rev c1 None c2 97
+twist R Zero Kill Knight c1 71.0 c2 36 | rev c1 None c2 88
+MAD twist G 11.2 median 8.0
+MAD twist R 8.6 median 4.1
+MAD twist semua 10.2
+MAD rev (Gneef) 5.9 median 4.9
+twist <=10 poin: 14/20
+G jokes/menit median c1 1.27 c2 1.15 | jokes/video median c1 3.5 c2 3.0
+G twist median c1 60 c2 49
+G rev median c1 85 c2 89
+G lelucon pertama median dtk c1 24 c2 24
+G c1 n 48 di 70-80%: 1 sebelum twist 29 (60%)
+G c2 n 41 di 70-80%: 1 sebelum twist 20 (49%)
+G c1 komposisi tipe {'DU': 15, 'SC': 10, 'CB': 8, 'AL': 6, 'IR': 5, 'SD': 2, 'OT': 1, 'MR': 1}
+G c2 komposisi tipe {'CB': 12, 'DU': 8, 'AL': 7, 'SC': 5, 'IR': 5, 'OT': 2, 'SD': 2}
+R jokes/menit median c1 0.84 c2 1.45 | jokes/video median c1 2.0 c2 3.5
+R twist median c1 66 c2 62
+R lelucon pertama median dtk c1 14 c2 17.0
+R c1 n 23 di 70-80%: 1 sebelum twist 17 (74%)
+R c2 n 30 di 70-80%: 0 sebelum twist 17 (57%)
+R c1 komposisi tipe {'SC': 7, 'CB': 4, 'SD': 4, 'AL': 3, 'DU': 3, 'OT': 1, 'IR': 1}
+R c2 komposisi tipe {'SD': 6, 'DU': 6, 'SC': 5, 'CB': 4, 'AL': 3, 'OT': 3, 'IR': 3}
+per-video G Zeniths 7 6
+per-video G 5 Second Rule 6 4
+per-video G Ugly 4 4
+per-video G Hexed 7 6
+per-video G The Upgrade 5 2
+per-video G Light Of Life 0 0
+per-video G The Mars Project 3 3
+per-video G No Speaking 3 3
+per-video G Old Souls 2 2
+per-video G Game Over 2 2
+per-video G A Rotating World 3 2
+per-video G Marbles 6 7
+per-video R Say Someone's Name 6 7
+per-video R Ninth Bell 2 3
+per-video R Worst Egg 4 4
+per-video R Empty Lantern 2 3
+per-video R Scarecrow 0 1
+per-video R Cave World 6 6
+per-video R Never Stop Digging 1 2
+per-video R Zero Kill Knight 2 4
