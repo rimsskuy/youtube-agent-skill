@@ -1,0 +1,883 @@
+{
+ "Gneef": {
+  "n_videos": 48,
+  "n_jokes": 203,
+  "jokes_per_video_q": [
+   3.0,
+   4.0,
+   5.0
+  ],
+  "jokes_per_min_q": [
+   1.04,
+   1.42,
+   2.01
+  ],
+  "first_joke_s_q": [
+   8.0,
+   15.5,
+   40.5
+  ],
+  "share_first25": 0.305,
+  "share_before_main_twist": 0.542,
+  "share_before_first_reveal": 0.453,
+  "zone70_85": 15,
+  "zone70_80": 7,
+  "deciles": [
+   27,
+   21,
+   24,
+   18,
+   15,
+   11,
+   9,
+   7,
+   17,
+   54
+  ],
+  "videos_joke_after_final": 43,
+  "types_after_final": [
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB*",
+   "CB*",
+   "CB*",
+   "CB*",
+   "CB*",
+   "CB*",
+   "CB*",
+   "CB*",
+   "CB*",
+   "CB*",
+   "CB*",
+   "CB*",
+   "CB*",
+   "CB*",
+   "CB*",
+   "CB*",
+   "CB*",
+   "CB*",
+   "CB*",
+   "IR",
+   "IR",
+   "IR",
+   "IR",
+   "SC"
+  ],
+  "types": {
+   "CB": 74,
+   "AL": 36,
+   "SC": 27,
+   "SD": 24,
+   "DU": 23,
+   "IR": 19
+  },
+  "type_pct": {
+   "CB": 36,
+   "AL": 18,
+   "SC": 13,
+   "SD": 12,
+   "DU": 11,
+   "IR": 9
+  },
+  "groups": {
+   "CB": 74,
+   "AL": 36,
+   "SC+SD": 51,
+   "DU+IR": 42
+  },
+  "spearman_jpm_views": {
+   "n": 37,
+   "rho": -0.016,
+   "p_perm": 0.927
+  },
+  "first_reveal_pct_q": [
+   36.29,
+   44.06,
+   51.44
+  ],
+  "main_twist_pct_q": [
+   54.64,
+   60.71,
+   69.8
+  ],
+  "final_reversal_pct_q": [
+   83.33,
+   88.03,
+   89.87
+  ],
+  "main_twist_in_53_68": 26,
+  "final_in_81_91": 37
+ },
+ "Gneef (tanpa penutup haru)": {
+  "n_videos": 48,
+  "n_jokes": 184,
+  "jokes_per_video_q": [
+   2.75,
+   3.0,
+   5.0
+  ],
+  "jokes_per_min_q": [
+   0.97,
+   1.2,
+   1.75
+  ],
+  "first_joke_s_q": [
+   8.0,
+   15.0,
+   32.25
+  ],
+  "share_first25": 0.337,
+  "share_before_main_twist": 0.598,
+  "share_before_first_reveal": 0.5,
+  "zone70_85": 15,
+  "zone70_80": 7,
+  "deciles": [
+   27,
+   21,
+   24,
+   18,
+   15,
+   11,
+   9,
+   7,
+   17,
+   35
+  ],
+  "videos_joke_after_final": 31,
+  "types_after_final": [
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "IR",
+   "IR",
+   "IR",
+   "IR",
+   "SC"
+  ],
+  "types": {
+   "CB": 55,
+   "AL": 36,
+   "SC": 27,
+   "SD": 24,
+   "DU": 23,
+   "IR": 19
+  },
+  "type_pct": {
+   "CB": 30,
+   "AL": 20,
+   "SC": 15,
+   "SD": 13,
+   "DU": 12,
+   "IR": 10
+  },
+  "groups": {
+   "CB": 55,
+   "AL": 36,
+   "SC+SD": 51,
+   "DU+IR": 42
+  },
+  "spearman_jpm_views": {
+   "n": 37,
+   "rho": -0.021,
+   "p_perm": 0.905
+  },
+  "first_reveal_pct_q": [
+   36.29,
+   44.06,
+   51.44
+  ],
+  "main_twist_pct_q": [
+   54.64,
+   60.71,
+   69.8
+  ],
+  "final_reversal_pct_q": [
+   83.33,
+   88.03,
+   89.87
+  ],
+  "main_twist_in_53_68": 26,
+  "final_in_81_91": 37
+ },
+ "Rilo": {
+  "n_videos": 45,
+  "n_jokes": 195,
+  "jokes_per_video_q": [
+   2.0,
+   5,
+   5.0
+  ],
+  "jokes_per_min_q": [
+   0.86,
+   1.88,
+   3.03
+  ],
+  "first_joke_s_q": [
+   5.0,
+   10.5,
+   35.5
+  ],
+  "share_first25": 0.344,
+  "share_before_main_twist": 0.626,
+  "share_before_first_reveal": 0.585,
+  "zone70_85": 14,
+  "zone70_80": 7,
+  "deciles": [
+   37,
+   17,
+   21,
+   21,
+   12,
+   12,
+   7,
+   7,
+   21,
+   40
+  ],
+  "videos_joke_after_final": 34,
+  "types_after_final": [
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB*",
+   "CB*",
+   "CB*",
+   "CB*",
+   "CB*",
+   "CB*",
+   "CB*",
+   "CB*",
+   "IR",
+   "SC",
+   "SC",
+   "SD"
+  ],
+  "types": {
+   "CB": 64,
+   "SD": 41,
+   "SC": 40,
+   "AL": 31,
+   "IR": 14,
+   "DU": 5
+  },
+  "type_pct": {
+   "CB": 33,
+   "SD": 21,
+   "SC": 21,
+   "AL": 16,
+   "IR": 7,
+   "DU": 3
+  },
+  "groups": {
+   "DU+IR": 19,
+   "SC+SD": 81,
+   "CB": 64,
+   "AL": 31
+  },
+  "spearman_jpm_views": {
+   "n": 40,
+   "rho": 0.002,
+   "p_perm": 0.99
+  },
+  "first_reveal_pct_q": [
+   46.75,
+   58.11,
+   68.35
+  ],
+  "main_twist_pct_q": [
+   55.95,
+   68.35,
+   76.19
+  ],
+  "final_reversal_pct_q": [
+   81.66,
+   86.71,
+   89.68
+  ],
+  "main_twist_in_53_68": 16,
+  "final_in_81_91": 25
+ },
+ "Rilo (tanpa penutup haru)": {
+  "n_videos": 45,
+  "n_jokes": 186,
+  "jokes_per_video_q": [
+   2.0,
+   5,
+   5.0
+  ],
+  "jokes_per_min_q": [
+   0.82,
+   1.86,
+   3.03
+  ],
+  "first_joke_s_q": [
+   5.0,
+   8.5,
+   33.75
+  ],
+  "share_first25": 0.36,
+  "share_before_main_twist": 0.656,
+  "share_before_first_reveal": 0.613,
+  "zone70_85": 14,
+  "zone70_80": 7,
+  "deciles": [
+   37,
+   17,
+   21,
+   21,
+   12,
+   12,
+   7,
+   7,
+   21,
+   31
+  ],
+  "videos_joke_after_final": 29,
+  "types_after_final": [
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "IR",
+   "SC",
+   "SC",
+   "SD"
+  ],
+  "types": {
+   "CB": 55,
+   "SD": 41,
+   "SC": 40,
+   "AL": 31,
+   "IR": 14,
+   "DU": 5
+  },
+  "type_pct": {
+   "CB": 30,
+   "SD": 22,
+   "SC": 22,
+   "AL": 17,
+   "IR": 8,
+   "DU": 3
+  },
+  "groups": {
+   "DU+IR": 19,
+   "SC+SD": 81,
+   "CB": 55,
+   "AL": 31
+  },
+  "spearman_jpm_views": {
+   "n": 40,
+   "rho": 0.003,
+   "p_perm": 0.982
+  },
+  "first_reveal_pct_q": [
+   46.75,
+   58.11,
+   68.35
+  ],
+  "main_twist_pct_q": [
+   55.95,
+   68.35,
+   76.19
+  ],
+  "final_reversal_pct_q": [
+   81.66,
+   86.71,
+   89.68
+  ],
+  "main_twist_in_53_68": 16,
+  "final_in_81_91": 25
+ },
+ "SensBlox": {
+  "n_videos": 3,
+  "n_jokes": 11,
+  "jokes_per_video_q": [
+   3.5,
+   4,
+   4.0
+  ],
+  "jokes_per_min_q": [
+   1.64,
+   1.76,
+   1.83
+  ],
+  "first_joke_s_q": [
+   9.5,
+   17,
+   17.5
+  ],
+  "share_first25": 0.364,
+  "share_before_main_twist": 0.545,
+  "share_before_first_reveal": 0.545,
+  "zone70_85": 0,
+  "zone70_80": 0,
+  "deciles": [
+   1,
+   2,
+   2,
+   1,
+   0,
+   0,
+   1,
+   0,
+   1,
+   3
+  ],
+  "videos_joke_after_final": 3,
+  "types_after_final": [
+   "CB",
+   "CB",
+   "CB*"
+  ],
+  "types": {
+   "SC": 4,
+   "SD": 3,
+   "CB": 3,
+   "AL": 1
+  },
+  "type_pct": {
+   "SC": 36,
+   "SD": 27,
+   "CB": 27,
+   "AL": 9
+  },
+  "groups": {
+   "AL": 1,
+   "SC+SD": 7,
+   "CB": 3
+  },
+  "spearman_jpm_views": null,
+  "first_reveal_pct_q": [
+   45.64,
+   47.9,
+   51.11
+  ],
+  "main_twist_pct_q": [
+   52.17,
+   54.33,
+   67.08
+  ],
+  "final_reversal_pct_q": [
+   79.92,
+   81.89,
+   84.22
+  ],
+  "main_twist_in_53_68": 1,
+  "final_in_81_91": 2
+ },
+ "SensBlox (tanpa penutup haru)": {
+  "n_videos": 3,
+  "n_jokes": 10,
+  "jokes_per_video_q": [
+   3.0,
+   4,
+   4.0
+  ],
+  "jokes_per_min_q": [
+   1.39,
+   1.76,
+   1.83
+  ],
+  "first_joke_s_q": [
+   9.5,
+   17,
+   17.5
+  ],
+  "share_first25": 0.4,
+  "share_before_main_twist": 0.6,
+  "share_before_first_reveal": 0.6,
+  "zone70_85": 0,
+  "zone70_80": 0,
+  "deciles": [
+   1,
+   2,
+   2,
+   1,
+   0,
+   0,
+   1,
+   0,
+   1,
+   2
+  ],
+  "videos_joke_after_final": 2,
+  "types_after_final": [
+   "CB",
+   "CB"
+  ],
+  "types": {
+   "SC": 4,
+   "SD": 3,
+   "CB": 2,
+   "AL": 1
+  },
+  "type_pct": {
+   "SC": 40,
+   "SD": 30,
+   "CB": 20,
+   "AL": 10
+  },
+  "groups": {
+   "AL": 1,
+   "SC+SD": 7,
+   "CB": 2
+  },
+  "spearman_jpm_views": null,
+  "first_reveal_pct_q": [
+   45.64,
+   47.9,
+   51.11
+  ],
+  "main_twist_pct_q": [
+   52.17,
+   54.33,
+   67.08
+  ],
+  "final_reversal_pct_q": [
+   79.92,
+   81.89,
+   84.22
+  ],
+  "main_twist_in_53_68": 1,
+  "final_in_81_91": 2
+ },
+ "Gneef hit >=10jt": {
+  "n": 9,
+  "jpm": [
+   0.69,
+   0.7,
+   1.02,
+   1.1,
+   1.1,
+   1.33,
+   1.43,
+   1.52,
+   3.06
+  ],
+  "first_joke_s": [
+   8,
+   8,
+   8,
+   24,
+   33,
+   40,
+   42,
+   59,
+   61
+  ]
+ },
+ "Gneef lelucon<=20dtk vs tidak (median views)": {
+  "n_early": 21,
+  "med_early": 4178782,
+  "n_late": 16,
+  "med_late": 6386031.5
+ },
+ "sampel IRR Gneef": {
+  "n_videos": 12,
+  "n_jokes": 43,
+  "jokes_per_video_q": [
+   3.0,
+   3.0,
+   5.0
+  ],
+  "jokes_per_min_q": [
+   1.03,
+   1.15,
+   1.7
+  ],
+  "first_joke_s_q": [
+   8.0,
+   31.5,
+   59.0
+  ],
+  "share_first25": 0.302,
+  "share_before_main_twist": 0.512,
+  "share_before_first_reveal": 0.395,
+  "zone70_85": 5,
+  "zone70_80": 2,
+  "deciles": [
+   4,
+   4,
+   7,
+   2,
+   3,
+   1,
+   3,
+   2,
+   3,
+   14
+  ],
+  "videos_joke_after_final": 12,
+  "types_after_final": [
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB*",
+   "CB*",
+   "CB*",
+   "CB*",
+   "IR"
+  ],
+  "types": {
+   "CB": 16,
+   "AL": 11,
+   "SC": 6,
+   "DU": 5,
+   "IR": 3,
+   "SD": 2
+  },
+  "type_pct": {
+   "CB": 37,
+   "AL": 26,
+   "SC": 14,
+   "DU": 12,
+   "IR": 7,
+   "SD": 5
+  },
+  "groups": {
+   "SC+SD": 8,
+   "DU+IR": 8,
+   "CB": 16,
+   "AL": 11
+  },
+  "spearman_jpm_views": {
+   "n": 8,
+   "rho": -0.595,
+   "p_perm": 0.135
+  },
+  "first_reveal_pct_q": [
+   40.69,
+   44.19,
+   46.84
+  ],
+  "main_twist_pct_q": [
+   53.65,
+   62.51,
+   66.6
+  ],
+  "final_reversal_pct_q": [
+   86.0,
+   88.57,
+   90.22
+  ],
+  "main_twist_in_53_68": 6,
+  "final_in_81_91": 10
+ },
+ "sampel IRR Rilo": {
+  "n_videos": 8,
+  "n_jokes": 29,
+  "jokes_per_video_q": [
+   2.5,
+   4.0,
+   5.0
+  ],
+  "jokes_per_min_q": [
+   1.05,
+   1.66,
+   2.2
+  ],
+  "first_joke_s_q": [
+   11.0,
+   15.5,
+   47.5
+  ],
+  "share_first25": 0.31,
+  "share_before_main_twist": 0.586,
+  "share_before_first_reveal": 0.448,
+  "zone70_85": 2,
+  "zone70_80": 0,
+  "deciles": [
+   4,
+   4,
+   2,
+   2,
+   1,
+   2,
+   1,
+   0,
+   5,
+   8
+  ],
+  "videos_joke_after_final": 7,
+  "types_after_final": [
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB",
+   "CB*",
+   "IR",
+   "SC",
+   "SD"
+  ],
+  "types": {
+   "CB": 10,
+   "AL": 5,
+   "SD": 4,
+   "SC": 4,
+   "DU": 3,
+   "IR": 3
+  },
+  "type_pct": {
+   "CB": 34,
+   "AL": 17,
+   "SD": 14,
+   "SC": 14,
+   "DU": 10,
+   "IR": 10
+  },
+  "groups": {
+   "AL": 5,
+   "CB": 10,
+   "SC+SD": 8,
+   "DU+IR": 6
+  },
+  "spearman_jpm_views": {
+   "n": 7,
+   "rho": 0.036,
+   "p_perm": 0.967
+  },
+  "first_reveal_pct_q": [
+   45.55,
+   53.19,
+   55.06
+  ],
+  "main_twist_pct_q": [
+   60.19,
+   68.01,
+   82.09
+  ],
+  "final_reversal_pct_q": [
+   77.66,
+   82.54,
+   87.48
+  ],
+  "main_twist_in_53_68": 4,
+  "final_in_81_91": 3
+ }
+}

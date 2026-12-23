@@ -555,11 +555,11 @@ Catatan kekuatan bukti: angka kata/wpm/kalimat dihitung mesin dari 48 transkrip;
 | 4 | Narator masuk | ≤ 14% / ≤ 22 | 15–35 | 2–3 | "I/my" + posisinya di sistem (terendah, satu-satunya tanpa X, kelemahan yang nanti berguna). Di sinilah pola "kecuali aku" Format G. Nama Arka opsional (§15.7). |
 | 5 | Orang dipertaruhkan + rutinitas | ≤ 17% / ≤ 27 | 50–80 | 5–8 | Sahabat, adik, ayah/ibu, atau pemeran tetap kita (§16.5), diperkenalkan dengan kalimat kita sendiri (bentuk Gneef "My best friend <Nama>" jangan dijadikan pola tetap); satu **rutinitas berdua** yang konkret (callback akhir); satu janji atau kalimat khas tokoh. |
 | 6 | Pemicu | 27% (20–32) / 32–51 | 80–110 | 8–12 | "Then one <hari/malam>…", "Until one…", jangkar waktu ("Last week", "This year"), atau tenggat ulang tahun. Bahaya ditunjukkan pada orang lain dulu. |
-| 7 | Ungkapan pertama | 40% (32–45) / 51–72 | — | — | **Detail konkret yang salah** + kalimat sadar (fungsi "Wait," / "That's when …"; kata bebas). Narator mulai menyelidiki. |
+| 7 | Ungkapan pertama | 44% (36–51) / 58–82 (v2 96 video; angka lama 40% (32–45)) | — | — | **Detail konkret yang salah** + kalimat sadar (fungsi "Wait," / "That's when …"; kata bebas). Narator mulai menyelidiki. |
 | 8 | Rencana/penyelidikan | 45–61% / 72–98 | 130–170 | 14–18 | Rencana dengan sekutu, satu janji ("I promise."), bukti kedua. Re-hook tiap 10–15 dtk (pertanyaan baru, bunyi, ganti tempat). |
 | 9 | Twist utama | **61% (53–68)** / 85–109 | — | — | Pilih satu: pengkhianatan orang dipercaya + permintaan maaf (30/48), hukum dipalsukan penguasa (16), identitas (11), narator penyebab (10), hukum ditafsir ulang (10). Pengkhianatan maks. 1 dari 3 video berturut-turut (§16.4). Posisi boleh keluar rentang kalau cerita butuh (Gneef 39–80%; Sorry 34%, 21,6 jt). Ucapkan dalam ≤ 2 kalimat pendek. |
-| 10 | Klimaks | 61–86% / 98–138 | 150–180 | 16–22 | Kalimat rencana (fungsi "Okay, think." Gneef; untuk Arka pakai "Noted." + pinTap atau kalimat sendiri) → narator memakai **sifat/benda dari beat 3** atau membalik hukum ke penjahat (26/48). 1–3 kata bunyi sebagai kalimat sendiri. Tanpa lelucon baru di 70–85% (§16.1). |
-| 11 | Pembalikan terakhir | **86% (81–91)** / 130–146 | — | — | Harga yang dibayar, balasan penjahat, atau info baru (40/48 punya). |
+| 10 | Klimaks | 61–86% / 98–138 | 150–180 | 16–22 | Kalimat rencana (fungsi "Okay, think." Gneef; untuk Arka pakai "Noted." + pinTap atau kalimat sendiri) → narator memakai **sifat/benda dari beat 3** atau membalik hukum ke penjahat (26/48). 1–3 kata bunyi sebagai kalimat sendiri. 70–80% tanpa lelucon baru; 80–85% hanya bayaran tanam (CB) yang menyelesaikan klimaks atau 1 kalimat penjahat (§16.1 butir 4). |
+| 11 | Pembalikan terakhir | **88% (83–90)**; pita 81–91 tetap (37/48) / 130–146 | — | — | Harga yang dibayar, balasan penjahat, atau info baru (40/48 punya). |
 | 12 | Resolusi + kalimat akhir | 86–100% / 138–160 | 60–100 | 6–10 | 1–3 kalimat akibat, lalu **kalimat terakhir 4–10 kata yang memakai ulang frasa beat 1/3/5** (44/48). Fungsi yang terbukti: perubahan waktu ("… Now …"), balasan permintaan maaf yang membalik kalimat si pengkhianat, perbandingan dulu/sekarang. Tulis dengan kata kita; bentuk Gneef "Sorry, <Nama>. …" jangan dipakai verbatim. Boleh 1 kalimat callback lucu/ironis (§16.1). Tanpa CTA. |
 
 **Daftar cek terukur Format G v2** (semua harus lulus sebelum rekam suara):
@@ -567,7 +567,7 @@ Catatan kekuatan bukti: angka kata/wpm/kalimat dihitung mesin dari 48 transkrip;
 - [ ] Kalimat 1 selesai ≤ 3,5 dtk (44/48); kalimat penjelas hukum pada 1,5–6 dtk (Gneef "You see," 47/48; kata pembuka milik kita); akibat hukum ≤ 10 dtk (29/48, median 7 dtk).
 - [ ] "you" umum hanya di 25% awal (~3 per 100 kata), lalu "I" (~7 per 100 kata).
 - [ ] Kalimat "aku" pertama ≤ 14%; orang dipertaruhkan ≤ 17% (lebih cepat lebih baik: sinyal korelasi terkuat, ρ −0,34 / −0,40, tetapi n = 37 dan bisa kebetulan).
-- [ ] Pemicu 20–32% dengan penanda waktu; ungkapan pertama 32–45%; twist utama 53–68%; pembalikan terakhir 81–91%.
+- [ ] Pemicu 20–32% dengan penanda waktu; ungkapan pertama 36–51%; twist utama 53–68%; pembalikan terakhir 81–91% (median 88%).
 - [ ] 2–5 tanaman; minimal 1 frasa 4–7 kata diucapkan dua kali berjarak ≥ 30 dtk (40/48); solusi klimaks berasal dari tanaman.
 - [ ] Rata-rata 7–10 kata per kalimat; 10–20% kalimat ≤ 3 kata; 0–3 kalimat tanya; 1–4 kata bunyi sebagai kalimat sendiri; 3–8 kata kerja ujaran (said, whispered…).
 - [ ] Nama tokoh 1–2 suku kata; maksimal 3 tokoh bernama selain keluarga.
@@ -613,7 +613,7 @@ Contoh kerangka "Bells 🔔" dan "Full Moon 🌕" di `analisis-naskah-48-gneef.m
 Aturan di bawah ini **tetap berlaku untuk format asalnya**; di Format G diganti seperti ini:
 - **Hook (§8.4 butir 2, NASKAH §1.1):** Format G tidak memakai "aturan + kecuali aku" di hook (narator di 2 kalimat pertama hanya 4/48). Hook = hukum + kalimat penjelas hukum (fungsi "You see,"; kata kita sendiri, §16.5) + akibat ≤ 10 dtk; "kecuali aku" datang di beat 4.
 - **Orang dipertaruhkan (§10.2):** tetap wajib (46/48 punya), tetapi di Format G cukup ≤ 17% durasi (median kalimat ke-12), bukan kalimat 2–4.
-- **Posisi twist (§8.7 butir 1, §10.4, §14.3, NASKAH §5/§8):** Format G = twist utama 53–68% (median 61%) + pembalikan terakhir 81–91% (median 86%).
+- **Posisi twist (§8.7 butir 1, §10.4, §14.3, NASKAH §5/§8):** Format G = twist utama 53–68% (median 61%) + pembalikan terakhir 81–91% (median 88%, coding ulang v2 §16.6).
 - **Tempo (§8.3, §10.1, §13.2):** satu pita 255–290 wpm. Gneef melintasi pita "cepat" dan "cerita-dialog" dengan gaya yang sama (10/48 < 260, 20/48 ≥ 270); jangan memaksa memilih salah satunya. Format F (SensBlox) tetap 185–210.
 - **Penanda SensBlox (§13.1 ketukan 4–5):** "And there's only one rule." sebagai kalimat 2 hanya 3/48, "weird part" 0/48. Jangan dipakai di Format G.
 - **Nama narator (§13.3):** Gneef tidak pernah menyebut nama narator (0/48). Ini bukan bukti bahwa menyebut nama merugikan, hanya bahwa nama tidak diperlukan. Di Format G nama Arka opsional; kalau dipakai, satu kalimat di beat 4. Identitas Arka tetap dibawa wajah, "//", pinTap, dan "Noted." (§12.3).
@@ -630,24 +630,24 @@ Sumber: `riset/continuous/audit-2026-12-22/analisis-naskah-45-rilo.md` (coding s
 
 ## 16. Humor, hook, orisinalitas (23 Des 2026)
 
-Bukti: 100 transkrip dibaca baris per baris (Gneef C34 48, Rilo C35 45, SensBlox C29–C31 3, R6Rants C16–C18 3, Xenost C19 1) + 18 transkrip kanal baru C36–C41. Detail, tabel per video, dan 15 lelucon/10 hook terbaik: `riset/continuous/audit-2026-12-22/analisis-jokes-hook-orisinalitas.md`; data mentah (472 lelucon berkode, 48 premis berlabel) dan skrip: `riset/continuous/audit-2026-12-22/jh/`; kanal baru: `riset/continuous/audit-2026-12-22/kanal-baru-c36-c41.md`.
+Bukti: 100 transkrip dibaca baris per baris (Gneef C34 48, Rilo C35 45, SensBlox C29–C31 3, R6Rants C16–C18 3, Xenost C19 1) + 18 transkrip kanal baru C36–C41. Detail, tabel per video, dan 15 lelucon/10 hook terbaik: `riset/continuous/audit-2026-12-22/analisis-jokes-hook-orisinalitas.md`; data mentah (472 lelucon berkode, 48 premis berlabel) dan skrip: `riset/continuous/audit-2026-12-22/jh/`; kanal baru: `riset/continuous/audit-2026-12-22/kanal-baru-c36-c41.md`. **Coding ulang v2** (definisi §16.6, satu pembaca, tidak buta views): 409 lelucon di 96 video (Gneef 48, Rilo 45, SensBlox 3), data + skrip: `riset/continuous/audit-2026-12-22/jokes2/` (`hasil-v2.md`). Angka §16.1 di bawah sudah memakai v2.
 **Kekuatan bukti:** coding lelucon, tipe hook, dan label kebaruan dilakukan satu pembaca, sebagian setelah melihat views (rawan bias). Korelasi memakai video berumur ≥ 7 hari (Gneef n = 37, Rilo n = 40); |ρ| ≥ 0,33 ≈ p 0,05 untuk satu uji, padahal banyak uji dijalankan. Angka narasi dihitung mesin dari teks transkrip (cap waktu bulat detik), **bukan dari audio**: jeda dan tempo adalah proksi.
 
 ### 16.1 Humor
-Angka: 472 lelucon di 100 video. Per menit (median): Gneef 1,4, Rilo 1,8 (tidak pasti: pembaca kedua menemukan 73% lebih banyak lelucon Rilo di sampel), SensBlox 2,5, R6Rants 5,3, Xenost 14,6. **Kepadatan lelucon tidak berkorelasi dengan views** (ρ +0,07 Gneef, +0,05 Rilo). Tipe terbanyak Gneef (bergantung pembaca; pembaca kedua: callback terbanyak): deadpan 27%, akibat harfiah aturan 16%, gag tokoh samping 14%, ironi 14%, callback 13%. Posisi: 35–40% lelucon di 25% awal, **lembah di 70–80% durasi** (Gneef 7/204, Rilo 9/211), naik lagi di 90–100% (callback/ironi penutup).
+Angka (v2, 409 lelucon di 96 video): per menit (median) Gneef 1,4 (1,42; 1,20 tanpa penutup haru), Rilo 1,9 (komedi ≤ 100 dtk 4,7; cerita > 100 dtk 1,6), SensBlox 1,8 (n 3; angka lama 2,5 gugur). R6Rants 5,3 dan Xenost 14,6 masih dari coding v1. **Kepadatan lelucon tidak berkorelasi dengan views** (ρ −0,02 Gneef n 37, +0,00 Rilo n 40; sama dengan/tanpa penutup haru). Tipe Gneef (v2): callback 36%, akibat harfiah 18%, gag tokoh 13%, gag narator 12%, deadpan 11%, ironi 9% (angka v1 "deadpan 27%" gugur; persentase per tipe bergantung definisi, pakai 5 kelompok: CB 36, SC+SD 25, DU+IR 21, AL 18). Posisi: 30–35% lelucon di 25% awal (Gneef 31%, Rilo 34%), **lembah di 70–80% durasi** (Gneef 7/203, Rilo 7/195), naik lagi di 90–100% (callback/ironi penutup). "Penutup haru" = callback penutup pahit-manis tanpa punchline (19 Gneef, 8 Rilo, 1 SensBlox); dihitung CB menurut §16.6, angka yang dipengaruhinya ditulis dua cara.
 
 **Format G (cerita gelap 2:15–2:58)**
-1. 3–6 lelucon per video, **1,0–2,3 per menit** (9 hit Gneef ≥ 10 jt: 0,37–2,28, median 1,07). Di atas 3 per menit = mode komedi; tidak ada hit Gneef di sana.
-2. Lelucon pertama sesudah hukum + penjelas hukum + narator masuk: **target 8–45 dtk** (hit Gneef median ±42 dtk). Aturan "gag di 20 dtk pertama" **tidak berlaku untuk Format G** (Gneef dengan lelucon ≤ 20 dtk median 4,15 jt vs 7,07 jt tanpa).
-3. Sekitar separuh sampai dua pertiga lelucon sebelum twist (pembaca kedua 49–60%), di bukti dunia (1–2 dari 3 adaptasi sosial dibuat lucu) dan perkenalan tokoh.
-4. **70–85% durasi: tanpa lelucon baru.**
-5. Sesudah pembalikan terakhir: maksimal **1 kalimat callback atau ironi** yang memakai ulang tanaman (angka 19/48 tidak cocok dengan sampel pembaca kedua: 8–10 dari 12; perlu dihitung ulang dengan definisi lelucon §16.6). Tidak ada tipe lelucon baru.
-6. Minimal 1 lelucon tanam → bayar yang menjadi solusi atau penutup (Gneef 26 callback, Rilo 32).
+1. 3–6 lelucon per video (v2 median 4, Q1–Q3 3–5), **1,0–2,3 per menit** (9 hit Gneef ≥ 10 jt: 0,69–3,06, median 1,33). Di atas 3 per menit = mode komedi; hanya satu hit Gneef di sana (Sorry 3,06/mnt, 3 dari 8 lelucon berupa deadpan penjahat).
+2. Lelucon pertama sesudah hukum + penjelas hukum + narator masuk: **target 8–45 dtk** (semua Gneef median 15,5 dtk; hit Gneef ≥ 10 jt median ±33 dtk, 8–61). Aturan "gag di 20 dtk pertama" **tidak berlaku untuk Format G** (Gneef dengan lelucon ≤ 20 dtk median 4,18 jt (n 21) vs 6,39 jt (n 16) tanpa; arah saja, bukan bukti).
+3. Sekitar separuh sampai dua pertiga lelucon sebelum twist (v2: 54% sebelum twist utama, 60% tanpa penutup haru; 45% sebelum ungkapan pertama), di bukti dunia (1–2 dari 3 adaptasi sosial dibuat lucu) dan perkenalan tokoh.
+4. **70–80% durasi: tanpa lelucon baru (lembah).** 80–85%: hanya bayaran tanam (CB) yang menyelesaikan klimaks atau 1 kalimat penjahat. Gag baru (bukan CB) di 70–85% hanya 7/48 video Gneef (v2: 15 lelucon di 70–85% pada 13/48 video, 7 di antaranya CB).
+5. Sesudah pembalikan terakhir: **1 kalimat callback atau ironi** yang memakai ulang tanaman (v2: 43/48 video Gneef punya kalimat seperti ini, 31/48 kalau penutup haru tidak dihitung; tipe 50/55 CB, 4 IR, 1 SC; angka lama 19/48 salah). Target: 1 kalimat; 2 masih wajar (10/48), 3 jarang (1/48). Tidak ada tipe lelucon baru.
+6. Minimal 1 lelucon tanam → bayar yang menjadi solusi atau penutup (v2: Gneef 74 callback, 55 tanpa penutup haru; Rilo 64).
 7. Deadpan dari tokoh dewasa yang jahat/santai maksimal 1–2 per video, supaya penjahat tetap menakutkan.
-8. Meme internet/anime 0–1 per video (Gneef 3/204).
+8. Meme internet/anime 0–1 per video (v2: 0 rujukan meme eksplisit di 96 video).
 
 **Komedi pendek (60–100 dtk, gaya "In this town", R6Rants, Xenost)**
-9. **5–9 lelucon per menit**, lelucon pertama ≤ 10 dtk (Rilo median 8,5 dtk; R6Rants 6,5).
+9. **5–9 lelucon per menit**, lelucon pertama ≤ 10 dtk (v2 Rilo komedi ≤ 100 dtk: 4,7/mnt, lelucon pertama median 4,5 dtk, n 10; dengan aturan daftar: Yawning 5,7, Lucky Blocks 5,5, Creature 3,9; R6Rants 6,5 dtk dari v1).
 10. Bukti dunia = daftar 3–5 akibat harfiah yang makin absurd, lalu **setiap item dibayar lagi di klimaks**.
 11. Penutup = tag lucu 4–10 kata yang membalik hukum.
 
@@ -694,7 +694,7 @@ Angka: 48 premis Gneef = baru 11, campuran 21, daur 16. Median views (umur ≥ 7
 - Tiap kanal besar dikenali lewat perangkat tetap: Gneef ("In this world," + "You see,", narator tanpa nama, nama 1–2 suku kata, permintaan maaf pengkhianat, callback akhir), Rilo (pemeran tetap lintas video: Miss Fern 8 video, Pip 6, Officer Dunk 4; "Me? I'm …"), SensBlox ("My name is Sens.", pepatah mentor), R6Rants ("Almost. Almost. Almost." lintas video, angka lucu, anime). Detail: `analisis-jokes-hook-orisinalitas.md` §3.4.
 - **Perangkat kita (pakai minimal 2 per video):** wajah/rambut Arka + jepit "//", pinTap, "Noted." (1–2×, setelah hukum dijelaskan atau sesudah twist), kata pembuka penjelas hukum milik Arka (bukan "You see," setiap kali), satu refrein kanal sendiri (dipilih lalu dipakai lintas video), unsur lokal (§16.4 butir 7).
 - **Pemeran tetap Arka (usul, uji A/B):** 3–5 tokoh pendukung yang muncul lintas video (mis. guru, adik, perundung, tetangga tua). Rilo memberi sinyal (10 video dengan pemeran tetap median 195 rb vs 92 rb), tetapi bercampur era kanal, jadi bukan bukti. Nama harus milik kita, bukan Pip/Miss Fern.
-- **Usulan lengkap tanda tangan Arka:** `riset/continuous/audit-2026-12-22/usulan-tanda-tangan-arka.md` (kota tetap "Garis", Arka sebagai pencatat dengan buku saku "//", "Noted." ×2: lucu di 15–35% dan tekad di 61–86%, 5 pemeran tetap, motif bunyi "ting-ting", frame akhir buku saku "p. N", 3 seri × 3 episode yang lolos grep 180 transkrip, cek keunikan 18 butir). Pemeran tetap dan "Noted." ×2 menunggu keputusan Ikhwan (MASCOT aturan 4 dan 8); uji judul di YouTube/TikTok belum.
+- **Usulan lengkap tanda tangan Arka:** `riset/continuous/audit-2026-12-22/usulan-tanda-tangan-arka.md` (kota tetap "Garis", Arka sebagai pencatat dengan buku saku "//", "Noted." ×2: lucu di 15–35% dan tekad di 61–86%, 5 pemeran tetap, motif bunyi "ting-ting", frame akhir buku saku "p. N", 3 seri × 3 episode, cek keunikan 18 butir). Pemeran tetap dan "Noted." ×2 menunggu keputusan Ikhwan (MASCOT aturan 4 dan 8). **Uji judul YouTube (23 Des, `audit-2026-12-22/cek-judul-arka-dan-grafis-3-kanal.md`):** 4 dari 9 premis TAKEN (A1 Leftovers, A3 Pens, B1 Kites, C1 Ant) → diganti Nasi 🍚, Utang 🧾, Ondel-Ondel 🎎, dan seri C baru Masuk Angin 🌬️ → Toples 🫙 → Sawah 🌾; A2/B2/B3 SIMILAR → judul diganti Pamit 🚪, Angklung 🎋, Mudik 🛶 (twist B2 dan B3 juga diganti). Premis pengganti baru lolos grep 186 transkrip + uji 6-gram, **belum dicari di YouTube**. Pencarian TikTok diblokir tanpa masuk akun (belum jalan). Kota "Garis" **bersih** (catatan: di pt-BR "garis" = tukang sapu jalan). "Noted." **bersih sebagai frasa narator** lintas video; judul pendek "Noted" sudah dipakai kanal kecil dan ada game "Noted Reality", jadi jangan jadikan judul. Pelajaran: niche "In this town/world" dibanjiri kanal kecil tiap hari; premis permukaan cepat terpakai, jadi kalimat 1 dan judul memakai unsur lokal, dan uji judul diulang tepat sebelum produksi.
 - Varian G-U "<Benda> World" (§15.8) menyalin pola judul Rilo; kalau dipakai sebagai seri, beri pola judul kita sendiri.
 
 ### 16.6 Keandalan kode (pembaca kedua, 23 Des 2026)
@@ -703,12 +703,12 @@ Detail: `riset/continuous/audit-2026-12-22/irr/hasil-irr.md` (sampel acak seed 4
 |---|---|---|
 | Tipe hook | kappa 0,87 (90%) | andal |
 | Posisi pembalikan terakhir | selisih rata-rata 5,9 poin | andal |
-| Deteksi lelucon | F1 0,79 | hati-hati |
-| Tipe lelucon | kappa 0,58 (0,70 di 5 kelompok) | hati-hati |
-| Posisi twist | selisih 10,2 poin (twist pertama) / 6,7 (twist utama) | hati-hati: catat dua kolom, "pengungkapan pertama" (±40–50%) dan "twist utama" (±54–61%) |
+| Deteksi lelucon | F1 0,79 | hati-hati; v2 penuh selesai (`jokes2/`): kepadatan Gneef sama (1,42), Rilo 1,88; dua kolom twist dicatat untuk 96 video |
+| Tipe lelucon | kappa 0,58 (0,70 di 5 kelompok) | hati-hati: pakai 5 kelompok; v2 CB terbanyak (36%) |
+| Posisi twist | selisih 10,2 poin (twist pertama) / 6,7 (twist utama) | hati-hati: catat dua kolom; v2 Gneef "pengungkapan pertama" 44% (36–51), "twist utama" 61% (55–70), pembalikan 88% (83–90) |
 | Kelas kebaruan premis | kappa 0,62 (batas atas) | tidak andal untuk hitung per label |
-- Aturan yang tetap berdiri di sampel: lelucon Format G 1,0–2,3/mnt (1,27 vs 1,15), lembah 70–80%, sesudah pembalikan hanya callback/ironi, pembalikan ±86%.
-- Definisi lelucon mulai sekarang: satu gag (meski beberapa kalimat) = 1 unit; kalimat deskriptif "imut" bukan lelucon; callback pahit-manis di penutup dihitung callback. Urutan tipe CB > AL > SD/SC > IR > DU > OT; MR hanya rujukan meme eksplisit.
+- Aturan yang tetap berdiri di sampel dan di v2 penuh: lelucon Format G 1,0–2,3/mnt (1,27 vs 1,15; v2 1,42), lembah 70–80%, sesudah pembalikan hanya callback/ironi, pembalikan 81–91% (v2 median 88%).
+- Definisi lelucon mulai sekarang: satu gag (meski beberapa kalimat) = 1 unit; kalimat deskriptif "imut" bukan lelucon; callback pahit-manis di penutup dihitung callback. Urutan tipe CB > AL > SD/SC > IR > DU > OT; MR hanya rujukan meme eksplisit. Daftar adaptasi paralel yang berurutan tanpa narasi di antaranya = 1 unit per daftar (aturan v2). Batas kejujuran v2: satu pembaca, tidak buta views, bukan uji IRR baru.
 
 ### 16.7 Catatan kanal baru C36–C41 (33 transkrip, singkat)
 Detail: `riset/continuous/audit-2026-12-22/kanal-baru-c36-c41.md` (batch 2: angka Popular dicek langsung di YouTube 23 Des; vidIQ melewatkan 7 dari 10 teratas VoidCast. Short terbesar VoidCast sebenarnya "You Feel Your Sibling's Pain" 20,9 jt, pola Format G penuh).
