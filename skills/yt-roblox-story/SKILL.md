@@ -218,7 +218,7 @@ The first remake felt weak mainly because it missed these:
 - Hard scenes (mirrors, crowd fights) become reaction close-ups + sound. Short formats cut right after the twist;
   Format G ends after the last reversal + 1–3 consequence lines + 1 callback line (batch 10).
 - The camera moves slowly in every shot; no static shots.
-- (Optional A/B test) small white centred caption vs our default; measured position is 63–70% height, not 55–60% (batch 11).
+- (Optional A/B test) small white centred caption vs our default; measured position is 62–74% height over 9 videos, not 55–60% (batch 11).
 
 ### Batch 10 checklist (Format G v2, camera/grade/caption; PLAYBOOK §15, STYLE_GUIDE §17, NARASI_INTONASI §8 — check every item too)
 Script (48 Gneef transcripts; beat positions are one reader's manual coding, so treat them as targets, not laws):
@@ -230,11 +230,11 @@ Script (48 Gneef transcripts; beat positions are one reader's manual coding, so 
 - Narrator "I" enters by 14% with his place in the system (the "except me" comes here, not in the hook); the person
   at stake + a concrete shared routine by 17%. Arka's name is optional (one line in beat 4 if used).
 - Trigger with a time marker ("Then one night…", "Last week…", a birthday deadline) at 20–32%; first realisation =
-  a concrete wrong detail + "Wait," at 32–45%; plan with an ally + a promise at 45–61%.
+  a concrete wrong detail + "Wait," at 36–51% (v2 recode median 44%); plan with an ally + a promise at 45–61%.
 - Main twist at 53–68% in ≤ 2 short sentences (betrayal by a trusted person + "I'm sorry" is the most common, 30/48;
   also rule faked by those in power, identity, narrator caused it, rule reinterpreted).
 - Climax at 61–86% uses the beat-3 property or turns the rule on the villain; a plan line in our own words ("Noted." + pinTap, not Gneef's "Okay, think.", batch 11); 1–3
-  sound-word sentences. Last reversal (price, villain's answer, or new info) at 81–91%.
+  sound-word sentences. Last reversal (price, villain's answer, or new info) at 81–91% (v2 median 88%).
 - Ending: 1–3 consequence lines, then a 4–10 word last line that reuses a planted phrase (44/48). No CTA. Warm,
   ironic and dark endings are all fine (16/48 end badly for the narrator); no gore (PLAYBOOK §8.11).
 - At least one 4–7 word phrase said twice ≥ 30 s apart; 2–5 plants; average 7–10 words per sentence, 10–20% of
@@ -265,7 +265,8 @@ Production (W10/W11 numbers come from anonymised videos; our defaults stay unles
 
 ### Batch 11 checklist (humor, hook, originality, measured graphics; PLAYBOOK §15–§16, STYLE_GUIDE §18 — check every item too)
 Evidence: 100 transcripts read line by line (472 coded jokes, 48 labelled premises), 18 new-channel transcripts
-(C36–C41), and our own frame study of 6 Shorts. Coding is one reader's, partly after seeing views; narration numbers
+(C36–C41), and our own frame study of 9 Shorts (6 + 3). Jokes/twists recoded for all 96 Gneef/Rilo/SensBlox
+videos with the §16.6 codebook (v2: 409 jokes, `riset/continuous/audit-2026-12-22/jokes2/`); the humor numbers below are v2. Coding is one reader's, partly after seeing views; narration numbers
 are text proxies, not audio. Treat numbers as targets.
 Originality (before writing):
 - Run all 8 premise tests (PLAYBOOK §16.4): one-sentence test (no "like <famous film/game> but…"), mechanic test
@@ -279,16 +280,26 @@ Originality (before writing):
   our opener, our channel refrain, a local element).
 - Do not use the "Bells" or "Full Moon" sample premises (too close to Rilo/R6Rants/Gneef); replacements in §16.4
   still need the title and twist tests.
+- Arka episode list (`audit-2026-12-22/usulan-tanda-tangan-arka.md` §4): the YouTube title test found 4 of 9 first
+  premises TAKEN (Leftovers, Pens, Kites, Ant); use the rewritten list, whose new premises are not web-checked yet.
+  The "In this town" niche gets dozens of small-channel uploads a day: open line 1 and the title with the local
+  element, and re-run the title search right before production. TikTok search needs sign-in (not run).
 Hook:
 - Line 1 = one rule, ≤ 16 words, done ≤ 4 s (up to 25 words only if it is one spectacular image). Lines 1+2 done ≤ 9 s.
 - Prefer a rule on an everyday act/word/reflex the viewer does today (Gneef median 10.0 M vs 4.3 M; biased coding,
   Gneef-only tendency); otherwise the world image must be spectacular. A clever line without big stakes is not enough.
 - Short formats/G-U: narrator or exception in lines 1–2. Format G: narrator at beat 4.
 Humor:
-- Format G: 3–6 jokes, 1.0–2.3 per minute; first joke at 8–45 s (after the rule, the explaining line and the
-  narrator); 60–70% of jokes before the twist; no new joke at 70–85%; after the last reversal only 1 callback/irony
-  line; at least 1 planted joke that becomes the solution or the close; villain deadpan ≤ 2; memes 0–1.
-- Short comedy (60–100 s): 5–9 jokes per minute, first joke ≤ 10 s, a list of 3–5 literal consequences that each pay
+- Format G: 3–6 jokes (v2 median 4), 1.0–2.3 per minute (Gneef 1.4; hits ≥ 10 M 0.69–3.06, median 1.33); joke
+  density does not track views (ρ −0.02 Gneef, +0.00 Rilo). First joke at 8–45 s (after the rule, the explaining
+  line and the narrator; hits median ~33 s). About half to two thirds of jokes before the main twist (v2 54%, 60%
+  without "warm" closers). 70–80%: no new joke (the dip); 80–85%: only a planted payoff (callback) that solves the
+  climax or one villain line. After the last reversal: 1 callback/irony line (43/48 Gneef have one, 31/48 if
+  bittersweet "warm" closers are not counted; 2 is still normal 10/48, 3 rare 1/48); no new joke type. At least 1
+  planted joke that becomes the solution or the close (Gneef 74 callbacks, 55 without warm closers; Rilo 64);
+  villain deadpan ≤ 2; memes 0–1 (v2: 0 explicit memes in 96 videos). Most common Gneef type = callback (36%), not
+  deadpan (11%); use the 5 groups (CB 36, SC+SD 25, DU+IR 21, AL 18).
+- Short comedy (60–100 s): 5–9 jokes per minute (Rilo ≤ 100 s v2: 4.7/min, first joke median 4.5 s, n 10), first joke ≤ 10 s, a list of 3–5 literal consequences that each pay
   off again in the climax, a 4–10 word closing tag that flips the rule.
 - Every joke ≤ 3 sentences, punchline ≤ 7 words, never explained; source = daily habits forced by the rule.
 Narration (text proxies):
@@ -304,16 +315,24 @@ New channels (C36–C41), notes only:
 - Some channels end with a like/subscribe CTA; do not adopt it as a rule (Gneef 0/48, Blocko 0/4, VoidCast 0/5);
   Format G stays CTA-free.
 - 45–55 s third-person power stories ("Ever since <Name> was a kid…", one twist at 82–95%) still work (15–17 M).
-Graphics (measured from 6 Shorts; defaults unchanged):
-- Caption 1 word, lower third; measured centre 63–70% (ours 66% is inside), x-height 2.2–2.7% of frame height
-  (ours ~3.2%), plain white in 5/6. A/B only: Montserrat 800, 180 px at 2160×3840, white, 14 px black stroke, soft or
+Graphics (measured from 9 Shorts: 6 + Peter, ToasterRants, cannonanimates; defaults unchanged; shot length only measured on 4):
+- Caption 1 word (8/9; cannonanimates uses 3–7 word caps phrases), lower third; measured centre 62–74% (median ~68%;
+  ours 66% is inside), x-height 1.4–2.7% of frame height (ours ~3.2%, the largest; A/B candidate 2.4%), plain white
+  in 6/9. All-yellow captions with a thick black stroke at 12 M (ToasterRants), so our yellow default has evidence;
+  red emphasis on one word 2/9. A/B only: Montserrat 800, 180 px at 2160×3840, white, 14 px black stroke, soft or
   hard shadow, centre 68%, lowercase (optional red #FF2A1A for rule words/numbers).
-- No top hook text (0/6): the old STYLE_GUIDE §6 top hook is optional/A-B only. No UI overlay or mission text in
-  Format G by default.
-- Frame 0: whip with 15–30° roll on the core object (4/6); caption on frame 0 is a target (4/6), not a must.
+- No top hook text (0/9): the old STYLE_GUIDE §6 top hook is optional/A-B only. No decorative UI or mission text in
+  Format G; an overlay is fine only when it serves the story (over-head rule counter, POV HUD during POV shots only,
+  one explainer insert).
+- Frame 0: camera already moving (8/9; whip with 15–30° roll on the core object 4/9); caption on frame 0 is a target
+  (6/9), not a must.
 - Devices: in-world counter printed on clothing for "only X times" stories; small 2D stickers by the head (shock
   lines, "Zz", tears) for one shot; one fixed identity colour across ages; saturated red key for the climax after
-  warm amber; big round sun in frame for world stories; 80–90° wide lens only for low-angle running/action shots.
+  warm amber; big round sun in frame for world stories; 80–90° wide lens only for low-angle running/action shots;
+  over-head billboard counter (ToasterRants timer pill); POV overlay only during POV shots; progressive makeover
+  (new costume/texture per beat, Peter); climax "sea of the core object" (instanced thousands of it). Mascot logo
+  on clothing (ToasterRants) is a note only: changing Arka's outfit needs the owner's decision via MASCOT.md.
+  Never show Arka's "//" in a monospace HUD style (Peter's HUD uses "//" as a separator).
 - Simple renders still reach 17–40 M: never delay a video for material detail. 3:4 seen in 2/6 hits = test note
   only; master stays 9:16 4K60.
 

@@ -175,7 +175,7 @@ Sumber: `riset/continuous/2026-12-21-batch5-blockcast-monetisasi.md` (C21 blockc
 - Sudut: kamera tinggi menukik untuk bayi/benda kecil di tengah ruang; low angle untuk makhluk raksasa; wide shot tokoh di punggung makhluk menuju cakrawala.
 - Skala makhluk 5–20× tinggi tokoh; makhluk low-poly bersaturasi tinggi (merah, hijau) di dunia blocky.
 - Kamera selalu bergerak (push-in/drift) di setiap shot; angka terukur ada di §17.2. Shot Format G: median ±1,4 dtk (§17.1, menggantikan perkiraan kasar "1–3 dtk"); patokan §5 0,9–1,6 dtk tetap untuk Format E/F.
-- Caption alternatif (teramati di Gneef dan Rilo): satu kata putih tebal, garis hitam tipis + bayangan lembut, tengah horizontal di **63–70% tinggi layar** (diukur 23 Des: Gneef 68%, Rilo 63%; angka lama "±55–60%" dari 3 frame kasar, salah), x-height 2,2–2,7% tinggi frame (§18.1). Gaya kita (Montserrat 900, 120 px, kata kunci kuning `#FFD400`, posisi 66%) tetap default; uji A/B gaya kecil ini di 2–3 video Format G sebelum mengganti. Uji ini digabung dengan opsi caption W10 di §17.4.
+- Caption alternatif (teramati di Gneef dan Rilo): satu kata putih tebal, garis hitam tipis + bayangan lembut, tengah horizontal di **62–74% tinggi layar** (diukur 23 Des di 9 video: Gneef 68%, Rilo 63%, Peter 62%, ToasterRants 73%; angka lama "±55–60%" dari 3 frame kasar, salah), x-height 2,2–2,7% tinggi frame (§18.1). Gaya kita (Montserrat 900, 120 px, kata kunci kuning `#FFD400`, posisi 66%) tetap default; uji A/B gaya kecil ini di 2–3 video Format G sebelum mengganti. Uji ini digabung dengan opsi caption W10 di §17.4.
 - Narasi: tetap aturan §11–15. Suara narator asli "In this town" tidak pernah dikonfirmasi (bukan pasti "Adam"); musik/suara latar ±15% di bawah narasi cocok dengan aturan musik pelan kita (§12.3).
 
 ## 17. Kamera, potongan, grade, caption gaya kanal top (batch 10, 23 Des 2026)
@@ -186,7 +186,7 @@ Sumber: W10 (skill terbuka yang mengukur 20 Short "In this town" 18–36 jt fram
 ### 17.1 Potongan dan transisi
 - Shot median **1,4 dtk** (p10 0,65 · p25 0,97 · p75 1,88 · p90 2,4), ±40 cut per menit; dua video referensi lebih cepat (median 0,8–0,88 dtk). Cut di kata narasi (sama dengan §12.1), hard cut.
 - Belokan besar (twist, pembalikan): **flash putih (opsional; 0/4 video terukur memakainya, lihat §20)** (naik 2–3 frame, tahan 0,2 dtk). **Tidak pernah fade hitam**, tanpa dissolve. Wipe di dalam dunia (pintu, tubuh lewat lensa) boleh untuk menyembunyikan cut.
-- Hook: **frame 0 sudah di tengah whip dengan roll −14…−32°**, kabur, mapan dalam 3–5 frame; caption muncul di frame 0 (terukur di 4/6 video kanal top, jadi target, §18.2); hard cut pertama di 1,5–2,0 dtk (cocok dengan aturan "maksimal satu cut dalam 1,5 dtk pertama").
+- Hook: **frame 0 sudah di tengah whip dengan roll −14…−32°**, kabur, mapan dalam 3–5 frame; caption muncul di frame 0 (terukur di 6/9 video kanal top, jadi target, §18.2); hard cut pertama di 1,5–2,0 dtk (cocok dengan aturan "maksimal satu cut dalam 1,5 dtk pertama").
 - Dilarang di W10: shot diam, ease Bezier, DOF kuat, slow-mo/speed ramp/freeze, dissolve, emoji, overlay UI.
 - Konflik: §16 menulis "shot berganti tiap 1–3 dtk" untuk Format G (diamati dari 3 frame per video, kasar). **Default Format G sekarang: median ±1,4 dtk dengan p25–p75 0,97–1,88 dtk**, satu kalimat per shot (8,6 kata ≈ 1,9 dtk; kalimat panjang dipecah jadi 2 shot). Format E/F tetap §5 (0,9–1,6 dtk).
 
@@ -246,9 +246,10 @@ Konflik dengan default kita:
 - Aset gratis yang dipakai alur-alur ini: SoftGB Starter Rigs + "Roblox HD Faces", Quaternius Universal Animation Library 1+2, KayKit, ambientCG 2K, HDRI Poly Haven (`kloofendal_48d_partly_cloudy_puresky` siang, `kloppenheim_02` malam), Mixamo opsional; model Sketchfab CC-BY dengan kredit di deskripsi. Arka tetap model kita sendiri (`MASCOT.md`).
 - W10 "R6 saja" vs W13 Blocky R15: tokoh pendukung kita tetap proporsi R6 (§2).
 
-## 18. Grafis terukur dari 6 video (23 Des 2026)
+## 18. Grafis terukur dari 9 video (6 + 3 kanal tambahan, 23 Des 2026)
 
 Sumber: studi frame kita sendiri, 8 frame per video (0%, 1 dtk, 2 dtk, ±26/50/61/74/95%) dari 6 Short di browser cloud: Gneef "Sorry ⚡️" (21 jt) dan "Old Souls 🪐" (19 jt), Rilo "Desert World 🏜️" (4,3 jt), SensBlox "The Ocean Pulls Back 🌊" (38 jt), Blocko "Slowpoke 🐢" (40 jt), VoidCast "You Can Only Say Sorry 10 Times 🙏" (17 jt). Detail per frame dan tabel lintas kanal: `riset/continuous/audit-2026-12-22/studi-grafis-6-video.md`.
+**Tambahan 3 kanal (23 Des, 6–7 frame per video di 0/10/20/30/50/70/90%):** Peter "Upgrading to ELEMENTAL Iron Man 🦸‍♂️⚡️" (18 jt), ToasterRants "The Five Second Rule is Real 🤯" (12 jt), cannonanimates "The Boy Who Could Borrow People's Talent" (15 jt, 0:55). Detail: `riset/continuous/audit-2026-12-22/cek-judul-arka-dan-grafis-3-kanal.md` bagian B–C. Panjang shot 3 video ini **tidak diukur**; posisi ±1% tinggi frame; render dan font tafsiran visual.
 **Kekuatan bukti:** ukuran diambil dari screenshot pemutar (±1% tinggi frame), font hanya ditebak dari bentuk huruf, "Blender vs Roblox Studio" adalah tafsiran dari tampilan, animasi caption dan panjang shot tidak diukur. Tekstur, shader, dan detail close-up belum dipelajari (studi close-up sedang berjalan). Ini bukti pertama yang kita ukur sendiri, jadi angka di sini mengoreksi perkiraan §16 dan menguatkan W10 (§17).
 
 ### 18.1 Caption terukur
@@ -265,16 +266,27 @@ Sumber: studi frame kita sendiri, 8 frame per video (0%, 1 dtk, 2 dtk, ±26/50/6
 | Baseline | 69,5% | 64,7% | 70,6% | 71,6% | 68,6% |
 | Caption di frame 0 | Sorry ya, Old Souls tidak (muncul ±0:01) | tidak (fade putih) | ya | ya | ya (frame utuh pertama) |
 
-- 6/6: satu kata per caption, di sepertiga bawah-tengah **63–70%** (median ±68%), tanpa teks hook di atas, tanpa emoji/UI overlay.
-- 5/6: putih polos tanpa kata kunci berwarna, huruf kecil. Satu-satunya yang berwarna (VoidCast) memakai **satu** warna (merah) untuk kata aturan/angka/emosi, bukan warna benda.
-- Ukuran nyata **lebih kecil dari default kita**: x-height 2,2–2,7% tinggi frame (kita ±3,2%). Pada 2160×3840: x-height 84–104 px, setara font-size ±170–200 px Montserrat ExtraBold (85–100 px di 1080×1920). Garis 0,5–1% lebar = 11–22 px di 2160.
+| 3 kanal tambahan | Peter (18 jt) | ToasterRants (12 jt) | cannonanimates (15 jt) |
+|---|---|---|---|
+| Kata per caption | 1 | 1 | **frasa 3–7 kata, 1–2 baris** |
+| Huruf | kecil | Kapital awal kata pertama, lalu kecil | **KAPITAL semua** |
+| Warna | putih polos | **kuning ±#FFE94A** + garis hitam tebal | putih + **merah** untuk 1 kata penekanan |
+| Font (tebakan) | sans bulat tebal (≈ Montserrat/Gotham Rounded ExtraBold) | bulat sangat tebal (≈ Fredoka/Lilita One) | sans tebal (≈ Montserrat Bold/ExtraBold) |
+| x-height (tinggi frame) | **±1,4–1,6%** | ±2,4% (cap ±3,1%) | cap ±2% |
+| Tengah caption (dari atas) | **±62%** | **±73%** | **±73–74%** |
+| Caption di frame 0 | ya | ya | tidak (whip dulu) |
+
+- **8/9 satu kata per caption** (pengecualian: cannonanimates, frasa kapital 3–7 kata; default satu kata tetap). Pusat di sepertiga bawah **62–74%** (9 video, median ±68%); **0/9 teks hook di atas**.
+- Warna: putih polos 6/9. **Kuning penuh 1/9: ToasterRants (12 jt) seluruh caption kuning + garis hitam tebal**, jadi default kuning kita (`#FFD400`) sekarang punya bukti terukur, bukan hanya selera. **Merah penekanan 2/9** (VoidCast untuk kata aturan/angka/emosi, cannonanimates untuk satu kata), selalu satu warna, bukan warna benda. Huruf kecil 7/9 (Toaster: hanya kata pertama kapital awal).
+- Ukuran nyata **lebih kecil dari default kita**: x-height 2,2–2,7% di 6 video pertama, Peter bahkan ±1,4–1,6% (18 jt); kita ±3,2%, terbesar dari semua. Kandidat A/B: x-height 2,4%. Pada 2160×3840: x-height 84–104 px, setara font-size ±170–200 px Montserrat ExtraBold (85–100 px di 1080×1920). Garis 0,5–1% lebar = 11–22 px di 2160.
 - **Default kita tetap** (QUALITY_SETTINGS "Teks Remotion": Montserrat 900, putih + kata kunci kuning `#FFD400`, 66%, pop) sampai uji A/B §17.4. Posisi 66% kita sudah di dalam rentang terukur.
-- **Alternatif terukur untuk A/B** (menggantikan opsi §16 "55–60%"): Montserrat ExtraBold 800 (atau Open Sans ExtraBold), 180 px di 2160×3840 (90 px di 1080), putih `#FFFFFF`, stroke 14 px hitam (7 px di 1080), bayangan lembut `0 6px 10px rgba(0,0,0,.5)` atau keras `4px 6px 0 rgba(0,0,0,.6)`, tengah 68%, huruf kecil kecuali awal kalimat dan "I". Varian warna opsional: kata aturan/angka merah `#FF2A1A` (VoidCast) atau kuning `#FFD400` (kita).
+- **Alternatif terukur untuk A/B** (menggantikan opsi §16 "55–60%"): Montserrat ExtraBold 800 (atau Open Sans ExtraBold), 180 px di 2160×3840 (90 px di 1080), putih `#FFFFFF`, stroke 14 px hitam (7 px di 1080), bayangan lembut `0 6px 10px rgba(0,0,0,.5)` atau keras `4px 6px 0 rgba(0,0,0,.6)`, tengah 68%, huruf kecil kecuali awal kalimat dan "I". Varian warna opsional: kata aturan/angka merah `#FF2A1A` (VoidCast) atau kuning `#FFD400` (kita). Posisi uji boleh di mana saja dalam 62–74%.
 
 ### 18.2 Frame 0
 - **Whip miring dengan roll 15–30° dan motion blur penuh: 4/6** (Sorry −25°, Old Souls +30°, SensBlox +20°, Blocko +15°), mapan dalam ±1 dtk. VoidCast memakai gerak vertikal cepat ke rumah + bola melayang ke jendela. Rilo (views terendah dari 6, korelasi saja) membuka dengan **fade dari putih ±1 dtk**.
 - Objek di frame 0 = objek inti cerita: papan aturan "NEVER SAY SORRY" (Gneef), alat kekuatan menyala (Blocko), kerumunan menatap laut yang akan surut (SensBlox), bola yang akan memecah jendela (VoidCast). Dalam 1 dtk dunia + aturan sudah terlihat.
-- Default kita tetap §17.1 (whip, roll −14…−32°, caption di frame 0). Caption di frame 0 terlihat di 4/6, jadi target, bukan syarat mutlak. Fade putih di frame 0 tidak dilarang §17.1 (yang dilarang fade hitam), tetapi tidak dipakai sebagai default.
+- 3 kanal tambahan: Peter tanpa whip (tampak statis/berjalan pelan), ToasterRants kamera rendah setinggi lantai dengan motion blur kuat, cannonanimates **whip pan horizontal** dengan motion blur bertingkat. Total: **kamera bergerak di frame 0 8/9**, **caption di frame 0 6/9** (tidak: Old Souls, Rilo, cannonanimates).
+- Default kita tetap §17.1 (whip, roll −14…−32°, caption di frame 0). Caption di frame 0 terlihat di 6/9, jadi target, bukan syarat mutlak. Fade putih di frame 0 tidak dilarang §17.1 (yang dilarang fade hitam), tetapi tidak dipakai sebagai default.
 
 ### 18.3 Render, cahaya, grade per kanal
 | Kanal | Render (tafsiran) | Cahaya | Grade | DOF |
@@ -284,9 +296,12 @@ Sumber: studi frame kita sendiri, 8 frame per video (0%, 1 dtk, 2 dtk, ±26/50/6
 | SensBlox | Blender **fotoreal**: langit HDRI foto, air/ombak, pasir basah PBR, interior kayu GI + sinar matahari keras | senja → siang berawan → sinar jendela keras | natural, saturasi sedang, putih awan tidak clip | close-up saja |
 | Blocko | tampilan game Roblox: plastik datar, warna jenuh, glow emissive di alat kekuatan | siang keras, **langit biru sangat pekat** | saturasi tinggi kartun, warna primer | tidak |
 | VoidCast | Roblox Studio: pinus low-poly, air terrain, shading datar | siang netral, tint lavender | netral, saturasi sedang-tinggi | tidak |
+| Peter | Roblox Studio (material bawaan bata/marmer/slate, Future lighting, bloom matahari) | siang keras, langit biru pekat, matahari putih besar dengan bloom | jenuh, kontras sedang | tidak terlihat |
+| ToasterRants | Blender (tafsiran: tepi membulat, AO lembut, GI hangat, jahitan kain, instancing ribuan prop) | interior hangat merata | hangat-krem, kontras rendah, saturasi kartun | tidak terlihat |
+| cannonanimates | Roblox Studio + aset UGC realistis + sisipan grafis 2D/3D stok | siang netral; lampu sorot magenta volumetrik di panggung | netral-hangat, saturasi sedang | tidak menonjol |
 
-- Tokoh 6/6: R6 blocky dengan **decal wajah ekspresif yang diganti per emosi** (meme/anime, atau decal Roblox asli di Blocko); rambut low-poly beruas.
-- **Render sederhana pun 17–40 jt** (VoidCast, Blocko). Cerita + caption + kamera bergerak lebih menentukan daripada realisme material; jangan menunda video demi detail. Arah realisme kita (§10, QUALITY `LOOKS`) tetap, tapi bukan alasan menunda unggah.
+- Tokoh 9/9: R6 blocky dengan **decal wajah ekspresif yang diganti per emosi** (meme/anime, atau decal Roblox asli di Blocko); rambut low-poly beruas.
+- **Render sederhana pun 17–40 jt** (VoidCast, Blocko; Peter 18 jt dan cannonanimates 15 jt juga Roblox Studio: 5/9 bukan Blender). Cerita + caption + kamera bergerak lebih menentukan daripada realisme material; jangan menunda video demi detail. Arah realisme kita (§10, QUALITY `LOOKS`) tetap, tapi bukan alasan menunda unggah.
 - DOF jarang (2/6 tanpa DOF sama sekali, sisanya ringan atau hanya close-up/WS): cocok dengan uji A/B §17.2 (DOF ≤ ±20% shot).
 
 ### 18.4 Perangkat visual yang terbukti (teknik, bukan aset)
@@ -300,18 +315,26 @@ Sumber: studi frame kita sendiri, 8 frame per video (0%, 1 dtk, 2 dtk, ±26/50/6
 8. **Teks di dalam dunia** (papan aturan, buku panduan, label boks bayi, toko "GROCER"): aturan dibaca di set, sama dengan §5 dan §11.5.
 9. **Langit HDRI foto + tokoh blocky polos** (SensBlox 38 jt): kontras dunia fotoreal vs tokoh "blank". HDRI Poly Haven di §17.6 cukup.
 
+Aturan overlay (dari 3 kanal tambahan): overlay di layar **boleh bila melayani cerita** (penghitung aturan, sudut pandang tokoh, penjelas satu konsep), bukan UI dekor permanen, misi, atau teks hook. 2/3 video tambahan memakainya; 6 video pertama tidak.
+10. **Penghitung aturan sebagai billboard di atas kepala** (ToasterRants: pil timer kuning berangka desimal "2.4", abu-abu "5.0" saat diam, gaya sama dengan caption). Alternatif angka di baju (butir 1). Pakai untuk cerita hitungan/batas waktu.
+11. **Overlay diegetik sudut pandang** (Peter: HUD helm dengan braket sudut + status "PWR 12%") **hanya selama shot POV**, lalu hilang.
+12. **Makeover progresif** (Peter: kostum/zirah dengan tekstur baru tiap beat: tanah → api → galaksi) sebagai tangga visual yang membuat penonton menunggu tampilan berikutnya. Cocok untuk cerita "naik level"/kekuatan bertahap.
+13. **Klimaks "lautan benda inti"** (ToasterRants: ribuan irisan roti, tokoh terbenam): instancing benda inti cerita sampai memenuhi frame = versi spektakuler "dunia satu unsur" (PLAYBOOK §15.3). Three.js `InstancedMesh` / Blender geometry nodes.
+14. **Logo/merek kanal di baju maskot** (ToasterRants: hoodie "Toasted." pada maskot kepala roti di setiap frame). **Catatan saja**: menaruh "//" atau tulisan di jaket Arka mengubah desain maskot, jadi butuh keputusan pemilik lewat MASCOT.md; jangan diterapkan tanpa itu.
+- **Jaga motif "//" Arka beda dari HUD**: Peter memakai "//" sebagai pemisah teks monospace di HUD ("MARK 0 // SYSTEMS ONLINE // PWR 12%"). Bukan bentrok identitas, tetapi jangan tampilkan "//" Arka dalam gaya HUD monospace (font mono, braket sudut, status teknis); tetap sebagai jepit/coretan buku saku.
+
 ### 18.5 Rasio 3:4 (catatan, hanya uji)
 - 2/6 video viral memakai **3:4, bukan 9:16** (SensBlox 38 jt, VoidCast 17 jt; kotak pemutar 523×697 vs 392×697). Di aplikasi Shorts tampil dengan pita hitam atau di-zoom, tetap viral.
 - **Jangan ubah default**: master tetap 9:16 2160×3840 @60 fps (QUALITY_SETTINGS). 3:4 hanya boleh sebagai uji terpisah (1–2 video, dibandingkan dengan video 9:16 sejenis) dan hanya kalau caption dan wajah tetap aman bila platform memotong/zoom ke 9:16. Asal 3:4 di dua kanal itu tidak diketahui (mungkin dari format lain/kompilasi).
 
 ### 18.6 Konflik yang diselesaikan
-- **§6 "Hook ditaruh di bagian atas ('IN THIS WORLD...') selama 3 detik pertama"**: **0/6** video memakai teks hook di atas. Sekarang **opsional, hanya untuk A/B**, bukan wajib. Hook default = gambar frame 0 + caption kata pertama + kalimat 1 narasi.
+- **§6 "Hook ditaruh di bagian atas ('IN THIS WORLD...') selama 3 detik pertama"**: **0/9** video memakai teks hook di atas. Sekarang **opsional, hanya untuk A/B**, bukan wajib. Hook default = gambar frame 0 + caption kata pertama + kalimat 1 narasi.
 - **§6 font Archivo Black 76 pt**: sudah diganti QUALITY_SETTINGS "Teks Remotion" (Montserrat 900). Satu sumber: QUALITY_SETTINGS.
-- **§16 caption alternatif "±55–60% tinggi layar, ±3%"**: perkiraan dari 3 frame, salah. Terukur **63–70%** (Gneef 68%, Rilo 63%), x-height 2,2–2,7%. §16 sudah dikoreksi.
-- **§17.1 "caption muncul di frame 0"**: 4/6, jadi target, bukan syarat mutlak (Old Souls 19 jt tanpa caption di frame 0).
-- **§15 mission text di atas layar**: juga tidak terlihat di 0/6 (tidak ada overlay UI di video). Tetap opsi untuk format asalnya (VL2, cerita misi), bukan default Format G.
+- **§16 caption alternatif "±55–60% tinggi layar, ±3%"**: perkiraan dari 3 frame, salah. Terukur **62–74%** di 9 video (Gneef 68%, Rilo 63%, Peter 62%, ToasterRants 73%, cannonanimates 73–74%), x-height 1,4–2,7%. §16 sudah dikoreksi.
+- **§17.1 "caption muncul di frame 0"**: 6/9, jadi target, bukan syarat mutlak (Old Souls 19 jt dan cannonanimates 15 jt tanpa caption di frame 0).
+- **§15 mission text di atas layar**: tidak terlihat di 0/9. Tetap opsi untuk format asalnya (VL2, cerita misi), bukan default Format G. Overlay yang melayani cerita (billboard penghitung, HUD POV, satu sisipan penjelas) boleh, lihat §18.4 butir 10–11.
 - **QUALITY master 9:16**: tetap; 3:4 hanya catatan uji (§18.5).
-- **"Kata kunci = warna benda" (§6, PLAYBOOK §8.10)** vs VoidCast satu warna merah untuk kata aturan: tidak bentrok, dua cara sama-sama ada; default tetap kuning kita sampai A/B.
+- **"Kata kunci = warna benda" (§6, PLAYBOOK §8.10)** vs VoidCast/cannonanimates satu warna merah untuk kata penekanan: tidak bentrok, dua cara sama-sama ada; default tetap kuning kita sampai A/B (kuning penuh terlihat di ToasterRants 12 jt).
 
 ## 19. Shader, tekstur, detail dari 34 frame close-up (23 Des 2026)
 
@@ -372,7 +395,7 @@ Sumber: `riset/continuous/audit-2026-12-22/studi-shader-tekstur-6-video.md` (Gne
 
 ## 20. Panjang shot, gerak kamera, animasi caption terukur (23 Des 2026)
 
-Sumber: `riset/continuous/audit-2026-12-22/ukur-shot-caption-4-video.md` + log mentah `shot/` (Gneef Sorry, Blocko Slowpoke, SensBlox Ocean, VoidCast Sorry×10; 360p, 0,5× (0,25× di detik awal Gneef), satu frame tiap 0,13–0,35 dtk video; 30 dtk awal + jendela twist 6–8 dtk; 96 shot). Batas tepi shot ±0,2 dtk; potongan atau pop < 0,23 dtk bisa terlewat.
+Sumber: `riset/continuous/audit-2026-12-22/ukur-shot-caption-4-video.md` + log mentah `shot/` (Gneef Sorry, Blocko Slowpoke, SensBlox Ocean, VoidCast Sorry×10; 360p, 0,5× (0,25× di detik awal Gneef), satu frame tiap 0,13–0,35 dtk video; 30 dtk awal + jendela twist 6–8 dtk; 96 shot). Batas tepi shot ±0,2 dtk; potongan atau pop < 0,23 dtk bisa terlewat. 3 video tambahan §18 (Peter, ToasterRants, cannonanimates) **tidak** diukur panjang shotnya: angka shot di bawah tetap n = 4.
 
 | | Gneef Sorry | Blocko Slowpoke | SensBlox Ocean | VoidCast Sorry×10 |
 |---|---|---|---|---|
@@ -386,9 +409,9 @@ Aturan (menggantikan angka lama di §5, §13.1, §17.1, §6 bila berbeda):
 2. **Pola twist (3/4 video):** satu push pelan 1,6–2,7 dtk → 2–3 potongan 0,3–0,65 dtk tepat di kata aksi (benturan, wajah, benda) → wide ≥0,9 dtk. Flash putih opsional.
 3. **Semua potongan hard cut** (0 dissolve, 0 fade, 0 flash di 96 shot). Potongan jatuh di kata baru, biasanya kata pertama klausa.
 4. **Kamera:** ≥60% shot bergerak (push-in pelan paling umum; SensBlox drone/crane). Shot diam boleh bila ada gerak besar di dalam frame (puing, kerumunan, efek). 1–2 push-in cepat per 30 dtk.
-5. **Caption:** satu kata, muncul penuh di frame pertamanya, ganti tiap 0,2–0,35 dtk, tanpa animasi terlihat di 4/4; posisi ±68% dari atas. Default kita jadi ganti kata polos; pop 140 ms jadi opsi A/B. Kata bunyi (BOOM, CRASH) kapital dan ditahan ±0,9 dtk.
+5. **Caption:** satu kata, muncul penuh di frame pertamanya, ganti tiap 0,2–0,35 dtk, tanpa animasi terlihat di 4/4; posisi 62–74% dari atas (9 video, median ±68%, §18.1). Default kita jadi ganti kata polos; pop 140 ms jadi opsi A/B. Kata bunyi (BOOM, CRASH) kapital dan ditahan ±0,9 dtk.
 6. Campuran shot: MS terbanyak, lalu WS, CU, dan 1–4 insert benda per 30 dtk (±1 insert per kalimat).
-7. Frame 0: kamera sudah bergerak di 4/4; whip miring ±25° hanya Gneef (opsional).
+7. Frame 0: kamera sudah bergerak di 4/4 (8/9 di studi frame §18.2); whip miring ±25° hanya Gneef (opsional).
 
 ## 1. Format cerita (hook & struktur)
 
@@ -497,7 +520,7 @@ Proporsi avatar Roblox klasik (R6):
 - **Satu kata per layar, di tengah**, dengan font tebal, outline hitam, dan shadow. (Archivo Black 76 pt lama diganti QUALITY_SETTINGS "Teks Remotion": Montserrat 900; ukuran terukur kanal top dan alternatif A/B di §18.1.)
 - Kata kunci berwarna **kuning** `#FFD700`. Dialog karakter lain memakai warna sendiri (Nenek: pink).
 - Animasi pop: skala 75% → 108% → 100% dalam 140 ms. (§20: 0/4 video terukur memperlihatkan pop; default kini ganti kata polos, pop jadi opsi A/B.)
-- ~~Hook ditaruh di bagian atas ("IN THIS WORLD...") selama 3 detik pertama.~~ Opsional, hanya untuk A/B: 0/6 video kanal top yang kita ukur memakai teks hook di atas (§18.6). Hook default = gambar frame 0 + caption kata pertama.
+- ~~Hook ditaruh di bagian atas ("IN THIS WORLD...") selama 3 detik pertama.~~ Opsional, hanya untuk A/B: 0/9 video kanal top yang kita ukur memakai teks hook di atas (§18.6). Hook default = gambar frame 0 + caption kata pertama.
 - Gaya alternatif untuk horor (Bellhollow): 2–3 kata HURUF KAPITAL dengan kata kunci kuning, misalnya "IN **THIS** TOWN".
 - Kartu penutup: layar digelapkan 60%, pertanyaan CTA, dan "PART 2?".
 - **Riset berkelanjutan 19 Des (22 video baru + 24 Reels):** caption 1–3 kata putih tebal dengan garis/bayangan di

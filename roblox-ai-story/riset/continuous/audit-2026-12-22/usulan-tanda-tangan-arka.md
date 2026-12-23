@@ -1,6 +1,6 @@
 # Usulan tanda tangan kanal Arka (keunikan + keorisinilan) — 23 Des 2026
 
-**Status: USULAN.** Belum wajib sampai pemilik kanal setuju dan uji A/B (§5) berjalan. Setiap pilihan di bawah ditandai `[bukti: …]` dengan temuan yang diikutinya. Angka views dan hitungan diambil dari PLAYBOOK §12, §15, §16, STYLE_GUIDE §18–§20, dan `riset/continuous/audit-2026-12-22/analisis-jokes-hook-orisinalitas.md` (selanjutnya "AJH"). Cek kata dilakukan dengan `grep -i` / `grep -iw` pada 180 file `riset/continuous/transkrip/*.txt` (C1–C41, CT, CR, CI, T).
+**Status: USULAN.** Revisi 23 Des 2026: §4 ditulis ulang sesudah uji judul YouTube (4 dari 9 premis TAKEN, lihat `cek-judul-arka-dan-grafis-3-kanal.md`). Belum wajib sampai pemilik kanal setuju dan uji A/B (§5) berjalan. Setiap pilihan di bawah ditandai `[bukti: …]` dengan temuan yang diikutinya. Angka views dan hitungan diambil dari PLAYBOOK §12, §15, §16, STYLE_GUIDE §18–§20, dan `riset/continuous/audit-2026-12-22/analisis-jokes-hook-orisinalitas.md` (selanjutnya "AJH"). Cek kata dilakukan dengan `grep -i` / `grep -iw` pada 180 file `riset/continuous/transkrip/*.txt` (C1–C41, CT, CR, CI, T).
 
 **Prinsip:** fungsi beat Format G tetap dipakai (12 beat, PLAYBOOK §15.1), tetapi **semua kata pemicu, nama, frasa berulang, dan pola judul milik kita sendiri** [bukti: AJH §3.5 butir 1 — repo meniru tanda tangan Gneef; PLAYBOOK §12.1 — video yang terlihat seperti punya orang lain tidak didorong].
 
@@ -25,8 +25,8 @@ Kalimat 2 = fungsi "You see," (cara kerja + akibat, ≤ 6 dtk, kalimat 1+2 ≤ 9
 | Varian | Kalimat 2 (pola) | Contoh | Kapan |
 |---|---|---|---|
 | A "Fine print." | "Fine print: <cara kerja>. <akibat 3–6 kata>." | "In this town, every promise you break shows up on your skin. Fine print: it's written in your own handwriting. And it never washes off." | Hukum aturan/larangan (paling sering) |
-| B "I checked." | "I checked. <angka/bukti terukur>." | "In this town, rice you leave on your plate grows legs. I checked. Eleven grains, eleven tiny people, all following my uncle." | Hukum yang bisa dihitung; langsung memberi bukti dunia lucu (pola R6Rants "tiga bukti dengan angka", PLAYBOOK §16.2 butir 5, tanpa meniru kalimatnya) |
-| C "In Garis, …" | Kalimat 1 memakai nama kota, kalimat 2 = "Here, <akibat konkret>." | "In Garis, nobody leaves a house without saying goodbye. Here, if you forget, your voice stays behind." | Episode pemeran tetap / sekuel (§4 Seri C) |
+| B "I checked." | "I checked. <angka/bukti terukur>." | "In this town, rice you leave on your plate cries until someone eats it. I checked. Eleven grains, one very loud uncle." (contoh lama "grows legs … following" diganti: mekanik itu TAKEN, §4.1 A1) | Hukum yang bisa dihitung; langsung memberi bukti dunia lucu (pola R6Rants "tiga bukti dengan angka", PLAYBOOK §16.2 butir 5, tanpa meniru kalimatnya) |
+| C "In Garis, …" | Kalimat 1 memakai nama kota, kalimat 2 = "Here, <akibat konkret>." | "In Garis, the drafts are gone now. Here, even the curtains hang still." (contoh lama "goodbye … your voice stays behind" diganti: ide suara tertinggal dibuang, §4.1 A2) | Episode pemeran tetap / sekuel (§4 Seri C) |
 
 - Cek salinan: `fine print` 0 file; `small print` 1 file (C35-KcHS4Ekiqas, kalimat biasa, bukan pembuka); `I checked` sebagai kalimat 2 — tidak ada di baris 0:00–0:08 (lihat lampiran grep §4.4); `garis` 1 file (C26, kata Indonesia dalam catatan tutorial "garis mulut", bukan nama kota).
 - Larangan: varian di atas **tidak** dipakai di Format F (SensBlox, 185–210 wpm) supaya tidak bercampur dengan "And there's only one rule." [bukti: PLAYBOOK §15.7].
@@ -68,7 +68,7 @@ Warna identitas dipilih supaya tidak bertabrakan dengan teal Arka `#2a9d98`/`#1f
 
 | Nama | Peran | Sifat satu baris | Warna identitas | Gag berulang (tanam → bayar lintas episode) | Cek salinan (grep -iw) |
 |---|---|---|---|---|---|
-| **Dita** | adik Arka, 8 th | Menyelesaikan setiap debat dengan **suit** (gajah–orang–semut) dan **selalu** memilih semut. | kuning mustard `#e0a526` (jas hujan/jepit kuning) | Semua orang menang lawan Dita… sampai Seri C ep 1, saat aturan asli suit ("semut masuk telinga gajah") menjadi solusi klimaks. Tiap episode lain: satu kalimat "Dita picked ant. Again." | `dita` 0 file; `rock paper`/`scissors` 0; `semut` 0 |
+| **Dita** | adik Arka, 8 th | Selalu duduk tepat di depan kipas angin, apa pun hukumnya. | kuning mustard `#e0a526` (jas hujan/jepit kuning) | Satu kalimat per kemunculan: "Dita, step away from the fan." Bayar: Seri C ep 1 (Masuk Angin), kebiasaan itu yang membuat angin masuk ke Dita. (Versi pertama memakai suit gajah–orang–semut; dibatalkan 23 Des karena tren batu-gunting-kertas sedang jenuh di Shorts, §4.3.) | `dita` 0 file; `fan` 2 (Gneef Playground Plains, Rilo clouds; kata lepas); `kipas` 1 (CR9 tutorial) |
 | **Mbah Uti** | nenek, tinggal serumah | Tidak pernah membiarkan Arka keluar rumah tanpa memasukkan **permen jahe** ke kantong hoodie. | lavender `#8e7cc3` (kebaya/kerudung) | Permen jahe ada di kantong Arka **di setiap video** (insert 0,5 dtk di 25% awal). 1 dari 3 episode, permen itu menjadi benda klimaks (loop tonton ulang). Taruhan emosi default bila cerita butuh "orang dipertaruhkan". | `uti` 0; `ginger` 0; `grandma` 10+ file (peran nenek umum di genre, nama dan gag kita baru) |
 | **Pak Hadi** | penjaga ronda malam | Memukul kentongan tepat waktu, tetapi semua jam lain di Garis selalu lima menit terlalu cepat — katanya. | merah bata `#9b3b2a` (sarung) | "Pak Hadi is never late. Everything else is early." Dipakai 1× per kemunculan, kalimatnya berubah satu kata tiap episode. Bayar: di satu episode, "lima menit" itu menyelamatkan kota. | `hadi` 0; `kentongan` 0; `watchman`/`night watch` 0 |
 | **Bu Sri** | pemilik warung | Mencatat utang semua orang di buku besar bersampul merah muda — saingan buku saku Arka. | magenta `#b8327a` (celemek) | Dua pencatat di satu kota: Bu Sri mencatat utang, Arka mencatat keanehan. Gag: Arka masih berutang "seribu" sejak p. 1, dan utang itu disebut sekali per kemunculan. Bayar: buku Bu Sri menjadi bukti twist di satu episode. | `sri` 0; `warung` 0; `ledger` 0; `debt` 0 |
@@ -87,7 +87,7 @@ Catatan pemakaian:
 | Orang dipertaruhkan (beat 5, ≤ 17%) | Dita atau Mbah Uti (default); Pak Hadi/Bu Sri bila cerita kota | 5 |
 | Lelucon bukti dunia (beat 3, 6–14%) | cameo 1 baris salah satu pemeran tetap (gag berulangnya) | 3 |
 | Noted #1 lucu (15–35%) | reaksi Arka pada Gilang atau Dita | 3–5 |
-| Benda tanam klimaks | permen jahe Mbah Uti, buku Bu Sri, kentongan Pak Hadi, suit Dita (maks. 1 per video) | 3 → 10 |
+| Benda tanam klimaks | permen jahe Mbah Uti, buku Bu Sri, kentongan Pak Hadi, kipas Dita / koin kerokan Uti (maks. 1 per video) | 3 → 10 |
 | Callback penutup | frasa pemeran tetap yang ditanam di beat 3/5 | 12 |
 | Tamu episode (antagonis/penguasa) | tokoh baru, nama 1–2 suku kata, dicek grep sebelum dipakai | 6–11 |
 
@@ -133,89 +133,87 @@ STYLE_GUIDE §20 butir 3: **semua potongan hard cut** (0 dissolve, 0 fade, 0 fla
 - **Pola judul milik kita:** 1 kata benda/konsep + 1 emoji, **tanpa** "<Benda> World" (Rilo) dan tanpa akhiran "-poke" (Blocko) [bukti: PLAYBOOK §15.2 — Gneef 47/48 judul 1–3 kata; §16.5 — G-U menyalin pola judul Rilo]. Tanda serial dibawa oleh nomor halaman buku saku (§1.4), bukan oleh judul.
 - **Urutan rilis berselang** A1, B1, C1, A2, B2, C2, A3, B3, C3 supaya tipe twist tidak beruntun. Distribusi twist 9 episode: hukum ditafsir ulang 2, narator penyebab 2, hukum dipalsukan penguasa 2, identitas 2, pengkhianatan **1** (oleh tamu, bukan pemeran tetap) [bukti: PLAYBOOK §15.1 beat 9 taksonomi Gneef (pengkhianatan 30/48, dipalsukan 16, identitas 11, narator penyebab 10, ditafsir ulang 10); §16.4 butir 5 — pengkhianatan maks. 1 dari 3 berturut-turut].
 - **Seri A** mengikuti sinyal terkuat korpus: hukum atas tindakan sehari-hari (Gneef median 10,01 jt, n = 9, vs 4,34 jt; bias coding diakui) [bukti: PLAYBOOK §16.2 butir 2]. **Seri B** = dunia satu unsur lokal yang harus spektakuler secara gambar (aturan pengganti bila hukum tidak menyentuh tindakan sehari-hari) [bukti: §15.3; §16.2 butir 2; C29 SensBlox 38,6 jt]. **Seri C** = arsitektur sekuel model Blocko (hit → kelanjutan → crossover) [bukti: §2.1 Slowpoke 40 jt → Fastpoke 24,1 jt → Slowpokes 11,8 jt].
-- Status uji: uji 1, 2, 4, 6, 7, 8 dijalankan di dokumen ini (kata kunci + peta trope AJH §3.1–3.2). **Uji 3 (judul di YouTube/TikTok) dan uji 5 (3 tebakan twist dari orang lain) BELUM dijalankan** — tidak ada browser di sesi ini dan butuh pembaca manusia. Jalankan keduanya sebelum menulis naskah (§5.1 langkah 2).
+- Status uji (revisi 23 Des 2026, sesudah uji judul): uji 1, 2, 4, 6, 7, 8 dijalankan di dokumen ini (kata kunci + peta trope AJH §3.1–3.2). **Uji 3 (judul/premis di YouTube) sudah dijalankan untuk 9 premis versi pertama** (`cek-judul-arka-dan-grafis-3-kanal.md` bagian A): **4 TAKEN** (A1 Leftovers, A3 Pens, B1 Kites, C1 Ant) → **diganti** di bawah; A2, B2, B3 SIMILAR → judul diganti (dan twist B3 diganti); C2, C3 ikut dirombak karena bergantung pada A1/C1. **Premis pengganti di bawah belum dicari di YouTube** (ditandai "perlu cek YouTube") — hanya grep 186 file `riset/continuous/transkrip/`. TikTok tidak bisa dicari tanpa masuk akun (diblokir). Uji 5 (3 tebakan twist dari orang lain) belum dijalankan untuk semua episode.
+- **Pelajaran uji judul:** niche "In this town/world" di YouTube Shorts sekarang dibanjiri kanal kecil (puluhan unggahan per hari); premis "benda sehari-hari + kata kerja ajaib" hampir pasti sudah dipakai dalam hitungan hari. Karena itu setiap premis pengganti (1) **memulai kalimat 1 dari unsur lokal** (nasi nangis, rupa pemilik, ondel-ondel, angklung, mudik, masuk angin), (2) memakai **judul kata lokal**, bukan satu kata Inggris generik + emoji generik (👋 🪁 🎶 ✊ 🏝️ bertabrakan), (3) bersandar pada twist dan pemeran tetap, bukan pada permukaan premis.
 
 ### 4.1 Seri A — "Hukum Harian" (Format G, 2:15–2:58)
 
-**A1. Leftovers 🍚** (p. 1)
-- Hukum: "In this town, every grain of rice you leave on your plate grows legs and follows you home."
-- Unsur lokal: pepatah orang tua Indonesia "nasinya nangis kalau tidak dihabiskan", dibuat harfiah.
-- Bukti dunia: tamu kondangan pulang diikuti parade nasi; Pak Hadi diikuti 300 butir ("he calls them the night shift"); Bu Sri menjual sepatu mungil. Arka selalu menghabiskan piringnya — "I checked. Zero." Taruhan: Dita, pemilih makanan, diikuti ribuan.
-- Twist (**hukum ditafsir ulang**): butir-butir itu tidak menghukum; mereka mengikuti orang yang akan **menanam** mereka. Sawah Garis mati karena tak ada lagi yang menanam, dan satu-satunya anak tanpa benih adalah Arka.
-- Tanam lucu → bayar: "night shift" Pak Hadi → pasukan Pak Hadi + Dita menanami sawah di klimaks. Callback: "Now I leave one grain. On purpose."
-- Grep: `rice` 0, `grain`/`grains` 0, `leftovers` 1 (C35-y_fewx-cBug Rilo, sisa makanan kastil untuk makhluk hutan — benda sama, mekanik berbeda), `follows` 9 (termasuk Rilo "A Mask Follows Everyone" 3,18 jt: kata kerja sama, benda berbeda), judul `leftover` 0. Peta trope: Gneef "5 Second Rule" (lantai mengambil benda) dan "Fruits & Veggies" (anak = sayur) — benda/mekanik berbeda.
+**A1. Nasi 🍚** (p. 1) — *pengganti "Leftovers 🍚" (TAKEN: aoiE-Wj1nkA "In This Town LEFTOVERS Follow You 🥦", sisa makanan tumbuh kaki dan mengikuti; juga X5JLWxak8ZA "Anything You Feed Follows You Home" 19K). Perlu cek YouTube.*
+- Hukum: "In this town, rice you leave on your plate cries until someone eats it." (14 kata; **tanpa** "follows", "legs", "home").
+- Unsur lokal: pepatah orang tua "nasinya nangis kalau tidak dihabiskan", dibuat harfiah **persis** (menangis, bukan berjalan).
+- Bukti dunia: kondangan selesai dengan tamu menghabiskan piring orang asing; warung menjual penyumbat telinga di samping kerupuk; Pak Hadi tidur nyenyak di pos ronda di tengah tangisan ("he calls it the night choir"); Bu Sri menjual setengah porsi. Arka selalu menghabiskan piringnya — "I checked. Zero." Taruhan: Dita, pemilih makanan; piringnya menangis semalaman dan tangisan seluruh kota makin keras tiap minggu.
+- Twist (**hukum ditafsir ulang**, dipertahankan dari versi pertama): nasi tidak menangis minta dimakan; ia menangis minta **ditanam**. Butir yang jatuh ke lumpur langsung diam (detail salah di beat 7). Sawah Garis mati karena tak ada lagi yang menanam; tangisan makin keras = sawah memohon.
+- Tanam lucu → bayar: "night choir" Pak Hadi → regu ronda + Dita menanam semua butir yang menangis malam itu; kota sunyi untuk pertama kali. Callback: "Now I leave one grain. On purpose."
+- Grep (186 file): `rice` 0, `grain` 0, `cries` 3 / `crying` 18 (tangis tokoh, tidak ada makanan menangis), `plate` 9 — **termasuk Rilo C35-e_Uo0iQSens "In This Town, Never Finish Your Plate 🍕" (128 rb)**: sisakan satu suap sebagai "sewa" untuk wanita dapur, piring bersih tiga kali → ia mengikutimu pulang. Benda sama (sisa di piring), mekanik terbalik (menyisakan = aman vs menyisakan = nasi menangis) → **⚠ risiko sedang**: jangan pakai detail "suap terakhir"/"wanita dapur"/"mengikuti". `planted` 1 (C34 Skins, kata lepas), `seed` 2, `mud` 11, `field` 6 (kata lepas), `earplugs` 2 (Blocko, CT11; properti lepas), `sawah` 0.
 
-**A2. Goodbye 👋** (p. 4)
-- Hukum: "In this town, if you leave a house without saying goodbye, it never lets you back in."
-- Unsur lokal: budaya pamit.
-- Bukti dunia: remaja tidur di teras; kurir pamit ke setiap rumah yang dilewati; Gilang terkunci di luar kamar mandinya sendiri. Arka pamit ke setiap ruangan, termasuk kulkas (Noted #1). Taruhan: Mbah Uti mulai pelupa dan suatu malam terkunci di luar rumahnya sendiri.
-- Twist (**narator penyebab**): Arka setiap pagi pamit ke semua ruangan "untuk" Uti supaya Uti tidak terlambat; rumah mengira Uti sudah pergi selamanya.
-- Tanam → bayar: permen jahe Uti; rumah mengenali bau jahe saat Uti mengucap "aku pulang". Callback: "Now I only say goodbye for me."
-- Grep: `goodbye` 5 file (C34-0Xt6fzpILhM, C34-QjNQDZ65k6I, C35-VnPW-HvbYY0, CI1, CT4: kata dalam cerita, tidak ada mekanik "pamit"); `let me back in` 1 (C34 Rats, kota gigi, mekanik berbeda); judul `goodbye` 0. Dari ide awal "suara tertinggal di rumah" **dibuang** karena twist "suara itu ternyata suara narator sendiri" = twist Gneef "Spinning" (18,45 jt, AJH §3.1 #4) dan `voice` muncul di 39 file (Blocko "Inside Voice"). Catatan: wilayahnya dekat contoh repo sendiri "Shoes 👟" (§16.4, rumah + ambang pintu) — jangan rilis keduanya berdekatan.
+**A2. Pamit 🚪** (p. 4) — *ganti judul dari "Goodbye 👋" (SIMILAR: ≥ 12 Short "In this town + goodbye", nQJ5DHsDa6c memakai 👋 persis; mekanik "rumah mengunci" belum terlihat). Judul "Pamit" perlu cek YouTube.*
+- Hukum (rumah sebagai pelaku di kalimat 1, saran uji judul): "In this town, a house remembers who said goodbye, and it only opens for them." (15 kata).
+- Unsur lokal, bukti dunia, taruhan, twist (**narator penyebab**), tanam → bayar, dan callback **tetap** seperti versi pertama: remaja tidur di teras; kurir pamit ke setiap rumah; Gilang terkunci di luar kamar mandinya sendiri; Arka pamit ke setiap ruangan termasuk kulkas (Noted #1); Mbah Uti terkunci di luar; twist: Arka pamit "untuk" Uti setiap pagi sehingga rumah mengira Uti sudah pergi selamanya; permen jahe → "aku pulang"; callback "Now I only say goodbye for me."
+- Grep: `pamit` 0, `goodbye` 5 (kata dalam cerita), `locked out` 0, `door` 72 (kata umum), `never lets you back` 0. Prioritas produksi: satu-satunya premis yang mekaniknya sudah dicari di YouTube dan belum terlihat.
 
-**A3. Pens 🖊️** (p. 7)
-- Hukum: "In this town, anything you borrow walks back to its owner at midnight, with you still holding it."
-- Unsur lokal: budaya "minjem pulpen nggak balik" + warung utang (Bu Sri).
-- Bukti dunia: pulpen sekolah menyeret murid pulang tiap malam; sepeda pinjaman Gilang menyeretnya keliling kota; Bu Sri tidak pernah meminjamkan apa pun. Arka masih memegang pulpen Bu Sri sejak p. 1 (utang "seribu"). Taruhan: keluarga Arka, rumahnya mulai berjalan tiap tengah malam.
-- Twist (**hukum dipalsukan penguasa**): pemilik toko gadai (tamu) diam-diam mencap barang dan rumah warga "PINJAMAN", sehingga hukum mengira semuanya pinjaman dan membawa warga ke tokonya. Bukti: buku besar Bu Sri (siapa membeli apa) tidak cocok dengan cap.
-- Tanam → bayar: dua pencatat — buku saku Arka + buku besar Bu Sri. Callback: "Seribu. Paid. I'm keeping the pen."
-- Grep: `pens` 0, `pen` 1 (C34 Flavors, kata lepas), `borrow` 1 (C40 cannonanimates "The Boy Who Could Borrow People's Talent" 15,4 jt — kata kerja sama, benda/mekanik berbeda (menyentuh → meminjam bakat)), `borrowed` 1 (Rilo, kata lepas), `pawn`/`pawnshop` 0, `stamp` 1 (C37, kata lepas), `midnight` 24 (kata umum). **Judul "Borrowed" dihindari** karena kata judul cannonanimates 15,4 jt; dari ide awal "janji ingkar tertulis di kulit" **dibuang** karena dekat Blocko "Ten No's 🚫" (15,3 jt: "a yes here is a promise" + angka di dada).
+**A3. Utang 🧾** (p. 7) — *pengganti "Pens 🖊️" (TAKEN: 64-pEIDoYWc "in this town, anything you borrow walks home by itself" 1,4K; juga 3Mp2-bOYONM "Everything You Lose Walks Back Home"). Perlu cek YouTube.*
+- Hukum: "In this town, keep something you borrowed, and you slowly start to look like its owner." (16 kata; barang **tidak** berjalan pulang).
+- Unsur lokal: "minjem pulpen nggak balik" + utang warung (Bu Sri).
+- Bukti dunia: satu kelas punya alis Bu Guru (pulpen pinjaman); Gilang meminjam sepeda ayahnya setahun dan punya kumis di umur 12; Bu Sri tidak pernah meminjamkan apa pun. Arka masih memegang pulpen Bu Sri sejak p. 1 (utang "seribu") dan punya satu helai alis magenta. Taruhan: keluarga Arka pelan-pelan mirip orang asing — pemilik toko gadai.
+- Twist (**hukum dipalsukan penguasa**, dipertahankan): pemilik toko gadai (tamu) diam-diam mencap rumah dan barang warga "PINJAMAN", sehingga hukum mengira semua milik dia dan seluruh kota pelan-pelan berwajah dia. Bukti: buku besar Bu Sri (siapa membeli apa) tidak cocok dengan cap.
+- Gambar klimaks: lautan wajah yang sama di alun-alun (STYLE_GUIDE §18.4 butir 13). Tanam → bayar: dua pencatat — buku saku Arka + buku besar Bu Sri. Callback: "Seribu. Paid. I'm keeping my face."
+- Grep: `borrow` 1 (C40 cannonanimates, pinjam bakat — kata kerja sama, mekanik beda), `borrowed` 1 (kata lepas), `owe` 0, `debt` 0, `pawn` 0, `stamped` 1 (C34 Playground Plains, logo acara, kata lepas), `look like` 7 — **termasuk Gneef C34-Vl38CWFF9UE "The Potter 🧱" (7,1 jt)**: penguasa membentuk ulang tubuh warga ("I won't look like me anymore") → **⚠ risiko sedang** (penguasa mengubah rupa warga); bedakan dengan mekanik pinjam-mirip-pemilik dan twist cap palsu; uji twist wajib. `eyebrows` 0, `mustache` 2 (kata lepas). Judul "Borrowed" tetap dihindari (cannonanimates 15,4 jt).
 
 ### 4.2 Seri B — "Dunia Garis" (dunia satu unsur lokal, Format G atau G-U)
 
-**B1. Kites 🪁** (p. 2)
-- Hukum: "In this world, everyone is tied to a kite, and if your string gets cut, you float away with it."
-- Unsur lokal: musim adu layangan, benang gelasan (berlapis kaca).
-- Gambar spektakuler: langit penuh layangan berwarna, orang menggantung pada tali di atas atap saat senja; ritual "nikah" = dua tali disimpul.
-- Bukti dunia: anak-anak mengisi saku dengan batu; Pak Hadi memakai sarung sebagai layangan; benang gelasan dilarang. Arka: layangan terkecil, tali terpanjang (disambung halaman bukunya). Taruhan: Dita, layangannya terbang terlalu tinggi.
-- Twist (**pengkhianatan oleh tamu**, satu-satunya di 9 episode): juara layangan kota yang dipercaya semua orang diam-diam memakai gelasan untuk memutus tali anak-anak dan mengumpulkan layangan mereka. Pengkhianat bukan pemeran tetap.
-- Tanam → bayar: sifat fisik dari beat 3 "kertas basah tidak bisa terbang" → hujan menurunkan semua orang; halaman buku Arka di talinya menjadi "jangkar".
-- Grep: `kite` 1 (C37 VoidCast "Sorry 10 Times": layangan Pearl sebagai properti, tanpa mekanik), `kites` 0, `string` 3 (kata lepas), `glass` 21 (kata umum), `gelasan` 0, judul `kite` 0. Peta trope: Gneef "Spinning" (hidup di gasing) = "hidup terikat benda mainan"; mekanik kita berbeda (tali putus → melayang, bukan duel → debu). Risiko sedang: pastikan tidak ada adu satu lawan satu yang menjadi inti.
+**B1. Ondel-Ondel 🎎** (p. 2; emoji bukan 🎭 karena dipakai Peter "Hiding Your FACE is Illegal 🎭" 7,2 jt) — *pengganti "Kites 🪁" (TAKEN: y6CJpwHB4Eo "Every Kid Is Tied To A Kite 🪁" 1,5K; GHlVDDfnNZo "...Mine Is Tiny 🪁" = sifat Arka; fIuJN3gogMw "Don't Cut The Kite String"; ≥ 12 video layangan). Perlu cek YouTube.*
+- Hukum: "In this world, every village has a giant ondel-ondel, and it only walks to bring a lost child home." (20 kata; satu gambar spektakuler, di bawah batas 25 kata §16.2 butir 1).
+- Unsur lokal: ondel-ondel Betawi (boneka raksasa bambu yang aslinya dipikul orang di dalamnya).
+- Gambar spektakuler: boneka 8–10× tinggi tokoh berjalan pelan melintasi sawah saat senja, anak kecil di telapak tangannya; tiap desa punya wajah ondel-ondel sendiri (merah/putih).
+- Bukti dunia: anak-anak sengaja "tersesat" supaya digendong pulang; langkahnya menggoyang etalase warung Bu Sri; orang tua menulis nama anak di telapak ondel-ondel. Arka mencatat jalur langkahnya setiap malam. Taruhan: Dita hilang dan ondel-ondel desa **tidak** berjalan.
+- Twist (**pengkhianatan oleh tamu**, satu-satunya di 9 episode, dipertahankan): pengrajin keliling yang dipercaya memperbaiki semua ondel-ondel diam-diam melubangi rangkanya, bersembunyi di dalam, dan mengemudikan ondel-ondel desa lain untuk membawa anak-anak "tersesat" ke desanya.
+- Tanam → bayar: sifat fisik beat 3 "ondel-ondel itu kosong; dulu orang berjalan di dalamnya" → Arka masuk ke ondel-ondel desanya sendiri dan menjemput Dita. Callback: kalimat "bring a lost child home" dengan arti baru.
+- Grep: `ondel` 0, `puppet` 1 (C34 Skins, kata lepas), `giant` 56 (kata umum; judul 2: Rilo "A Giant Leads Every Zombie", "Nobody Wakes The Giant"), `hollow` 5, `lost` 28 (kata umum), `statue` 9 (kata lepas). **Pemicu genderang sengaja tidak dipakai**: Rilo "Desert World" (4,3 jt) = "whatever answers your drum first is what you ride" (genderang memanggil makhluk raksasa). **⚠ uji 1**: orang luar tepercaya yang membawa pergi anak-anak ≈ dongeng Pied Piper; uji tebak twist wajib, ganti tipe twist bila tertebak.
 
-**B2. One Note 🎶** (p. 5)
-- Hukum: "In this world, everyone is born able to sing exactly one note, so nobody can sing a song alone."
-- Unsur lokal: angklung (satu tabung = satu nada) + gotong royong.
-- Gambar spektakuler: seluruh kota berdiri berjajar seperti angklung raksasa untuk lagu tahunan; tiap orang bercahaya warna nadanya saat bernyanyi.
-- Bukti dunia: ulang tahun butuh tujuh tetangga; Gilang mencoba solo dan menyanyikan "aaa" selama satu jam; tidak ada lagu yang lebih pendek dari jumlah tetangga. Arka: tidak pernah mengeluarkan nada sama sekali. Taruhan: Mbah Uti, ninabobonya kehilangan satu nada sejak 15 tahun.
-- Twist (**identitas**): lubang di lagu kota tiap tahun adalah nada Arka; nadanya bukan hilang tetapi terlalu tinggi untuk didengar siapa pun kecuali Uti, yang selama ini menyanyikan lagu dengan jeda tepat untuknya.
-- Tanam → bayar: jeda aneh di ninabobo Uti (beat 3) → klimaks. Callback memakai baris ninabobo.
-- Grep: `angklung` 0, `one note` 0, `anthem` 0, `lullaby` 1 (Rilo "Nobody Wakes The Giant", raksasa tidur — mekanik berbeda), `sing` 4, `song` 5 (kata lepas; Gneef "Beanstalk" memakai lirik salah sebagai petunjuk, AJH §3.1 #45 — **jangan** jadikan lirik salah sebagai petunjuk twist), judul `note` 0.
+**B2. Angklung 🎋** (p. 5) — *ganti judul dari "One Note 🎶" (SIMILAR: "One Note" dipakai di 2 judul, 🎶/🎵 umum; mekanik "satu orang satu nada" belum terlihat). "Angklung" belum dicari di YouTube: perlu cek.*
+- Hukum, unsur lokal, gambar, bukti dunia, taruhan **tetap** seperti versi pertama ("In this world, everyone is born able to sing exactly one note, so nobody can sing a song alone.").
+- Twist (**identitas**) **diubah**: versi pertama "nada Arka terlalu tinggi untuk didengar" punya pendahulu (C8HzEIXYhgc "Carol Singers Sing a Fifth Verse Nobody Can Hear" 1,1K). Versi baru: nada Arka bukan hilang — **nada Arka adalah jeda**. Lagu kota hanya jadi utuh dengan satu ketukan diam, dan Uti selama ini menyanyikan ninabobo dengan jeda tepat untuknya.
+- Tanam → bayar: jeda aneh di ninabobo Uti (beat 3) → klimaks: Arka "menyanyi" dengan diam di tengah ribuan orang. Callback memakai baris ninabobo.
+- Grep: `angklung` 0, `silence` 3 / `rest` 21 / `pause` 7 (kata lepas), `one note` 0, `lullaby` 1 (Rilo "Nobody Wakes The Giant", mekanik beda). Jangan pakai lirik salah sebagai petunjuk (Gneef "Beanstalk").
 
-**B3. Islands 🏝️** (p. 8)
-- Hukum: "In this world, the islands drift apart all year, and touch for only one night."
-- Unsur lokal: negara kepulauan + mudik (pulang sekali setahun).
-- Gambar spektakuler: dua pulau bertemu di bawah matahari senja besar, ribuan orang menyeberang di jembatan bambu selama satu malam [bukti visual: STYLE_GUIDE §18.4 butir 5 matahari besar untuk cerita dunia].
-- Bukti dunia: surat ditulis setahun sebelumnya; pernikahan dijadwalkan per malam sentuhan; Bu Sri buka warung terapung khusus malam itu. Arka mencatat jarak antarpulau tiap hari. Taruhan: ayah Arka di pulau seberang.
-- Twist (**hukum ditafsir ulang**): catatan Arka menunjukkan pulau lain diam di tempat; **pulau Garis** yang berlayar — dan pulau itu menjauh dari ayah setiap tahun karena seseorang terus menambah muatan di sisi timur.
-- Tanam → bayar: catatan jarak harian Arka = bukti dan solusi (memindah muatan). Callback: kalimat jarak dari beat 3 dibalik.
-- Grep: `island` 4 file (Gneef "Girl In The Tower", "Marbles" pulau awan, "Hold Your Breath"; Rilo "Ninth BELL" pelabuhan) — tidak ada pulau yang bergerak/bersentuhan; `islands` 1 (Rilo zombie, kata lepas); `drift` 4 (kata lepas); `ferry` 1 (Rilo lantern, kata lepas); judul `island` 0. Peta trope: "pulau ternyata makhluk" (Rilo Desert World, makhluk raksasa jadi rumah) **dilarang** dipakai sebagai twist; dekat juga "A Rotating World" Gneef (dunia miring karena berat) — mekanik "muatan memindah pulau" punya kemiripan fisika berat, jadi **risiko sedang**: buat penyebabnya bukan berat (mis. dayung tersembunyi di bawah pulau) bila uji twist menebaknya.
+**B3. Mudik 🛶** (p. 8) — *ganti judul dari "Islands 🏝️" (SIMILAR) dan **ganti twist**: "pulau kitalah yang berlayar" punya pendahulu (zheryPPwatU "we're the ones spinning" 6,6K), cadangan "dayung tersembunyi di bawah pulau" ≈ ojEWN_6E9NI "the rich islands don't float… we hold them up". Perlu cek YouTube.*
+- Hukum **tetap**: "In this world, the islands drift apart all year, and touch for only one night."
+- Unsur lokal, gambar spektakuler (jembatan bambu, matahari senja besar), bukti dunia, taruhan (ayah Arka di pulau seberang) **tetap**.
+- Twist baru (**hukum ditafsir ulang**): pulau tidak bertemu menurut kalender; mereka ditarik oleh **surat** — tiap surat yang menyeberang menarik dua pulau sedikit lebih dekat. Catatan jarak harian Arka menunjukkan jarak menyusut di minggu orang menulis surat. Tahun ini kantor pos ditutup dan semua orang pakai pesan suara, jadi malam sentuhan tidak akan datang.
+- Tanam → bayar: catatan jarak Arka = bukti; klimaks gotong royong: seluruh Garis menulis surat semalaman, Bu Sri menjual kertas dan perangko dari warung terapung. Callback: kalimat jarak dari beat 3 dibalik.
+- Grep: `mudik` 0, `island` 4 / `islands` 1 (tidak ada pulau bergerak), `letter` 4 / `letters` 8 (kata lepas; judul 0), `canoe` 0. **⚠** "kerinduan menarik dua tempat" dekat trope benang merah takdir; jangan pakai pulau yang ternyata makhluk (Rilo Desert World) atau sebab "berat muatan" (Gneef "A Rotating World").
 
-### 4.3 Seri C — "Suit" (arsitektur sekuel)
+### 4.3 Seri C — "Masuk Angin" (arsitektur sekuel)
 
-**C1. Ant 🐜** (p. 3)
-- Hukum: "In this town, every argument is settled with suit, and the loser turns into whatever they picked."
-- Unsur lokal: suit (gajah menginjak orang, orang menginjak semut, **semut masuk telinga gajah**).
-- Bukti dunia: pengadilan = meja kecil; kalah sebagai "orang" adalah yang terburuk ("Nothing happens, and everyone saw."); Dita sudah 41 kali jadi semut (kembali besok pagi). Taruhan: Dita.
-- Twist (**identitas**): wali kota baru selalu memilih gajah dan selalu menang; ia sebenarnya gajah yang dulu kalah sebagai "orang".
-- Tanam → bayar: gag lintas episode "Dita picked ant. Again." → Dita sebagai semut masuk ke telinga wali kota (aturan asli suit). Callback: kalimat yang sama, arti baru.
-- Grep: `ant` 0, `elephant` 0, `rock paper`/`scissors` 0, `suit` 6 (semua "jas"/"pakaian", bukan permainan), `ear` 12 (kata umum), judul `ant` 0. Peta trope AJH §3.2: tidak ada permainan tangan; "Diagonal Love" (catur) dan "Marbles" (kelereng) memakai permainan anak sebagai dunia — **satu tingkat konsep sama** (permainan anak → hukum), mekanik berbeda.
+Seri C versi pertama ("Suit": Ant 🐜 → Elephant 🐘 → Rematch ✊) **dibatalkan**: C1 TAKEN (ip56YmpQ9UY "Every Argument Is Settled With Rock, Paper, Scissors" 3,3K; EL8qkRnYDr8 "You REALLY Turn Into Rock Paper Scissors" 8,1K; lan_oHnnuw4 "...You Become What Beat You" 8,7K; ≥ 15 Short RPS dalam 6 hari; bab "Rock, Paper, Scissors - Gneef" di kompilasi QQhFwq5WQns), C2 masuk wilayah "aturan debat" yang padat (seri "nobody's allowed to argue" Part 3–5), C3 bergantung pada A1 + C1 dan hukumannya sudah ada (lk9idTphSQ8). Seri pengganti tetap model Blocko (hit → kelanjutan → crossover) dengan unsur lokal yang lebih spesifik: **masuk angin + kerokan**.
 
-**C2. Elephant 🐘** (p. 6, sekuel langsung)
-- Hukum: "In Garis, nobody plays suit anymore, so every argument just keeps going." (varian pembuka C, §1.2)
-- Bukti dunia: dua tetangga berdebat soal pagar sejak p. 3 dan sekarang tinggal di atas pagar; rapat RT tidak pernah selesai; Gilang menang semua debat karena tidak pernah berhenti bicara.
-- Twist (**narator penyebab**): Arka sendiri yang menulis larangan suit di papan kota sesudah C1 untuk melindungi Dita; larangan tertulis Arka menjadi hukum karena ia satu-satunya yang mencatat.
-- Tanam → bayar: "Noted." dipakai sebagai kata yang mengakhiri debat (Noted #2 = Arka mengakui salah). Callback ke C1.
-- Grep: `elephant` 0, `argument` (lihat lampiran §4.4), judul `elephant` 0. Mekanik "hukum tertulis menjadi nyata" ada sebagai trope umum (gambar jadi nyata, Gneef "Paper & Ink"); di sini yang nyata adalah aturan, bukan gambar — **risiko sedang**, uji twist wajib.
+**C1. Masuk Angin 🌬️** (p. 3) — *perlu cek YouTube.*
+- Hukum: "In this town, wind that gets inside you turns you into a draft by sunset." (14 kata). Kalimat 2 (penjelas): hanya kerokan yang bisa mengeluarkannya.
+- Unsur lokal: masuk angin dan kerokan (koin + balsem, garis merah di punggung) dibuat harfiah.
+- Bukti dunia: kipas angin dilarang di atas nomor 1; Mbah Uti selalu membawa koin dan balsem; rumah tua penuh angin semilir yang menutup pintu — "That's not a draft. That's Grandpa." (lelucon tanam); orang bersendawa dan jemuran langsung kering. Arka menghitung angin di rumahnya di buku saku. Taruhan: Dita, yang selalu duduk di depan kipas ("Dita, step away from the fan." gag lintas episode).
+- Twist (**narator penyebab**): Arka setiap malam membuka jendela kamar supaya angin Mbah Kakung bisa "berkunjung" saat ia menulis; angin liar yang masuk ke Dita lewat jendela yang sama.
+- Tanam → bayar: sifat fisik beat 3 "angin rumah selalu bergerak ke orang paling hangat di rumah" → Arka membuka semua pintu, angin Mbah Kakung menarik angin liar keluar dari Dita sebelum matahari terbenam, koin Uti menyelesaikan. Callback: "That's not a draft. That's Grandpa." dengan arti baru.
+- Grep: `masuk angin` 0, `kerokan` 0, `draft` 0, `scrape` 0, `wind` 13, `fan` 2, `coin` 4, `chill` 1, `grandpa` 17. **⚠** Gneef C34-F6Fzt-SPAwY "Light Of Life 🕯️" (936 rb) punya kalimat twist "My brother was the wind" (angin = kedok kakak yang memadamkan lilin) dan Gneef "Playground Plains" (2,7 jt) punya **kipas raksasa tersembunyi** yang membuat angin palsu. Di C1 angin = kakek adalah **hukum dunia yang diketahui sejak awal**, bukan twist; jangan pernah menulis kalimat "<X> was the wind" dan jangan pakai kipas tersembunyi sebagai sebab.
 
-**C3. Rematch ✊** (p. 9, crossover)
-- Hukum (dua hukum bertemu, model Blocko "Slowpokes" = Slowpoke + Inside Voice): "In Garis, suit is back, and the loser has to finish everyone's leftovers." (hukum A1 + C1)
-- Bukti dunia: pasukan nasi dari A1 kembali; tiap kekalahan menambah piring; Dita masih memilih semut.
-- Twist (**hukum dipalsukan penguasa**): wasit suit (tamu) diam-diam menghitung butir nasi yang mengikuti seseorang sebagai "suara", sehingga orang yang paling sering kalah sengaja dibuat kalah.
-- Tanam → bayar: callback ke A1 "one grain, on purpose" + C1 semut. Satu-satunya episode tempat tokoh lain (Gilang) boleh mengucap "Noted." sebagai lelucon callback (§1.3 butir 4).
+**C2. Toples 🫙** (p. 6, sekuel langsung) — *perlu cek YouTube.*
+- Hukum (varian pembuka C, §1.2): "In Garis, the drafts are gone now — swept into cookie jars by the new wind-catcher." (14 kata).
+- Unsur lokal: toples kue Lebaran di setiap ruang tamu.
+- Bukti dunia: penangkap angin baru (tamu) menyapu jalan dengan toples, rumah jadi pengap; ruang tamu penuh toples berisi angin kakek-nenek berembun; Gilang menang lomba kipas karena tidak ada yang bisa melawan. Arka mencatat bahwa jubah si penangkap angin berkibar saat tidak ada angin (detail salah).
+- Twist (**identitas**): si penangkap angin adalah angin liar dari C1 yang dulu ditarik keluar dari Dita; ia memakai jubah dan mengumpulkan angin kakek-nenek supaya makin kuat.
+- Tanam → bayar: koin kerokan Uti (C1) dikerok ke jubahnya → angin keluar; semua toples dibuka, angin pulang ke rumah masing-masing. Noted #2 sebelum klimaks. Callback ke C1.
+- Grep: `toples` 0, `jar` 5 (Gneef Rats, Body Store, Marbles, Fruits & Veggies: toples sebagai benda lepas), `jars` 1, `cookie` 1 (kata lepas), `coat` 15 (kata umum). **⚠** "tokoh tak terlihat memakai jubah" ≈ trope manusia tak terlihat; uji tebak twist wajib.
+
+**C3. Sawah 🌾** (p. 9, crossover A1 + C1) — *perlu cek YouTube.*
+- Hukum (dua hukum bertemu, model Blocko "Slowpokes" = Slowpoke + Inside Voice): "In Garis, the rice still cries, and now the drafts carry the crying into every house." (16 kata).
+- Bukti dunia: tangisan nasi dari A1 kembali, kali ini dibawa angin kakek-nenek masuk ke kamar-kamar; kota mengangkat juru tanam resmi (tamu) untuk mengumpulkan butir yang menangis.
+- Twist (**hukum dipalsukan penguasa**): juru tanam memalsukan buku tanam dan menjual nasi ke kota sebelah; angin kakek-nenek membawa tangisan pulang **untuk memberi tahu** kota. Bukti: buku besar Bu Sri (siapa membeli nasi) vs buku tanam palsu.
+- Tanam → bayar: callback A1 "one grain, on purpose" + C1 "That's not a draft. That's Grandpa." Satu-satunya episode tempat tokoh lain (Gilang) boleh mengucap "Noted." sebagai lelucon callback (§1.3 butir 4).
 - Syarat: rilis C3 **hanya** bila A1 dan C1 masing-masing ≥ 2× median kanal saat itu (sekuel dari hit, bukan dari video sepi) [bukti: Blocko membuat sekuel dari video 40 jt; PLAYBOOK §8 "sekuel dalam 1–3 hari" talesbyyoshi].
-- Grep: `rematch` 0, `referee` 0, judul `rematch` 0.
+- Grep: `sawah` 0, `field` 6 / `fields` 2 (kata lepas), `harvest` 1, `farmer` 0, `sold` 9 (kata umum). Tidak ada penjual nasi palsu di korpus; tetap uji twist.
 
 ### 4.4 Lampiran grep (dihasilkan mesin, 23 Des 2026)
+
+**4.4a Versi pertama (180 file)** — tetap disimpan sebagai jejak; premis A1, A3, B1, C1–C3 di tabel ini sudah diganti (§4.0).
 
 Perintah: `grep -ilw -- "<kata>" riset/continuous/transkrip/*.txt` (tanpa beda huruf besar, kata utuh; frasa dicari utuh). Kolom "Judul" = kata muncul di judul (baris header `#`). 0 = tidak ada di 180 transkrip.
 
@@ -277,22 +275,96 @@ Catatan baca hasil grep:
 - `suit` 6 file semuanya berarti pakaian/jas; permainan suit/"rock paper scissors" 0.
 - Grep hanya menangkap kata yang sama, bukan ide yang sama. Kesamaan ide dicek manual terhadap 48 premis Gneef (AJH §3.1), peta trope (AJH §3.2), dan judul 45 Rilo + 26 judul kanal baru (header file). Kemiripan yang ditemukan sudah ditulis per episode di §4.1–§4.3.
 
+**4.4b Premis pengganti (186 file, 23 Des 2026, sesudah uji judul)** — perintah sama; kolom "Judul" = kata muncul di judul (teks dalam tanda kutip di baris header `#`). Grep hanya menangkap kata yang sama; kemiripan ide dicek manual dan ditulis per episode di §4.1–§4.3. **Belum ada pencarian YouTube untuk premis pengganti.**
+
+| Kata / frasa | File | Contoh file (maks. 4) | Di judul |
+|---|---|---|---|
+| `rice` | 0 | — | 0 |
+| `grain` | 0 | — | 0 |
+| `cries` | 3 | C34-2HOEwWK429s C37-lNvorKsCg9Y CT11-elii.rbl-7711080329414528270  | 0 |
+| `crying` | 18 | C12-fW-dGN7ryEA C15-BS0GMOIVb78 C34-2HOEwWK429s C34-MeSyYr4VRHM  | 0 |
+| `plate` | 9 | C23-JVskIm_HykQ C34--tZ70v_ORU4 C34-4J9jkz03LyM C35-8FMvIBLsZlo  | 1 |
+| `bite` | 8 | C34-2HOEwWK429s C35-10zCy5GbpAs C35-8Ju6NmreppI C35-XxV-Zf8JB2k  | 0 |
+| `planted` | 1 | C34-Vazct-xUKM0  | 0 |
+| `seed` | 2 | C35-e_Uo0iQSens C37-_tJ2uMXMe3A  | 0 |
+| `mud` | 11 | C30-XgHrK-zRj2k C34--tZ70v_ORU4 C34-5G4Ze_X--hQ C34-9r-KlDJaLGE  | 0 |
+| `earplugs` | 2 | C36-kaN6pCDq7k8 CT11-elii.rbl-7711080329414528270  | 0 |
+| `sawah` | 0 | — | 0 |
+| `field` | 6 | C34-SckQoL0qjN8 C35-BQ-dw4x1Eqo C35-e_Uo0iQSens C35-jkwXzwjxUAc  | 0 |
+| `harvest` | 1 | C34-ml7stI0ljDg  | 0 |
+| `farmer` | 0 | — | 0 |
+| `pamit` | 0 | — | 0 |
+| `goodbye` | 5 | C34-0Xt6fzpILhM C34-QjNQDZ65k6I C35-VnPW-HvbYY0 CI1-inthisworld_ai-Dg2375boAmO  | 0 |
+| `locked out` | 0 | — | 0 |
+| `door` | 72 | C10-GLOwBDz-jBY C13-cl6aT2sw7UA C16-afV4GJC0Nig C17-E5pbXk7EHvg  | 0 |
+| `borrow` | 1 | C40-BFR-sN4jwJQ  | 1 |
+| `borrowed` | 1 | C35-H-boJy2KzLU  | 0 |
+| `owe` | 0 | — | 0 |
+| `debt` | 0 | — | 0 |
+| `pawn` | 0 | — | 0 |
+| `stamped` | 1 | C34-SckQoL0qjN8  | 0 |
+| `look like` | 7 | C21-Mx8CFgM8EM4 C28-GrFez9F0TF4 C31-kVLq4xxQKUE C34-Vl38CWFF9UE  | 0 |
+| `eyebrows` | 0 | — | 0 |
+| `mustache` | 2 | C10-GLOwBDz-jBY C38-m1aS8rys5v8  | 0 |
+| `ondel` | 0 | — | 0 |
+| `puppet` | 1 | C34-Vazct-xUKM0  | 0 |
+| `giant` | 56 | C12-fW-dGN7ryEA C16-afV4GJC0Nig C17-E5pbXk7EHvg C18-nn3_MOuxoho  | 2 |
+| `hollow` | 5 | C34-F6Fzt-SPAwY C34-NMUYzlVO9-E C34-hBRQZ70F-fw C35-QF8XEUrnmhI  | 0 |
+| `lost` | 28 | C15-BS0GMOIVb78 C16-afV4GJC0Nig C18-nn3_MOuxoho C3-3gQZT52ntMM  | 0 |
+| `drum` | 1 | C35-QF8XEUrnmhI  | 0 |
+| `statue` | 9 | C16-afV4GJC0Nig C34-0Xt6fzpILhM C34-Zm9RVXzR4Po C34-c6WMDv-vQ2c  | 0 |
+| `angklung` | 0 | — | 0 |
+| `silence` | 3 | C34-OMpp7L1T2oI C34-c6WMDv-vQ2c CR2-science_in_8bit  | 0 |
+| `rest` | 21 | C15-BS0GMOIVb78 C16-afV4GJC0Nig C34-1rpouxziuWk C34-5G4Ze_X--hQ  | 0 |
+| `pause` | 7 | C10-GLOwBDz-jBY C27-tnRuz-X4OEc C5-8jPo4p5n5BU C6-QTH5DJVbYGk  | 0 |
+| `one note` | 0 | — | 0 |
+| `lullaby` | 1 | C35-ymXY--RDP8g  | 0 |
+| `mudik` | 0 | — | 0 |
+| `letter` | 4 | C34-1rpouxziuWk C34-ZSNxvsoXAV8 C35-SJrfuY0T8DQ C35-og_UYI6W0Jc  | 0 |
+| `letters` | 8 | C12-fW-dGN7ryEA C34-43k_gN5KCEM C34-mZeHYcFkNcs C35-CpbdtrGXjN4  | 0 |
+| `island` | 4 | C34-5OxjRPkkWMA C34-Wb65YXFMrXE C34-dB6RtmH9rDc C35-10zCy5GbpAs  | 0 |
+| `islands` | 1 | C35-fqTc4luYQcg  | 0 |
+| `canoe` | 0 | — | 0 |
+| `masuk angin` | 0 | — | 0 |
+| `kerokan` | 0 | — | 0 |
+| `draft` | 0 | — | 0 |
+| `scrape` | 0 | — | 0 |
+| `wind` | 13 | C1-7dWHTwMrS_w C34-F6Fzt-SPAwY C34-SckQoL0qjN8 C35-3fg6oGmXWcI  | 0 |
+| `fan` | 2 | C34-SckQoL0qjN8 C35-dkXHQOX8uB0  | 0 |
+| `coin` | 4 | C34--TksAvtf-GI C34-OjoDV3PgnD0 C34-Vazct-xUKM0 C34-arfKgO3tQLE  | 0 |
+| `chill` | 1 | C34-Vazct-xUKM0  | 0 |
+| `grandpa` | 17 | C12-fW-dGN7ryEA C16-afV4GJC0Nig C17-E5pbXk7EHvg C29-YC7kiScw35Q  | 0 |
+| `toples` | 0 | — | 0 |
+| `jar` | 5 | C34-OjoDV3PgnD0 C34-UNQ0EMOPtVc C34-Wb65YXFMrXE C34-Y0UoLqhnh9Q  | 0 |
+| `jars` | 1 | C8-dzky5bf6bvw  | 0 |
+| `cookie` | 1 | C37-IlULeeD9vlw  | 0 |
+| `coat` | 15 | C34-F6Fzt-SPAwY C34-SckQoL0qjN8 C34-UNQ0EMOPtVc C34-_ohndlUHEFI  | 0 |
+| `sold` | 9 | C34-4J9jkz03LyM C34-UNQ0EMOPtVc C34-Vazct-xUKM0 C34-hBRQZ70F-fw  | 0 |
+
+Catatan baca hasil grep 4.4b:
+- Kata inti lokal semuanya 0: `rice`, `grain`, `sawah`, `pamit`, `owe`, `debt`, `pawn`, `ondel`, `angklung`, `mudik`, `masuk angin`, `kerokan`, `draft`, `toples`.
+- Kemiripan yang ditemukan lewat grep lalu dibaca: `plate` → Rilo "Never Finish Your Plate" (A1 ⚠); `look like` → Gneef "The Potter" (A3 ⚠); `drum` → Rilo "Desert World" (alasan B1 tidak memakai genderang); `wind` → Gneef "Light Of Life" ("My brother was the wind") dan `fan`/`stamped` → Gneef "Playground Plains" (kipas tersembunyi) (C1 ⚠).
+- `giant` 56, `door` 72, `crying` 18, `grandpa` 17, `coat` 15 = kata umum genre, bukan premis.
+- Uji 6-gram (skrip §5.1 butir 11) pada 9 kalimat hukum pengganti + 4 kalimat callback/gag: **0 tumpang tindih** dengan 186 transkrip; kontrol positif (kalimat Rilo "Never Finish Your Plate") → 1 file terdeteksi.
+
 ### 4.5 Ringkasan 8 uji (PLAYBOOK §16.4) per episode
 ✓ = lulus di dokumen ini; ⏳ = belum bisa dijalankan di sesi ini; ⚠ = lulus dengan risiko yang ditulis di episode.
 
-| Ep | 1 Satu kalimat (bukan "seperti X tapi") | 2 Mekanik (kata kerja + benda ≠ satu video) | 3 Judul YT/TikTok | 4 Sehari-hari | 5 Twist tak tertebak | 6 Tanda tangan (≥ 2 milik kita, 0 milik orang) | 7 Lokal | 8 Tanam lucu → bayar | Tipe twist |
+| Ep | 1 Satu kalimat (bukan "seperti X tapi") | 2 Mekanik (kata kerja + benda ≠ satu video) | 3 Judul/premis YouTube | 4 Sehari-hari | 5 Twist tak tertebak | 6 Tanda tangan (≥ 2 milik kita, 0 milik orang) | 7 Lokal | 8 Tanam lucu → bayar | Tipe twist |
 |---|---|---|---|---|---|---|---|---|---|
-| A1 Leftovers 🍚 | ✓ | ✓ (follows: benda beda) | ⏳ | ✓ makan | ⏳ | ✓ Noted×2, buku, Pak Hadi, Dita | ✓ nasi nangis | ✓ night shift | ditafsir ulang |
-| B1 Kites 🪁 | ✓ | ⚠ (konsep "hidup terikat mainan" ≈ Spinning) | ⏳ | — gambar spektakuler | ⏳ | ✓ | ✓ gelasan | ✓ kertas basah | pengkhianatan (tamu) |
-| C1 Ant 🐜 | ✓ | ✓ (permainan anak → hukum ≈ Diagonal Love/Marbles, mekanik beda) | ⏳ | ✓ debat/suit | ⏳ | ✓ gag Dita | ✓ suit | ✓ "Dita picked ant" | identitas |
-| A2 Goodbye 👋 | ✓ | ✓ | ⏳ | ✓ pamit | ⏳ | ✓ permen Uti | ✓ pamit | ✓ pamit ke kulkas | narator penyebab |
-| B2 One Note 🎶 | ✓ | ✓ | ⏳ | — gambar spektakuler | ⏳ (jangan lirik salah) | ✓ Mbah Uti | ✓ angklung | ✓ jeda ninabobo | identitas |
-| C2 Elephant 🐘 | ✓ | ⚠ (aturan tertulis jadi nyata ≈ Paper & Ink) | ⏳ | ✓ debat | ⏳ | ✓ Noted #2 sebagai akhir debat | ✓ rapat RT | ✓ pagar | narator penyebab |
-| A3 Pens 🖊️ | ✓ | ✓ (borrow: benda beda) | ⏳ | ✓ meminjam | ⏳ | ✓ buku Arka + Bu Sri | ✓ pulpen/warung | ✓ seribu | dipalsukan penguasa |
-| B3 Islands 🏝️ | ✓ | ⚠ (fisika berat ≈ A Rotating World) | ⏳ | — gambar spektakuler | ⏳ | ✓ catatan jarak | ✓ mudik/kepulauan | ✓ catatan jarak | ditafsir ulang |
-| C3 Rematch ✊ | ✓ | ✓ (crossover hukum sendiri) | ⏳ | ✓ makan/debat | ⏳ | ✓ | ✓ | ✓ callback A1+C1 | dipalsukan penguasa |
+| A1 Nasi 🍚 (ganti Leftovers, TAKEN) | ✓ | ⚠ (piring + sisa ≈ Rilo "Never Finish Your Plate", mekanik terbalik) | ⏳ perlu cek YouTube | ✓ makan | ⏳ | ✓ Noted×2, buku, Pak Hadi, Dita | ✓ nasi nangis | ✓ night choir | ditafsir ulang |
+| B1 Ondel-Ondel 🎎 (ganti Kites, TAKEN) | ⚠ (Pied Piper: orang tepercaya membawa anak) | ✓ (tanpa genderang ≠ Desert World) | ⏳ perlu cek YouTube | — gambar spektakuler | ⏳ | ✓ | ✓ ondel-ondel | ✓ boneka kosong | pengkhianatan (tamu) |
+| C1 Masuk Angin 🌬️ (ganti Ant, TAKEN) | ✓ | ⚠ (angin = keluarga ≈ kalimat Gneef "Light Of Life"; kipas tersembunyi = "Playground Plains", dilarang) | ⏳ perlu cek YouTube | ✓ kipas/masuk angin | ⏳ | ✓ gag Dita + koin Uti | ✓ kerokan | ✓ "That's Grandpa" | narator penyebab |
+| A2 Pamit 🚪 (judul baru) | ✓ | ✓ | ✓ mekanik belum terlihat (uji 23 Des); judul baru ⏳ | ✓ pamit | ⏳ | ✓ permen Uti | ✓ pamit | ✓ pamit ke kulkas | narator penyebab |
+| B2 Angklung 🎋 (judul + twist baru) | ✓ | ✓ | ✓ mekanik belum terlihat; judul baru ⏳ | — gambar spektakuler | ⏳ (twist lama punya pendahulu, versi jeda belum diuji) | ✓ Mbah Uti | ✓ angklung | ✓ jeda ninabobo | identitas |
+| C2 Toples 🫙 (ganti Elephant) | ✓ | ⚠ (jubah tanpa tubuh ≈ manusia tak terlihat) | ⏳ perlu cek YouTube | ✓ toples Lebaran | ⏳ | ✓ Noted #2, koin Uti | ✓ toples Lebaran | ✓ koin kerokan | identitas |
+| A3 Utang 🧾 (ganti Pens, TAKEN) | ✓ | ⚠ (penguasa mengubah rupa ≈ Gneef "The Potter") | ⏳ perlu cek YouTube | ✓ meminjam | ⏳ | ✓ buku Arka + Bu Sri | ✓ pulpen/warung | ✓ seribu | dipalsukan penguasa |
+| B3 Mudik 🛶 (judul + twist baru) | ✓ | ⚠ (kerinduan menarik ≈ benang merah takdir) | ✓ hukum belum terlihat; judul + twist baru ⏳ | — gambar spektakuler | ⏳ | ✓ catatan jarak | ✓ mudik/kepulauan | ✓ catatan jarak | ditafsir ulang |
+| C3 Sawah 🌾 (ganti Rematch) | ✓ | ✓ (crossover hukum sendiri) | ⏳ perlu cek YouTube | ✓ makan | ⏳ | ✓ | ✓ sawah | ✓ callback A1 + C1 | dipalsukan penguasa |
 
-Urutan prioritas produksi (bukti terkuat dulu): **A1 → C1 → A2** (tiga hukum sehari-hari tanpa ⚠), lalu B-seri setelah satu video A mencapai ≥ 2× median kanal.
+Distribusi twist tetap: ditafsir ulang 2, narator penyebab 2, dipalsukan penguasa 2, identitas 2, pengkhianatan 1 (tamu).
+
+Urutan prioritas produksi (revisi 23 Des): **A2 Pamit** dulu (satu-satunya yang mekaniknya sudah dicari di YouTube dan belum terlihat; cek ulang judul "Pamit" saja), lalu **A1 Nasi** dan **C1 Masuk Angin** sesudah uji 3 YouTube untuk premis baru lulus. B-seri setelah satu video A mencapai ≥ 2× median kanal. Uji ulang judul sebelum produksi: niche berubah dalam hitungan hari.
 
 ---
 
@@ -309,8 +381,8 @@ Urutan prioritas produksi (bukti terkuat dulu): **A1 → C1 → A2** (tiga hukum
 5. [ ] Kalimat 2 memakai varian A/B/C (§1.2), tidak sama dengan video sebelumnya.
 6. [ ] "Noted." tepat 1–2×: #1 di 15–35% (lucu), #2 di 61–86% (sedih/tekad); tidak di kalimat terakhir; tidak di 70–85% sebagai lelucon.
 7. [ ] Maks. 2 pemeran tetap bicara + 1 tamu; nama tamu dicek `grep -ilw` di transkrip = 0.
-8. [ ] Satu gag berulang pemeran tetap muncul (mis. "Dita picked ant. Again.", "night shift", "seribu").
-9. [ ] Satu benda tanam (permen jahe / buku Bu Sri / kentongan / suit / buku saku) di 25% awal dibayar di klimaks atau penutup.
+8. [ ] Satu gag berulang pemeran tetap muncul (mis. "Dita, step away from the fan.", "night choir", "seribu").
+9. [ ] Satu benda tanam (permen jahe / buku Bu Sri / kentongan / koin kerokan / buku saku) di 25% awal dibayar di klimaks atau penutup.
 10. [ ] Kalimat terakhir 4–10 kata = callback frasa tanam; tanpa CTA.
 11. [ ] Tumpang tindih 6-gram dengan 180 transkrip = 0 (di luar "in this world/town"). Skrip (diuji 23 Des: kalimat contoh A1 → 0 tumpang tindih; kontrol positif Fastpoke vs Slowpoke → 26 tumpang tindih):
 ```python
@@ -371,6 +443,6 @@ for f in sorted(glob.glob('riset/continuous/transkrip/*.txt')):
 ## 7. Keterbatasan
 - Semua usulan adalah desain yang **diturunkan** dari bukti korpus, belum diuji di kanal kita. Tidak ada data views untuk tanda tangan ini.
 - Sinyal pemeran tetap (Rilo) dan hukum sehari-hari (Gneef) adalah korelasi dengan coding satu pembaca, sebagian setelah melihat views (AJH §1, §3.3).
-- Cek orisinalitas memakai 180 transkrip yang kita punya; YouTube/TikTok tidak dicari (uji 3 belum jalan). Premis yang lulus grep masih bisa sudah ada di luar korpus.
+- Cek orisinalitas memakai transkrip yang kita punya (180 file versi pertama, 186 file untuk premis pengganti). Uji 3 YouTube dijalankan 23 Des **hanya untuk 9 premis versi pertama** (4 TAKEN, diganti); premis pengganti belum dicari di YouTube; TikTok diblokir tanpa masuk akun. Hasil pencarian YouTube dipersonalisasi dan hanya ±20 hasil teratas dibaca, jadi "belum terlihat" bukan "tidak ada".
 - Nama pemeran dicek hanya di transkrip, bukan di seluruh internet; cek nama di uji 3 juga.
 - Gambar/warna (hex identitas pemeran, teal caption `#4fd6cf`) belum dirender; uji di sampel 4 dtk sebelum dipakai (STYLE_GUIDE §19 catatan sumber).
