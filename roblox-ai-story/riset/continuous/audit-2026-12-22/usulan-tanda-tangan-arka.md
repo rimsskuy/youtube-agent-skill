@@ -446,3 +446,12 @@ for f in sorted(glob.glob('riset/continuous/transkrip/*.txt')):
 - Cek orisinalitas memakai transkrip yang kita punya (180 file versi pertama, 186 file untuk premis pengganti). Uji 3 YouTube dijalankan 23 Des **hanya untuk 9 premis versi pertama** (4 TAKEN, diganti); premis pengganti belum dicari di YouTube; TikTok diblokir tanpa masuk akun. Hasil pencarian YouTube dipersonalisasi dan hanya ±20 hasil teratas dibaca, jadi "belum terlihat" bukan "tidak ada".
 - Nama pemeran dicek hanya di transkrip, bukan di seluruh internet; cek nama di uji 3 juga.
 - Gambar/warna (hex identitas pemeran, teal caption `#4fd6cf`) belum dirender; uji di sampel 4 dtk sebelum dipakai (STYLE_GUIDE §19 catatan sumber).
+
+---
+
+## 8. Hasil cek YouTube episode pengganti (23 Des 2026 siang)
+Detail: `cek-judul-arka-dan-grafis-3-kanal.md` bagian "Ronde 2". Judul 9/9 bersih. Premis: 5 CLEAR (Nasi, Utang, Mudik, Masuk Angin, Sawah), 1 SIMILAR-rendah (Pamit), 1 SIMILAR permukaan (Toples), 2 berisiko (Ondel-Ondel: kluster "raksasa membawa anak" + video horor ID 1,7 jt; Angklung: hukum "satu orang satu nada" sudah ada, twist "nadaku jeda" tetap bersih).
+- Ganti emoji: 🍚 (Nasi), 🧾 (Utang), 🌬️ (Masuk Angin), 🫙 (Toples) sudah dipakai video lain.
+- Urutan produksi aman (risiko terendah dulu): **Pamit, Mudik, Sawah, Nasi, Masuk Angin, Utang, Toples, Ondel-Ondel, Angklung**. Ondel-Ondel dan Angklung perlu twist atau pembuka baru sebelum diproduksi.
+- TikTok tidak bisa dicari tanpa login; hasil YouTube dipersonalisasi akun browser. Ulangi cek judul tepat sebelum produksi, karena niche ini penuh dalam hitungan hari.
+
