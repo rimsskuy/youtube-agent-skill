@@ -35,7 +35,7 @@ Gerak video baru yang diukur: inShot p50 2,8–10,0 (median ~6), still 0–3% �
 ## Batch 10 (23 Des 2026): angka kamera, potongan, grade, caption, suara dari kanal top
 Detail di STYLE_GUIDE §17 dan `riset/NARASI_INTONASI.md` §8; naskah Format G v2 di PLAYBOOK §15.
 - **Default di file ini tidak berubah**: master 4K60 (semua 17 video referensi W10 sendiri 2160×3840 @60 fps), `LOOKS`, `CAMERA` (55°/38°), caption Montserrat 900 + kuning `#FFD400` di 66%, pitch per mood.
-- Yang baru menjadi target/batas: shot Format G median ±1,1 dtk (diukur ulang 23 Des, STYLE_GUIDE §20; semula ±1,4); push-in +10–25% per shot (cocok dengan 5–15% jarak/dtk di atas); push-in pada subjek diam boleh linear, kamera yang mengikuti tokoh tetap pegas; flash putih untuk belokan besar, tidak pernah fade hitam; matahari/key dari arah kamera ke wajah; suara tidak pernah dipercepat > 1,35×, rentang nada ≥ 12 semitone.
+- Yang baru menjadi target/batas: shot Format G median ±1,0 dtk, ±seperempat shot 0,3–0,6 dtk (208 shot dari 9 video, STYLE_GUIDE §20; semula ±1,4 lalu 1,1); push-in +10–25% per shot (cocok dengan 5–15% jarak/dtk di atas); push-in pada subjek diam boleh linear, kamera yang mengikuti tokoh tetap pegas; flash putih untuk belokan besar, tidak pernah fade hitam; matahari/key dari arah kamera ke wajah; suara tidak pernah dipercepat > 1,35×, rentang nada ≥ 12 semitone.
 - Opsi uji A/B (bukan default): FOV 70°, DOF hanya di close-up, caption putih polos lowercase di 68% (setelan terukur di catatan batch 11 di bawah).
 
 ## Batch 11 (23 Des 2026 siang): caption dan grafis diukur sendiri dari 6 video

@@ -404,14 +404,17 @@ Sumber: `riset/continuous/audit-2026-12-22/ukur-shot-caption-4-video.md` + log m
 | Median shot di jendela twist | 0,8 | ±0,6 | ±0,5 | ±0,75 |
 | Shot dengan kamera bergerak | 72% | 67% | 94% | 60% |
 
+Tambahan 5 video (`riset/continuous/audit-2026-12-22/ukur-shot-5-video-tambahan.md`, frame tiap ±0,40–0,45 dtk): Gneef Old Souls median 1,05 (68% bergerak), Rilo Desert World 0,85 (71%), Peter ELEMENTAL 1,10 (**11%**), ToasterRants 5-Second 0,80 (**35%**), VoidCast Sibling's Pain 0,85 (73%). **Gabungan 9 video, 208 shot: median 1,00 dtk, p25–p75 0,74–1,38, 62% shot bergerak.**
+
 Aturan (menggantikan angka lama di §5, §13.1, §17.1, §6 bila berbeda):
-1. **Shot median 1,1 dtk**; sebagian besar 0,8–1,4 dtk; shot tokoh maks 2,0 dtk. Shot 2–3,4 dtk hanya untuk drone/crane pembuka dan satu push pelan menjelang twist.
+1. **Shot median ±1,0 dtk** (antarkanal 0,8–1,2); separuh tengah 0,7–1,4 dtk; **±seperempat shot potongan cepat 0,3–0,6 dtk** (aksi, reaksi, insert benda, montase satu kata). Shot tokoh maks 2,0 dtk; shot ≥2 dtk hanya untuk VFX, beat hukum, drone/crane pembuka, dan satu push pelan menjelang twist. (Angka lama "median 1,1, sebagian besar 0,8–1,4" dari 4 video: hanya 51% shot gabungan masuk pita itu.)
 2. **Pola twist (3/4 video):** satu push pelan 1,6–2,7 dtk → 2–3 potongan 0,3–0,65 dtk tepat di kata aksi (benturan, wajah, benda) → wide ≥0,9 dtk. Flash putih opsional.
-3. **Semua potongan hard cut** (0 dissolve, 0 fade, 0 flash di 96 shot). Potongan jatuh di kata baru, biasanya kata pertama klausa.
-4. **Kamera:** ≥60% shot bergerak (push-in pelan paling umum; SensBlox drone/crane). Shot diam boleh bila ada gerak besar di dalam frame (puing, kerumunan, efek). 1–2 push-in cepat per 30 dtk.
+3. **Semua potongan hard cut** (0 dissolve, 0 fade, 0 flash di 208 shot, 9/9 video; Rilo menyamarkan 2 potongan dengan wipe di dalam dunia: tirai, jubah lewat lensa, dibolehkan §17.1). Potongan jatuh di kata baru, biasanya kata pertama klausa.
+4. **Kamera:** ≥60% shot bergerak (7/9 video; push-in pelan paling umum; SensBlox drone/crane). Shot diam boleh bila ada gerak besar di dalam frame (puing, kerumunan, efek). 1–2 push-in cepat per 30 dtk. **Pengecualian "komedi-UI":** Peter (11%) dan ToasterRants (35%) tetap viral dengan kamera hampir diam karena gerak ada di dalam frame (zirah terbang, api jetpack, jatuh) plus overlay cerita (stopwatch di dunia, label "FALL #6", grafis "SLAP!"). Pakai hanya untuk komedi aksi, bukan Format G gelap.
 5. **Caption:** satu kata, muncul penuh di frame pertamanya, ganti tiap 0,2–0,35 dtk, tanpa animasi terlihat di 4/4; posisi 62–74% dari atas (9 video, median ±68%, §18.1). Default kita jadi ganti kata polos; pop 140 ms jadi opsi A/B. Kata bunyi (BOOM, CRASH) kapital dan ditahan ±0,9 dtk.
 6. Campuran shot: MS terbanyak, lalu WS, CU, dan 1–4 insert benda per 30 dtk (±1 insert per kalimat).
 7. Frame 0: kamera sudah bergerak di 4/4 (8/9 di studi frame §18.2); whip miring ±25° hanya Gneef (opsional).
+8. **Pola baru:** montase pembuka satu kata per shot (Rilo: 7 potongan ±0,45 dtk); ritme "shot hukum panjang 1,1–2,35 dtk → 2–4 potongan cepat 0,4–0,5 dtk" berulang (VoidCast); insert benda jatuh tepat di kata yang menyebut benda itu (Peter "MARK 0", Gneef "BORN AT 9:41 PM").
 
 ## 1. Format cerita (hook & struktur)
 
