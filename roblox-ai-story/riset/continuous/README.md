@@ -1,6 +1,6 @@
 # Riset berkelanjutan (continuous)
 
-Folder ini diisi oleh sesi riset yang berjalan terus. Penomoran video: C1, C2, … (tidak bentrok dengan V1–V38 dan TT1–TT20 di `riset/`). Data tren Virlo memakai VL1, VL2. Nomor berikutnya: C42 / CT13 / CI4 / CR14 / W18 / VL3.
+Folder ini diisi oleh sesi riset yang berjalan terus. Penomoran video: C1, C2, … (tidak bentrok dengan V1–V38 dan TT1–TT20 di `riset/`). Data tren Virlo memakai VL1, VL2. Nomor berikutnya: C46 / CH3 / CT13 / CI4 / CR14 / W19 / VL3.
 
 | File | Isi |
 |---|---|
@@ -16,6 +16,7 @@ Folder ini diisi oleh sesi riset yang berjalan terus. Penomoran video: C1, C2, �
 | `2026-12-22-batch8-virlo-tren.md` | VL1–VL2 data tren Virlo (premis distopia + dilema, kekuatan + batas angka, hook "Ever since <Nama>…", konflik sebelum detik 5), C33 kompilasi (video sudah dihapus YouTube; ringkasan tidak terverifikasi), W4 ThePrint (Roblox edit India, situasi lokal, kontras deadpan) |
 | `2026-12-22-batch9-gneef-rilo-format-g.md` | C34 Gneef 48 Short (median 4,31 jt, semua 2:15–2:58, judul 1–3 kata + emoji), C35 Rilo 47 video ("In This Town" median 107 rb → "<Benda> World" median 2,22 jt), W5–W9 panduan web (disiplin naskah, asal tren, suara narator tak terkonfirmasi): Format G, dunia satu unsur; + transkrip 13 Short Gneef dan 6 Short Rilo (Format G = 654–785 kata, ±269 wpm) |
 | `2026-12-23-batch10-gneef-48-format-g-v2.md` | C34 semua 48 transkrip Gneef dihitung (636–793 kata, 234–293 wpm median 268, "You see," 47/48, twist utama median 61%, pembalikan terakhir 86%, callback akhir 44/48, CTA 0/48, narator tanpa nama 0/48) → Format G v2 12 beat; C35 transkrip Rilo 45/45 Short (analisis menyusul); W10–W17 cara produksi (W10 skill ukur 20 Short 18–36 jt: shot 1,4 dtk, push-in 80%, flash putih, AgX, caption putih 68%; W11 gerbang suara 4,05–4,65 kata/dtk, ≥ 12 semitone, maks 1,35×; W17 klaim hak cipta Short > 1 menit) |
+| `2026-12-23-batch12-purplehat-inthistown.md` | C42–C45 PurpleHat (Pit 20 jt, Everything's Fine 16 jt, No Shore 10,6 jt, flop Holding It In 160 rb; transkrip penuh, peta beat per detik, resep 10 fungsi, hit vs flop), CH2 kanal baru In This Town (≤ 60 dtk median 199 rb), W18 outlier tubestats (tren lubang/sumur) → PLAYBOOK §17, STYLE_GUIDE §21 |
 | `audit-2026-12-22/analisis-naskah-48-gneef.md` | Analisis kuantitatif 48 Short Gneef: angka per video (Lampiran A), pembuka, peta beat, taksonomi twist, penutup, perangkat bertimestamp, judul, korelasi (n = 37), resep Format G v2 + 2 kerangka original, konflik dengan aturan repo (§10). Skrip: `audit-2026-12-22/ga/` |
 | `audit-2026-12-22/cara-produksi-web.md` | Riset web cara produksi kanal top "In this town/world": pipeline, suara, caption, kamera, editing, musik, naskah, upload; legenda ✓/? per klaim; daftar konflik dan klaim pemasaran (sumber S1–S4 = W10–W13) |
 | `contoh-naskah-4-langkah-arka.md` | Naskah Arka sebelum/sesudah 4 langkah CR4 |
@@ -35,7 +36,7 @@ Folder ini diisi oleh sesi riset yang berjalan terus. Penomoran video: C1, C2, �
 | `audit-2026-12-22/jh/` | Data dan skrip analisis di atas: `jokes.tsv` (id, m:ss, tipe, kutipan), `premis.tsv` (id, judul, premis, trope, label), `hooks.json`, skrip `parse.py`, `stats.py`, `sec1.py`, `sec2.py`, `sec4.py`, `sec4b.py`, `gneef.py`, `rilo.py`, `hooks_dump.py` |
 | `audit-2026-12-22/kanal-baru-c36-c41.md` | C36–C41: 18 transkrip kanal baru (Blocko, VoidCast, Peter, ToasterRants, cannonanimates, Unlucky Guy): tabel per video dengan kolom lelucon, pola lintas kanal (durasi 2:01–2:55 vs 45–55 dtk, wpm, pembuka, "You see," 10/18, twist, callback 11/15, CTA 5/18, format orang ketiga) |
 | `AUDIT-2026-12-22.md` | Audit semua riset 19–22 Des: nilai per bagian, status verifikasi tiap sumber, koreksi, dan yang di luar jangkauan |
-| `transkrip/` | C1–C32, C34 (48/48 Short Gneef), C35 (45/45 Short Rilo; 2 kompilasi panjang tidak ditranskrip karena berisi ulang Short yang sama), C36–C41 (18 Short kanal baru: Blocko 4, VoidCast 5, Peter 3, ToasterRants 2, cannonanimates 2, Unlucky Guy 2), CT1–CT12, CI1, CR1–CR13, T1–T2. Short cerita = transkrip penuh per segmen; tutorial panjang (C21–C28, C32, T1–T2) = catatan parafrase bercap waktu dengan angka persis. C33 = hanya header (video dihapus). CI2 = video yang sama dengan CT5 (pakai transkrip CT5). CI3 tidak ada transkrip (Instagram tidak menyediakan, versi TikTok tidak ditemukan tanpa login) |
+| `transkrip/` | C1–C32, C34 (48/48 Short Gneef), C35 (45/45 Short Rilo; 2 kompilasi panjang tidak ditranskrip karena berisi ulang Short yang sama), C36–C41 (18 Short kanal baru: Blocko 4, VoidCast 5, Peter 3, ToasterRants 2, cannonanimates 2, Unlucky Guy 2), C42–C45 (PurpleHat, transkrip otomatis penuh), CT1–CT12, CI1, CR1–CR13, T1–T2. Short cerita = transkrip penuh per segmen; tutorial panjang (C21–C28, C32, T1–T2) = catatan parafrase bercap waktu dengan angka persis. C33 = hanya header (video dihapus). CI2 = video yang sama dengan CT5 (pakai transkrip CT5). CI3 tidak ada transkrip (Instagram tidak menyediakan, versi TikTok tidak ditemukan tanpa login) |
 
 Cara ukur sama dengan `riset/cmp/metrics.py` dan PR #3 (gerak 24×24 luma, cut > 28, waktu kata ASR).
 
@@ -60,3 +61,5 @@ Batch 10 ditanam ke `PLAYBOOK.md` §15 (Format G v2, ditulis ulang) dan koreksi 
 Batch 11 (23 Des siang: humor/hook/orisinalitas 100 transkrip, kanal baru C36–C41, studi grafis 6 video) ditanam ke `PLAYBOOK.md` §16 (baru) + koreksi salinan di §15 (beat = fungsi, contoh Bells/Full Moon ditandai), `STYLE_GUIDE.md` §18 (baru) + koreksi §6/§16/§17.1/§17.4, `QUALITY_SETTINGS.md` (catatan batch 11, caption A/B terukur), `riset/NASKAH.md` §1/§8, dan `skills/yt-roblox-story/SKILL.md` (checklist batch 11).
 
 Coding ulang lelucon v2 + uji judul Arka + grafis 3 kanal (23 Des sore) ditanam ke `PLAYBOOK.md` §15.1/§15.7/§16 (§16.1, §16.5, §16.6), `STYLE_GUIDE.md` §18/§20 (+ rujukan silang §16/§17.1/§6), `QUALITY_SETTINGS.md` (catatan caption terukur), dan `skills/yt-roblox-story/SKILL.md` (checklist batch 10/11).
+
+Batch 12 (23 Des malam: PurpleHat C42–C45, kanal In This Town CH2, outlier W18) ditanam ke `PLAYBOOK.md` §17, `STYLE_GUIDE.md` §21, dan `skills/yt-roblox-story/SKILL.md` (checklist batch 12).

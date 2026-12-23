@@ -416,6 +416,14 @@ Aturan (menggantikan angka lama di §5, §13.1, §17.1, §6 bila berbeda):
 7. Frame 0: kamera sudah bergerak di 4/4 (8/9 di studi frame §18.2); whip miring ±25° hanya Gneef (opsional).
 8. **Pola baru:** montase pembuka satu kata per shot (Rilo: 7 potongan ±0,45 dtk); ritme "shot hukum panjang 1,1–2,35 dtk → 2–4 potongan cepat 0,4–0,5 dtk" berulang (VoidCast); insert benda jatuh tepat di kata yang menyebut benda itu (Peter "MARK 0", Gneef "BORN AT 9:41 PM").
 
+## 21. Caption dan frame PurpleHat (riset batch 12, 23 Des 2026, pengamatan, bukan ukuran)
+
+Dari frame halaman tonton 4 Short PurpleHat (C42–C45, 10–20 jt + flop 160 rb). Belum diukur piksel; pakai sebagai arah.
+- Caption 2–3 kata per layar, sans tebal **miring**, putih dengan garis hitam tebal, **1 kata kunci kuning**, sekitar dua pertiga tinggi layar. Ini bukti tambahan untuk default kita (Montserrat 900 + kata kunci kuning, §6/§18) selain Gneef yang putih polos: dua gaya sama-sama mencapai 10–20 jt, jadi pilihan kita tidak perlu diganti; A/B miring vs tegak boleh diuji.
+- Close-up wajah setinggi dada mendominasi; mata besar, seringai gigi lebar untuk momen menyeramkan; latar detail (kota, lautan awan, kamar kayu redup) dengan cahaya lembut.
+- Poster/thumbnail = frame tengah cerita dengan caption tampak, bukan kartu judul. Pilih frame poster dari momen twist dengan wajah tokoh dan 1 kata kunci kuning.
+- Deskripsi kosong tidak merugikan (3 hit ≥ 10 jt tanpa deskripsi).
+
 ## 1. Format cerita (hook & struktur)
 
 **Hook utama: "In this world / In this town..."** Satu aturan aneh yang mengubah kehidupan normal.

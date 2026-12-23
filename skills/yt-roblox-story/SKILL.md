@@ -342,6 +342,23 @@ Measured shots and materials (STYLE_GUIDE §19–§20):
 - ≥ 60% of shots have camera motion; a static shot needs big motion inside the frame (comedy-UI exception: near-static camera with in-frame action and story overlays, comedy only).
 - Caption default: plain word swap (no pop), ~68% from top; pop 140 ms only as A/B. Sound words in caps, held ~0.9 s.
 - Materials: skin roughness 0.50 (specular 0.4), hair 0.38 + coat, knit 0.9 with sheen tint = fabric colour, face decals specular 0; warmth from a warm surface beside/in front of the character, not from the back wall.
+
+### Batch 12 checklist (PurpleHat recipe; PLAYBOOK §17, STYLE_GUIDE §21 — check every item too)
+Evidence: 3 PurpleHat hits (20.0 M, 16.4 M, 10.6 M) + 1 flop from the same channel and month (160 K), full
+transcripts C42–C45; new channel "In This Town" data (CH2); tubestats outliers (W18). Hit vs flop n = 1.
+- Dark story hook: lines 1–2 (≤ 8 s) = age/life moment + 2 options + 1 big reward + 1 permanent loss, our own words.
+- A society lie + a numbered "coincidence" at 15–21% ("exactly one kid every year for 40 years"); the twist names who.
+- One small shared gesture/phrase between narrator and a close person, planted ≤ 50 s, used 3–4 times, the last time
+  with the opposite meaning (Arka may use pinTap). Narrator counts/observes; early numbers become evidence later.
+- Two twist layers (physical ~37%, meaning ~54–57%), failed escape attempts with numbers at 57–76%, final reversal ~89%.
+- Twist goes darker, not kinder (a kind-monster reveal = 160 K flop on the same recipe). Cycle ending (narrator repeats
+  the act or becomes the next victim) at most 1 in 3 consecutive videos.
+- Last line = line 1 repeated + 1–5 words that flip it.
+- Sentences average 5–7 words, at least 6 sentences of 1–3 words; 245–265 wpm, 575–640 words for 2:15–2:35.
+- Title: 2–5 words taken from the story + 1 emoji + "#roblox #robloxstory"; empty description is fine.
+- New channel: also test a 47–66 s version titled "Di kota ini, <rule>… <personal surprise>"; no "Part 2+" serials before a hit.
+- No hole/well/pit premise until Feb 2027 (3 of 12 Roblox Shorts outliers in Dec 2026). Never reuse PurpleHat lines.
+
 ## Notes
 
 - ElevenLabs file URLs cannot be fetched from the cloud workspace. Get the audio files
