@@ -326,7 +326,7 @@ Sumber: `riset/continuous/audit-2026-12-22/studi-shader-tekstur-6-video.md` (Gne
 - Realisme material **bukan syarat viral**: Blocko dan VoidCast (Roblox Studio Future, plastik polos) setara like dengan Gneef. Realisme = nilai tambah kita (pembeda), bukan pengganti cerita.
 
 ### 19.2 Pembeda kanal "premium" (Gneef, SensBlox), target kita
-- GI hangat: dinding interior siang terang (albedo 0,6–0,7) memantulkan cahaya hangat ke kulit; diffuse bounce ≥4.
+- GI hangat: dinding interior siang terang (albedo 0,6–0,7) + diffuse bounce ≥4. Uji render 23 Des (`riset/continuous/uji-cr/uji-material-b11/`): dinding **di belakang** tokoh hanya menaikkan kehangatan kulit 0,5%. Kehangatan datang dari cahaya: taruh permukaan terang hangat di **samping/depan** tokoh (bounce card, meja kayu, dinding samping), matahari lebih hangat (±4500–5000 K), langit kurang biru.
 - Kain bertekstur dengan normal map (rajut, flanel, rib, quilt); kulit dan baju tokoh **bersih tanpa noise**, wear/noise hanya di lingkungan.
 - AO halus, langit HDRI foto (SensBlox), kepadatan prop 10–15 per frame (Gneef) sampai puluhan (SensBlox: kerikil, teritip, lumut, karat).
 - Satu warna kunci per lokasi (Old Souls: oranye, biru, merah). Kilas balik = sepia + vignette tebal (Rilo). Bloom besar (threshold 0,7) hanya adegan mimpi/surga.
@@ -336,8 +336,8 @@ Sumber: `riset/continuous/audit-2026-12-22/studi-shader-tekstur-6-video.md` (Gne
 |---|---|---|---|
 | Kulit plastik | **0,50** (0,45–0,6) | Specular IOR level 0,4, tanpa coat | `roughness .5, specularIntensity .4` |
 | Rambut mesh | 0,38 | Coat 0,25, Sheen 0,2, Anisotropic 0,6 | `clearcoat .25, sheen .2, anisotropy .6` |
-| Decal wajah | 0,6 | alpha di atas kulit, tanpa specular sendiri | `alphaTest .5, polygonOffset -1` |
-| Rajut | 0,9 | Sheen 0,3 (rough 0,5), normal 0,8–1,0, tiling 4–6× | `sheen .3, sheenRoughness .5, normalScale .8` |
+| Decal wajah | 0,6 | alpha di atas kulit, **Specular IOR level 0** (uji render: specular bawaan 0,5 memberi bercak abu-abu di mata/mulut) | `alphaTest .5, polygonOffset -1, specularIntensity 0` |
+| Rajut | 0,9 | Sheen 0,3 (rough 0,5) dengan **sheen tint = warna kain** (tint putih membuat sweater abu-abu, uji render R/B 1,39→1,31), normal 0,8–1,0, tiling 4–6× | `sheen .3, sheenColor = warna kain, sheenRoughness .5, normalScale .8` |
 | Flanel/denim | 0,85 | Sheen 0,15, normal 0,4 | `sheen .15, normalScale .4` |
 | Batu/tebing | 0,85–0,95 | normal 1,0; displacement **dipanggang ke normal map** sebelum ekspor | `roughness .9, aoMapIntensity 1` |
 | Batu basah | 0,25–0,35 | Coat 0,3 (rough 0,1) | `clearcoat .3, clearcoatRoughness .1` |
@@ -354,6 +354,11 @@ Sumber: `riset/continuous/audit-2026-12-22/studi-shader-tekstur-6-video.md` (Gne
 - Eevee Next cadangan: raytracing screen-trace 1/2, Fast GI, AO 0,3–0,5 m.
 - Bloom: Glare Fog Glow threshold 0,85–1,0; DOF f/2,8–4 close-up, f/1,4–2 hanya momen ajaib; vignette 0,2–0,35, grain 0,02–0,04.
 - Three.js: `scene.environment` = PMREM(HDRI) envMapIntensity 0,8–1,0 siang; GTAOPass radius 0,5; UnrealBloom strength 0,3–0,6, threshold 0,9; BokehPass hanya close-up.
+
+### 19.4b Hasil uji render (23 Des 2026, Blender 5.3.1 Cycles CPU, 4 CPU)
+- Kulit 0,50 vs 0,35: di sudut kamera normal hampir sama; di sudut pantul terburuk kontras highlight 0,051→0,019 (2,7× lebih matte). Rambut 0,38 + coat menghilangkan garis kilap tajam di bevel.
+- Rajut normal 0,9: detail 24% lebih dalam dari aturan lama. 16 spp + OIDN hampir identik dengan 64 spp di kain (tidak lebih bernoise).
+- Waktu: 1080×1920 64 spp = 75 dtk/frame; 16 spp = 20 dtk; 4K 64 spp = 295 dtk/frame → video 60 dtk 4K60 ±295 jam di mesin cloud 4 CPU (adegan uji sederhana; adegan nyata lebih lama). 4K60 tetap wajib; yang bisa diturunkan hanya sampel (16–32 spp + OIDN, terbukti cukup) atau render di GPU/PC.
 
 ### 19.5 Konflik dengan aturan lama (diputuskan)
 | Aturan lama | Keputusan |

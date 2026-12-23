@@ -100,7 +100,8 @@ export const CAMERA = {
 KULIT   = dict(roughness=0.50, specular=0.4)       # kulit plastik tokoh, tanpa noise > ±3%
 RAMBUT  = dict(roughness=0.38, coat=0.25, sheen=0.2, anisotropic=0.6)
 PLASTIK = dict(roughness=0.35, specular=0.5)       # sepatu, plastik keras
-RAJUT   = dict(roughness=0.90, normal_strength=0.9, sheen=0.3)  # sweater, selimut rib
+RAJUT   = dict(roughness=0.90, normal_strength=0.9, sheen=0.3, sheen_tint='warna kain')  # sweater, selimut rib
+DECAL   = dict(roughness=0.6, specular=0.0)       # mata/mulut: tanpa specular (uji render b11)
 KAIN    = dict(roughness=0.85, normal_strength=0.6) # flanel, denim
 LANTAI_KILAP = dict(roughness=0.12)                 # koridor sekolah, hanya bila cerita butuh
 LANTAI_DALAM = dict(roughness=0.5)                  # default lantai interior (dapur Gneef matte)
