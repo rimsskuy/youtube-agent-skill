@@ -2,7 +2,10 @@
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "youtube-agent-skill",
   "description": "The YouTube agent skill pack for Claude",
-  "owner": { "name": "Jake Schincariol", "url": "https://opusjake.ai" },
+  "owner": {
+    "name": "Jake Schincariol",
+    "url": "https://opusjake.ai"
+  },
   "plugins": [
     {
       "name": "youtube-agent",
@@ -10,6 +13,33 @@
       "source": "./",
       "category": "productivity",
       "homepage": "https://github.com/Jakeschincariol/youtube-agent-skill"
+    },
+    {
+      "name": "video-boost",
+      "description": "36 hand-picked third-party video skills (HyperFrames, Blender, three.js, FFmpeg, ElevenLabs, video QA, transcripts). See plugins/video-boost/README.md.",
+      "source": "./plugins/video-boost",
+      "category": "productivity"
+    },
+    {
+      "name": "remotion-skills",
+      "description": "Official Remotion agent skills (best practices, captions, render, markup, studio, docs), pulled straight from remotion-dev/skills so its own license stays with it.",
+      "source": {
+        "source": "github",
+        "repo": "remotion-dev/skills"
+      },
+      "strict": false,
+      "skills": [
+        "./skills/remotion-best-practices",
+        "./skills/remotion-captions",
+        "./skills/remotion-render",
+        "./skills/remotion-markup",
+        "./skills/remotion-create",
+        "./skills/remotion-studio",
+        "./skills/remotion-docs",
+        "./skills/remotion-multimedia",
+        "./skills/remotion-elements"
+      ],
+      "category": "productivity"
     }
   ]
 }

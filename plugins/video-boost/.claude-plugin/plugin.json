@@ -1,0 +1,8 @@
+{
+  "name": "video-boost",
+  "description": "36 hand-picked third-party video skills for the Roblox AI story pipeline: HyperFrames motion and captions, Blender shot specs, three.js (lighting, animation, post-processing, GLB pipeline), FFmpeg and moviepy, ElevenLabs voice, SFX and music, video watching for QA, YouTube transcripts and stats, editing and short-video distribution.",
+  "version": "1.0.0",
+  "author": { "name": "rimsskuy" },
+  "license": "MIT AND Apache-2.0",
+  "keywords": ["video", "remotion", "hyperframes", "blender", "threejs", "ffmpeg", "elevenlabs", "shorts"]
+}
