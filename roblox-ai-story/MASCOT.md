@@ -47,7 +47,23 @@ Tidak ada topi dan tidak ada baju oranye. Motif "//" (jepit, dada, sepatu) adala
 5. Gestur `pinTap` minimal sekali per video.
 6. Ganti ekspresi per shot (26 tersedia); jangan memakai satu ekspresi terus-menerus.
 7. Di look `hangat` (cahaya oranye kuat) teal terlihat hijau tua: beri rim light dingin atau satu shot `cerah`/`malam` di awal supaya warna khasnya terbaca.
-8. Pemeran pendukung berganti tiap episode, kecuali kalau user ingin tokoh berulang.
+8. Pemeran pendukung: **5 pemeran tetap** (disetujui Ikhwan 23 Des 2026, lihat bagian "Pemeran tetap" di bawah) + 1 tamu baru per episode. Maksimal 2 pemeran tetap bicara per video; Dita dan Mbah Uti (keluarga) boleh tiap video, Pak Hadi/Bu Sri/Gilang bergantian, maksimal 1 dari mereka bicara. Pemeran tetap tidak pernah mengkhianati Arka; pengkhianatan hanya dari tamu.
+
+## Pemeran tetap (disetujui 23 Des 2026)
+
+Sumber dan bukti: `riset/continuous/audit-2026-12-22/usulan-tanda-tangan-arka.md` §2 (nama dicek grep di 180+ transkrip: 0 hit). Semua R6 blocky + decal wajah (≥5 ekspresi per tokoh) seperti Arka. Warna identitas hanya di satu elemen besar (baju) + satu aksesori, tetap sama lintas episode dan lompatan waktu.
+
+| Nama | Peran | Sifat | Warna identitas | Gag berulang |
+|---|---|---|---|---|
+| **Dita** | adik Arka, 8 th | selalu duduk tepat di depan kipas angin | kuning mustard `#e0a526` (jas hujan/jepit) | "Dita, step away from the fan." 1× per kemunculan |
+| **Mbah Uti** | nenek, serumah | selalu memasukkan permen jahe ke kantong hoodie Arka | lavender `#8e7cc3` (kebaya/kerudung) | insert permen jahe 0,5 dtk di 25% awal tiap video; 1 dari 3 episode jadi benda klimaks |
+| **Pak Hadi** | penjaga ronda malam | memukul kentongan tepat waktu; "semua jam lain terlalu cepat" | merah bata `#9b3b2a` (sarung) | "Pak Hadi is never late. Everything else is early." (satu kata berubah tiap episode) |
+| **Bu Sri** | pemilik warung | mencatat utang semua orang di buku besar merah muda | magenta `#b8327a` (celemek) | Arka masih berutang "seribu"; disebut 1× per kemunculan |
+| **Gilang** | teman sekelas, rival | merasa tokoh utama, selalu salah menebak | merah `#c8342c` (jaket) | Gilang bicara panjang, Arka menjawab "Noted." |
+
+- Warna dipilih supaya tidak bertabrakan dengan teal Arka `#2a9d98`/`#1f5b62`.
+- Kapan muncul (beat Format G): orang dipertaruhkan = Dita/Mbah Uti; lelucon bukti dunia = cameo 1 baris; benda tanam klimaks maksimal 1 per video; callback penutup boleh memakai frasa pemeran tetap. Detail: usulan §2.4.
+- Uji A/B tetap dijalankan: 3 video dengan pemeran tetap vs 3 dengan tokoh sekali pakai.
 
 ## Prompt konsisten untuk jalur video AI (Kling / Seedance / Veo)
 
