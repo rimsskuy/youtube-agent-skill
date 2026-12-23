@@ -175,7 +175,7 @@ Sumber: `riset/continuous/2026-12-21-batch5-blockcast-monetisasi.md` (C21 blockc
 - Sudut: kamera tinggi menukik untuk bayi/benda kecil di tengah ruang; low angle untuk makhluk raksasa; wide shot tokoh di punggung makhluk menuju cakrawala.
 - Skala makhluk 5–20× tinggi tokoh; makhluk low-poly bersaturasi tinggi (merah, hijau) di dunia blocky.
 - Kamera selalu bergerak (push-in/drift) di setiap shot; angka terukur ada di §17.2. Shot Format G: median ±1,4 dtk (§17.1, menggantikan perkiraan kasar "1–3 dtk"); patokan §5 0,9–1,6 dtk tetap untuk Format E/F.
-- Caption alternatif (teramati di Gneef dan Rilo): satu kata putih tebal, garis hitam tipis + bayangan lembut, tengah horizontal di ±55–60% tinggi layar, huruf lebih kecil (±3% tinggi frame). Gaya kita (Montserrat 900, 120 px, kata kunci kuning `#FFD400`, posisi 66%) tetap default; uji A/B gaya kecil ini di 2–3 video Format G sebelum mengganti. Uji ini digabung dengan opsi caption W10 di §17.4.
+- Caption alternatif (teramati di Gneef dan Rilo): satu kata putih tebal, garis hitam tipis + bayangan lembut, tengah horizontal di **63–70% tinggi layar** (diukur 23 Des: Gneef 68%, Rilo 63%; angka lama "±55–60%" dari 3 frame kasar, salah), x-height 2,2–2,7% tinggi frame (§18.1). Gaya kita (Montserrat 900, 120 px, kata kunci kuning `#FFD400`, posisi 66%) tetap default; uji A/B gaya kecil ini di 2–3 video Format G sebelum mengganti. Uji ini digabung dengan opsi caption W10 di §17.4.
 - Narasi: tetap aturan §11–15. Suara narator asli "In this town" tidak pernah dikonfirmasi (bukan pasti "Adam"); musik/suara latar ±15% di bawah narasi cocok dengan aturan musik pelan kita (§12.3).
 
 ## 17. Kamera, potongan, grade, caption gaya kanal top (batch 10, 23 Des 2026)
@@ -186,7 +186,7 @@ Sumber: W10 (skill terbuka yang mengukur 20 Short "In this town" 18–36 jt fram
 ### 17.1 Potongan dan transisi
 - Shot median **1,4 dtk** (p10 0,65 · p25 0,97 · p75 1,88 · p90 2,4), ±40 cut per menit; dua video referensi lebih cepat (median 0,8–0,88 dtk). Cut di kata narasi (sama dengan §12.1), hard cut.
 - Belokan besar (twist, pembalikan): **flash putih** (naik 2–3 frame, tahan 0,2 dtk). **Tidak pernah fade hitam**, tanpa dissolve. Wipe di dalam dunia (pintu, tubuh lewat lensa) boleh untuk menyembunyikan cut.
-- Hook: **frame 0 sudah di tengah whip dengan roll −14…−32°**, kabur, mapan dalam 3–5 frame; caption muncul di frame 0; hard cut pertama di 1,5–2,0 dtk (cocok dengan aturan "maksimal satu cut dalam 1,5 dtk pertama").
+- Hook: **frame 0 sudah di tengah whip dengan roll −14…−32°**, kabur, mapan dalam 3–5 frame; caption muncul di frame 0 (terukur di 4/6 video kanal top, jadi target, §18.2); hard cut pertama di 1,5–2,0 dtk (cocok dengan aturan "maksimal satu cut dalam 1,5 dtk pertama").
 - Dilarang di W10: shot diam, ease Bezier, DOF kuat, slow-mo/speed ramp/freeze, dissolve, emoji, overlay UI.
 - Konflik: §16 menulis "shot berganti tiap 1–3 dtk" untuk Format G (diamati dari 3 frame per video, kasar). **Default Format G sekarang: median ±1,4 dtk dengan p25–p75 0,97–1,88 dtk**, satu kalimat per shot (8,6 kata ≈ 1,9 dtk; kalimat panjang dipecah jadi 2 shot). Format E/F tetap §5 (0,9–1,6 dtk).
 
@@ -233,7 +233,7 @@ Konflik dengan default kita:
 ### 17.4 Caption
 - **Opsi W10**: 1 kata, huruf kecil sesuai ucapan, **Open Sans ExtraBold** (alternatif Nunito Black / Montserrat ExtraBold), **putih #FFFFFF tanpa kata kunci berwarna**, outline 6–8 px pada lebar 1080 (±12–16 px pada 2160), bayangan gelap lembut 6–10 px ke bawah, x-height 2,6% tinggi frame (ascender→baseline 3,5%), baseline 69,5%, **tengah 68% dari atas**, tanpa animasi.
 - **Default kita tetap**: Montserrat 900, 120 px, putih dengan kata kunci kuning `#FFD400`, posisi 66%, pop (QUALITY "Teks Remotion", §6). Alasan: W10 tidak bisa dicek per kanal; W11 dan blog alat justru memakai kuning/putih atau kata punch kuning; posisi 68% hampir sama dengan 66% kita.
-- **Uji A/B**: satu uji di 2–3 video Format G yang menggabungkan opsi §16 (putih kecil ±55–60%) dan opsi W10 (putih polos lowercase 68%) melawan default. Ganti default hanya kalau retensi/views menang jelas di ketiga platform.
+- **Uji A/B**: satu uji di 2–3 video Format G yang memakai **alternatif terukur §18.1** (putih polos lowercase, x-height ±2,5%, tengah 68%; menggabungkan opsi §16 yang sudah dikoreksi dan opsi W10) melawan default. Ganti default hanya kalau retensi/views menang jelas di ketiga platform.
 
 ### 17.5 Musik, SFX, mix
 - **Aturan klaim (W17)**: Short > 1 menit dengan klaim hak cipta aktif apa pun diblokir global. Format G dan semua cerita > 60 dtk hanya memakai musik/SFX bebas klaim; lagu tren ditambahkan di TikTok/Reels saat upload (PLAYBOOK §15.6).
@@ -245,6 +245,125 @@ Konflik dengan default kita:
 - Wajah decal diganti tiap 1–2 shot dan di kata kunci, tanpa lip-sync (W10). Cocok dengan 26 decal Arka dan aturan QUALITY "ganti per shot"; ganti wajah 1 frame sebelum badan bereaksi (W12).
 - Aset gratis yang dipakai alur-alur ini: SoftGB Starter Rigs + "Roblox HD Faces", Quaternius Universal Animation Library 1+2, KayKit, ambientCG 2K, HDRI Poly Haven (`kloofendal_48d_partly_cloudy_puresky` siang, `kloppenheim_02` malam), Mixamo opsional; model Sketchfab CC-BY dengan kredit di deskripsi. Arka tetap model kita sendiri (`MASCOT.md`).
 - W10 "R6 saja" vs W13 Blocky R15: tokoh pendukung kita tetap proporsi R6 (§2).
+
+## 18. Grafis terukur dari 6 video (23 Des 2026)
+
+Sumber: studi frame kita sendiri, 8 frame per video (0%, 1 dtk, 2 dtk, ±26/50/61/74/95%) dari 6 Short di browser cloud: Gneef "Sorry ⚡️" (21 jt) dan "Old Souls 🪐" (19 jt), Rilo "Desert World 🏜️" (4,3 jt), SensBlox "The Ocean Pulls Back 🌊" (38 jt), Blocko "Slowpoke 🐢" (40 jt), VoidCast "You Can Only Say Sorry 10 Times 🙏" (17 jt). Detail per frame dan tabel lintas kanal: `riset/continuous/audit-2026-12-22/studi-grafis-6-video.md`.
+**Kekuatan bukti:** ukuran diambil dari screenshot pemutar (±1% tinggi frame), font hanya ditebak dari bentuk huruf, "Blender vs Roblox Studio" adalah tafsiran dari tampilan, animasi caption dan panjang shot tidak diukur. Tekstur, shader, dan detail close-up belum dipelajari (studi close-up sedang berjalan). Ini bukti pertama yang kita ukur sendiri, jadi angka di sini mengoreksi perkiraan §16 dan menguatkan W10 (§17).
+
+### 18.1 Caption terukur
+| | Gneef ×2 | Rilo | SensBlox | Blocko | VoidCast |
+|---|---|---|---|---|---|
+| Kata per caption | 1 | 1 | 1 | 1 | 1 |
+| Huruf | kecil (+awal kalimat, "I'm") | kecil (+awal kalimat) | kecil | kecil | **Title Case** |
+| Warna | putih polos | putih polos | putih polos | putih polos | putih + **merah** `±#FF2A1A` di kata aturan/angka/emosi |
+| Font (tebakan) | sans humanis tebal (≈ Open Sans ExtraBold) | sama | geometris bulat (≈ Montserrat ExtraBold) | geometris bulat | geometris bulat (≈ Montserrat ExtraBold/Poppins Bold) |
+| Garis hitam | tipis ±0,5% lebar | tipis | sedang ±0,6% | sedang | **tebal ±1%** |
+| Bayangan | lembut kanan-bawah | lembut | **keras 3D** | lembut | **keras 3D** |
+| x-height (tinggi frame) | 2,7% | 2,2% | 2,3% | 2,3% | 2,5% |
+| Tengah caption (dari atas) | **68%** | **63%** | **69%** | **70%** | **67%** |
+| Baseline | 69,5% | 64,7% | 70,6% | 71,6% | 68,6% |
+| Caption di frame 0 | Sorry ya, Old Souls tidak (muncul ±0:01) | tidak (fade putih) | ya | ya | ya (frame utuh pertama) |
+
+- 6/6: satu kata per caption, di sepertiga bawah-tengah **63–70%** (median ±68%), tanpa teks hook di atas, tanpa emoji/UI overlay.
+- 5/6: putih polos tanpa kata kunci berwarna, huruf kecil. Satu-satunya yang berwarna (VoidCast) memakai **satu** warna (merah) untuk kata aturan/angka/emosi, bukan warna benda.
+- Ukuran nyata **lebih kecil dari default kita**: x-height 2,2–2,7% tinggi frame (kita ±3,2%). Pada 2160×3840: x-height 84–104 px, setara font-size ±170–200 px Montserrat ExtraBold (85–100 px di 1080×1920). Garis 0,5–1% lebar = 11–22 px di 2160.
+- **Default kita tetap** (QUALITY_SETTINGS "Teks Remotion": Montserrat 900, putih + kata kunci kuning `#FFD400`, 66%, pop) sampai uji A/B §17.4. Posisi 66% kita sudah di dalam rentang terukur.
+- **Alternatif terukur untuk A/B** (menggantikan opsi §16 "55–60%"): Montserrat ExtraBold 800 (atau Open Sans ExtraBold), 180 px di 2160×3840 (90 px di 1080), putih `#FFFFFF`, stroke 14 px hitam (7 px di 1080), bayangan lembut `0 6px 10px rgba(0,0,0,.5)` atau keras `4px 6px 0 rgba(0,0,0,.6)`, tengah 68%, huruf kecil kecuali awal kalimat dan "I". Varian warna opsional: kata aturan/angka merah `#FF2A1A` (VoidCast) atau kuning `#FFD400` (kita).
+
+### 18.2 Frame 0
+- **Whip miring dengan roll 15–30° dan motion blur penuh: 4/6** (Sorry −25°, Old Souls +30°, SensBlox +20°, Blocko +15°), mapan dalam ±1 dtk. VoidCast memakai gerak vertikal cepat ke rumah + bola melayang ke jendela. Rilo (views terendah dari 6, korelasi saja) membuka dengan **fade dari putih ±1 dtk**.
+- Objek di frame 0 = objek inti cerita: papan aturan "NEVER SAY SORRY" (Gneef), alat kekuatan menyala (Blocko), kerumunan menatap laut yang akan surut (SensBlox), bola yang akan memecah jendela (VoidCast). Dalam 1 dtk dunia + aturan sudah terlihat.
+- Default kita tetap §17.1 (whip, roll −14…−32°, caption di frame 0). Caption di frame 0 terlihat di 4/6, jadi target, bukan syarat mutlak. Fade putih di frame 0 tidak dilarang §17.1 (yang dilarang fade hitam), tetapi tidak dipakai sebagai default.
+
+### 18.3 Render, cahaya, grade per kanal
+| Kanal | Render (tafsiran) | Cahaya | Grade | DOF |
+|---|---|---|---|---|
+| Gneef | Blender: kain rajut/flanel dengan normal map, serat kayu, janggut tekstur, GI lembut, motion blur kamera | siang hangat interior (key jendela samping, bounce oranye-krem); Old Souls amber + **merah jenuh di klimaks** | hangat, saturasi sedang-tinggi, hitam sedikit terangkat | ringan |
+| Rilo | Roblox Studio (Future) atau Eevee sederhana, langit gradien dicat, sedikit grain | **senja di hampir semua frame**, matahari bulat besar di layar, rim hangat, kabut tipis | hangat, **kontras rendah, hitam terangkat** (pastel), split-tone oranye/teal | ya di WS kota |
+| SensBlox | Blender **fotoreal**: langit HDRI foto, air/ombak, pasir basah PBR, interior kayu GI + sinar matahari keras | senja → siang berawan → sinar jendela keras | natural, saturasi sedang, putih awan tidak clip | close-up saja |
+| Blocko | tampilan game Roblox: plastik datar, warna jenuh, glow emissive di alat kekuatan | siang keras, **langit biru sangat pekat** | saturasi tinggi kartun, warna primer | tidak |
+| VoidCast | Roblox Studio: pinus low-poly, air terrain, shading datar | siang netral, tint lavender | netral, saturasi sedang-tinggi | tidak |
+
+- Tokoh 6/6: R6 blocky dengan **decal wajah ekspresif yang diganti per emosi** (meme/anime, atau decal Roblox asli di Blocko); rambut low-poly beruas.
+- **Render sederhana pun 17–40 jt** (VoidCast, Blocko). Cerita + caption + kamera bergerak lebih menentukan daripada realisme material; jangan menunda video demi detail. Arah realisme kita (§10, QUALITY `LOOKS`) tetap, tapi bukan alasan menunda unggah.
+- DOF jarang (2/6 tanpa DOF sama sekali, sisanya ringan atau hanya close-up/WS): cocok dengan uji A/B §17.2 (DOF ≤ ±20% shot).
+
+### 18.4 Perangkat visual yang terbukti (teknik, bukan aset)
+1. **Penghitung di dalam dunia**: angka sisa dicetak di lengan baju (VoidCast "10" → "0"). Untuk cerita "hanya bisa X kali", ganti overlay UI dengan angka di baju/tubuh/prop.
+2. **Stiker 2D kecil di dekat kepala** selama 1 shot (Gneef): garis kaget merah, "Zz", uap napas putih, air mata biru, petir putih. Gaya manga datar yang menempel ke kepala tokoh.
+3. **Satu warna identitas tetap lintas umur** (Gneef Old Souls: rambut oranye bayi → anak → dewasa, janggut ditambah). Untuk cerita lompatan waktu, satu warna rambut/aksesori tidak berubah. Arka: rambut navy+teal dan jepit "//" tetap.
+4. **Key merah jenuh untuk klimaks/bahaya** (Gneef Old Souls), sesudah amber hangat untuk hidup normal. Melengkapi §16 (amber + senja).
+5. **Matahari bulat besar di frame untuk cerita dunia** (Rilo senja di hampir semua frame, SensBlox pembuka senja): sinyal "dunia satu unsur" Format G (PLAYBOOK §15.3).
+6. **Lensa lebar 80–90° low angle untuk lari/aksi** (Blocko) dan benda raksasa (tsunami, tiang kapal SensBlox). Default FOV tetap QUALITY `CAMERA` 55°/38°; 80–90° khusus shot lari/aksi low angle (sama dengan baris lensa W10 §17.2).
+7. **Top-down/high angle untuk tokoh kecil, bayi, korban** (6/6 kanal).
+8. **Teks di dalam dunia** (papan aturan, buku panduan, label boks bayi, toko "GROCER"): aturan dibaca di set, sama dengan §5 dan §11.5.
+9. **Langit HDRI foto + tokoh blocky polos** (SensBlox 38 jt): kontras dunia fotoreal vs tokoh "blank". HDRI Poly Haven di §17.6 cukup.
+
+### 18.5 Rasio 3:4 (catatan, hanya uji)
+- 2/6 video viral memakai **3:4, bukan 9:16** (SensBlox 38 jt, VoidCast 17 jt; kotak pemutar 523×697 vs 392×697). Di aplikasi Shorts tampil dengan pita hitam atau di-zoom, tetap viral.
+- **Jangan ubah default**: master tetap 9:16 2160×3840 @60 fps (QUALITY_SETTINGS). 3:4 hanya boleh sebagai uji terpisah (1–2 video, dibandingkan dengan video 9:16 sejenis) dan hanya kalau caption dan wajah tetap aman bila platform memotong/zoom ke 9:16. Asal 3:4 di dua kanal itu tidak diketahui (mungkin dari format lain/kompilasi).
+
+### 18.6 Konflik yang diselesaikan
+- **§6 "Hook ditaruh di bagian atas ('IN THIS WORLD...') selama 3 detik pertama"**: **0/6** video memakai teks hook di atas. Sekarang **opsional, hanya untuk A/B**, bukan wajib. Hook default = gambar frame 0 + caption kata pertama + kalimat 1 narasi.
+- **§6 font Archivo Black 76 pt**: sudah diganti QUALITY_SETTINGS "Teks Remotion" (Montserrat 900). Satu sumber: QUALITY_SETTINGS.
+- **§16 caption alternatif "±55–60% tinggi layar, ±3%"**: perkiraan dari 3 frame, salah. Terukur **63–70%** (Gneef 68%, Rilo 63%), x-height 2,2–2,7%. §16 sudah dikoreksi.
+- **§17.1 "caption muncul di frame 0"**: 4/6, jadi target, bukan syarat mutlak (Old Souls 19 jt tanpa caption di frame 0).
+- **§15 mission text di atas layar**: juga tidak terlihat di 0/6 (tidak ada overlay UI di video). Tetap opsi untuk format asalnya (VL2, cerita misi), bukan default Format G.
+- **QUALITY master 9:16**: tetap; 3:4 hanya catatan uji (§18.5).
+- **"Kata kunci = warna benda" (§6, PLAYBOOK §8.10)** vs VoidCast satu warna merah untuk kata aturan: tidak bentrok, dua cara sama-sama ada; default tetap kuning kita sampai A/B.
+
+## 19. Shader, tekstur, detail dari 34 frame close-up (23 Des 2026)
+
+Sumber: `riset/continuous/audit-2026-12-22/studi-shader-tekstur-6-video.md` (Gneef Sorry + Old Souls, SensBlox Ocean, Blocko Slowpoke, VoidCast Sorry×10, Rilo Desert; jendela 1920×992 mode theater, region diperbesar 1,5–3×). Semua nilai material = tafsiran visual dari stream terkompresi; cek dengan render sampel 4 dtk berdampingan dengan frame referensi sebelum dipakai di video.
+
+### 19.1 Yang sama di 6/6 video (wajib)
+1. Tokoh blocky + decal wajah ekspresif (≥5 ekspresi per video di kanal top).
+2. DOF dan motion blur sebagai "sinematik murah", DOF hanya close-up/insert/foreground; wide shot tajam.
+3. Satu sumber cahaya utama yang jelas per shot.
+4. Emisi + bloom hanya pada benda penting (jam, lentera, layar).
+5. Teks di dalam dunia (papan, angka di baju).
+- Realisme material **bukan syarat viral**: Blocko dan VoidCast (Roblox Studio Future, plastik polos) setara like dengan Gneef. Realisme = nilai tambah kita (pembeda), bukan pengganti cerita.
+
+### 19.2 Pembeda kanal "premium" (Gneef, SensBlox), target kita
+- GI hangat: dinding interior siang terang (albedo 0,6–0,7) memantulkan cahaya hangat ke kulit; diffuse bounce ≥4.
+- Kain bertekstur dengan normal map (rajut, flanel, rib, quilt); kulit dan baju tokoh **bersih tanpa noise**, wear/noise hanya di lingkungan.
+- AO halus, langit HDRI foto (SensBlox), kepadatan prop 10–15 per frame (Gneef) sampai puluhan (SensBlox: kerikil, teritip, lumut, karat).
+- Satu warna kunci per lokasi (Old Souls: oranye, biru, merah). Kilas balik = sepia + vignette tebal (Rilo). Bloom besar (threshold 0,7) hanya adegan mimpi/surga.
+
+### 19.3 Resep material (Blender Principled BSDF → GLB → Three.js)
+| Bahan | Roughness | Lain | Three.js `MeshPhysicalMaterial` |
+|---|---|---|---|
+| Kulit plastik | **0,50** (0,45–0,6) | Specular IOR level 0,4, tanpa coat | `roughness .5, specularIntensity .4` |
+| Rambut mesh | 0,38 | Coat 0,25, Sheen 0,2, Anisotropic 0,6 | `clearcoat .25, sheen .2, anisotropy .6` |
+| Decal wajah | 0,6 | alpha di atas kulit, tanpa specular sendiri | `alphaTest .5, polygonOffset -1` |
+| Rajut | 0,9 | Sheen 0,3 (rough 0,5), normal 0,8–1,0, tiling 4–6× | `sheen .3, sheenRoughness .5, normalScale .8` |
+| Flanel/denim | 0,85 | Sheen 0,15, normal 0,4 | `sheen .15, normalScale .4` |
+| Batu/tebing | 0,85–0,95 | normal 1,0; displacement **dipanggang ke normal map** sebelum ekspor | `roughness .9, aoMapIntensity 1` |
+| Batu basah | 0,25–0,35 | Coat 0,3 (rough 0,1) | `clearcoat .3, clearcoatRoughness .1` |
+| Kayu varnish | 0,45–0,55 | Coat 0,2 | `clearcoat .2` |
+| Logam | 0,35–0,45, metallic 1 | | `metalness 1, roughness .4` |
+| Air | 0,02–0,08 | Transmission 1, IOR 1,333, buih = mask rough 0,9 | `transmission 1, ior 1.333, thickness 1.5` |
+| Kaca | 0,0–0,05 | Transmission 1, IOR 1,45 | `transmission 1, ior 1.45` |
+| Emisi | — | Strength 5–20 (Cycles) / 2–6 (Eevee) | `emissiveIntensity 2.5` + bloom threshold 0,9 |
+- Subsurface dan displacement tidak ikut glTF: ganti SSS dengan emisi hangat kecil (`#ff8866`, 0,03) atau abaikan.
+
+### 19.4 Dunia dan render
+- HDRI Poly Haven strength 0,8–1,2 siang, 0,1–0,3 malam + Sun 3–5 dengan sudut 0,5–1°.
+- Cycles master: 64–128 sampel + OIDN, bounce 8/4/4 untuk close-up kain; wide shot boleh 16–32 sampel (§17.3). Waktu render 4K60 dengan 64 sampel **belum diuji**; uji di sampel 4 dtk dulu.
+- Eevee Next cadangan: raytracing screen-trace 1/2, Fast GI, AO 0,3–0,5 m.
+- Bloom: Glare Fog Glow threshold 0,85–1,0; DOF f/2,8–4 close-up, f/1,4–2 hanya momen ajaib; vignette 0,2–0,35, grain 0,02–0,04.
+- Three.js: `scene.environment` = PMREM(HDRI) envMapIntensity 0,8–1,0 siang; GTAOPass radius 0,5; UnrealBloom strength 0,3–0,6, threshold 0,9; BokehPass hanya close-up.
+
+### 19.5 Konflik dengan aturan lama (diputuskan)
+| Aturan lama | Keputusan |
+|---|---|
+| QUALITY `PLASTIK roughness 0.35` untuk kulit+rambut+sepatu | Dipisah: kulit 0,5, rambut 0,38, plastik keras/sepatu 0,35 (lihat QUALITY_SETTINGS batch 11). |
+| §10.1 lapis 3 noise warna/roughness di setiap permukaan | Kecuali kulit, decal, rambut tokoh (noise ≤ ±3%); set tetap pakai noise. |
+| §4 dan look `malam`: DOF di semua shot | DOF hanya close-up + momen ajaib (sejalan §17.2). |
+| §10.3 lantai mengkilap default | Lantai interior default roughness 0,5; kilap hanya bila cerita butuh (malam basah, koridor). |
+| §10.2 albedo dinding 0,35 | Hanya adegan malam satu lampu; interior siang 0,6–0,7. |
+| §17.3 Cycles 16 sampel bounce 6/3/2 | Wide shot tetap; close-up kain 64 sampel, bounce 8/4/4 (uji waktu dulu). |
 
 ## 1. Format cerita (hook & struktur)
 
@@ -350,10 +469,10 @@ Proporsi avatar Roblox klasik (R6):
 
 ## 6. Caption
 
-- **Satu kata per layar, di tengah**, dengan font tebal (Archivo Black 76 pt), outline hitam, dan shadow.
+- **Satu kata per layar, di tengah**, dengan font tebal, outline hitam, dan shadow. (Archivo Black 76 pt lama diganti QUALITY_SETTINGS "Teks Remotion": Montserrat 900; ukuran terukur kanal top dan alternatif A/B di §18.1.)
 - Kata kunci berwarna **kuning** `#FFD700`. Dialog karakter lain memakai warna sendiri (Nenek: pink).
 - Animasi pop: skala 75% → 108% → 100% dalam 140 ms.
-- Hook ditaruh di bagian atas ("IN THIS WORLD...") selama 3 detik pertama.
+- ~~Hook ditaruh di bagian atas ("IN THIS WORLD...") selama 3 detik pertama.~~ Opsional, hanya untuk A/B: 0/6 video kanal top yang kita ukur memakai teks hook di atas (§18.6). Hook default = gambar frame 0 + caption kata pertama.
 - Gaya alternatif untuk horor (Bellhollow): 2–3 kata HURUF KAPITAL dengan kata kunci kuning, misalnya "IN **THIS** TOWN".
 - Kartu penutup: layar digelapkan 60%, pertanyaan CTA, dan "PART 2?".
 - **Riset berkelanjutan 19 Des (22 video baru + 24 Reels):** caption 1–3 kata putih tebal dengan garis/bayangan di

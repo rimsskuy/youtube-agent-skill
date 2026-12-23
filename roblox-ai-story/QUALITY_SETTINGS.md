@@ -36,7 +36,15 @@ Gerak video baru yang diukur: inShot p50 2,8–10,0 (median ~6), still 0–3% �
 Detail di STYLE_GUIDE §17 dan `riset/NARASI_INTONASI.md` §8; naskah Format G v2 di PLAYBOOK §15.
 - **Default di file ini tidak berubah**: master 4K60 (semua 17 video referensi W10 sendiri 2160×3840 @60 fps), `LOOKS`, `CAMERA` (55°/38°), caption Montserrat 900 + kuning `#FFD400` di 66%, pitch per mood.
 - Yang baru menjadi target/batas: shot Format G median ±1,4 dtk; push-in +10–25% per shot (cocok dengan 5–15% jarak/dtk di atas); push-in pada subjek diam boleh linear, kamera yang mengikuti tokoh tetap pegas; flash putih untuk belokan besar, tidak pernah fade hitam; matahari/key dari arah kamera ke wajah; suara tidak pernah dipercepat > 1,35×, rentang nada ≥ 12 semitone.
-- Opsi uji A/B (bukan default): FOV 70°, DOF hanya di close-up, caption putih polos lowercase Open Sans ExtraBold di 68%.
+- Opsi uji A/B (bukan default): FOV 70°, DOF hanya di close-up, caption putih polos lowercase di 68% (setelan terukur di catatan batch 11 di bawah).
+
+## Batch 11 (23 Des 2026 siang): caption dan grafis diukur sendiri dari 6 video
+Detail di STYLE_GUIDE §18 dan `riset/continuous/audit-2026-12-22/studi-grafis-6-video.md`.
+- **Default tidak berubah**: master 4K60 9:16, `LOOKS`, `CAMERA`, `CAPTION` di bawah (Montserrat 900, 120 px, kuning `#FFD400`, 66%).
+- Terukur di Gneef ×2, Rilo, SensBlox, Blocko, VoidCast: 1 kata 6/6, putih polos 5/6, huruf kecil 5/6, x-height 2,2–2,7% tinggi frame (default kita ±3,2%), tengah caption 63–70% (66% kita sudah di dalamnya), garis 0,5–1% lebar, tanpa teks hook atas 0/6.
+- **Caption A/B (satu-satunya alternatif caption yang diuji)**: `{ fontFamily: 'Montserrat', fontWeight: 800, fontSize: 180 /* di 2160×3840; 90 di 1080 */, color: '#FFFFFF', keywordColor: null /* varian: '#FF2A1A' untuk kata aturan/angka */, stroke: '14px #000', shadow: '0 6px 10px rgba(0,0,0,.5)' /* varian keras: '4px 6px 0 rgba(0,0,0,.6)' */, topPct: 68, lowercase: true }`. Menggantikan opsi lama "§16 putih kecil 55–60%" (angka itu salah, terukur 63–70%).
+- FOV 80–90° hanya untuk shot lari/aksi low angle (Blocko); default 55°/38° tetap.
+- Rasio 3:4 terlihat di 2 video viral (SensBlox 38 jt, VoidCast 17 jt): **catatan uji saja**, master tetap 9:16.
 - Short > 1 menit dengan klaim hak cipta apa pun diblokir global di YouTube (W17): file video hanya memuat musik/SFX bebas klaim.
 
 ## Kualitas unggahan
@@ -88,9 +96,14 @@ export const CAMERA = {
 
 ## Bahan Blender (Principled BSDF) sebelum ekspor GLB
 ```python
-PLASTIK = dict(roughness=0.35, specular=0.5)       # kulit, rambut, sepatu
+# batch 11 (STYLE_GUIDE §19): kulit matte di 6/6 video kanal top; nilai = titik awal, cek render sampel 4 dtk
+KULIT   = dict(roughness=0.50, specular=0.4)       # kulit plastik tokoh, tanpa noise > ±3%
+RAMBUT  = dict(roughness=0.38, coat=0.25, sheen=0.2, anisotropic=0.6)
+PLASTIK = dict(roughness=0.35, specular=0.5)       # sepatu, plastik keras
+RAJUT   = dict(roughness=0.90, normal_strength=0.9, sheen=0.3)  # sweater, selimut rib
 KAIN    = dict(roughness=0.85, normal_strength=0.6) # flanel, denim
-LANTAI_KILAP = dict(roughness=0.12)                 # koridor sekolah
+LANTAI_KILAP = dict(roughness=0.12)                 # koridor sekolah, hanya bila cerita butuh
+LANTAI_DALAM = dict(roughness=0.5)                  # default lantai interior (dapur Gneef matte)
 BATU_PBR = dict(roughness=0.9, normal_strength=1.0) # tebing, jalan batu
 ```
 
