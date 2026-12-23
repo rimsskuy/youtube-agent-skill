@@ -337,9 +337,9 @@ Graphics (measured from 9 Shorts: 6 + Peter, ToasterRants, cannonanimates; defau
   only; master stays 9:16 4K60.
 
 Measured shots and materials (STYLE_GUIDE §19–§20):
-- Shot median ~1.1 s (most 0.8–1.4 s, character shots max 2.0 s); 2–3.4 s only for opening drone/crane and one slow push before the twist.
+- Shot median ~1.0 s (middle half 0.7–1.4 s, about a quarter quick 0.3–0.6 s cuts; character shots max 2.0 s); ≥2 s only for VFX, rule beats, opening drone/crane and one slow push before the twist.
 - Twist pattern: slow push 1.6–2.7 s → 2–3 cuts of 0.3–0.65 s on the action word → wide ≥ 0.9 s. Hard cuts only; white flash optional.
-- ≥ 60% of shots have camera motion; a static shot needs big motion inside the frame.
+- ≥ 60% of shots have camera motion; a static shot needs big motion inside the frame (comedy-UI exception: near-static camera with in-frame action and story overlays, comedy only).
 - Caption default: plain word swap (no pop), ~68% from top; pop 140 ms only as A/B. Sound words in caps, held ~0.9 s.
 - Materials: skin roughness 0.50 (specular 0.4), hair 0.38 + coat, knit 0.9 with sheen tint = fabric colour, face decals specular 0; warmth from a warm surface beside/in front of the character, not from the back wall.
 ## Notes
