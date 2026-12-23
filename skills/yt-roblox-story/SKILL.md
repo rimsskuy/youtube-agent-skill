@@ -317,6 +317,12 @@ Graphics (measured from 6 Shorts; defaults unchanged):
 - Simple renders still reach 17–40 M: never delay a video for material detail. 3:4 seen in 2/6 hits = test note
   only; master stays 9:16 4K60.
 
+Measured shots and materials (STYLE_GUIDE §19–§20):
+- Shot median ~1.1 s (most 0.8–1.4 s, character shots max 2.0 s); 2–3.4 s only for opening drone/crane and one slow push before the twist.
+- Twist pattern: slow push 1.6–2.7 s → 2–3 cuts of 0.3–0.65 s on the action word → wide ≥ 0.9 s. Hard cuts only; white flash optional.
+- ≥ 60% of shots have camera motion; a static shot needs big motion inside the frame.
+- Caption default: plain word swap (no pop), ~68% from top; pop 140 ms only as A/B. Sound words in caps, held ~0.9 s.
+- Materials: skin roughness 0.50 (specular 0.4), hair 0.38 + coat, knit 0.9 with sheen tint = fabric colour, face decals specular 0; warmth from a warm surface beside/in front of the character, not from the back wall.
 ## Notes
 
 - ElevenLabs file URLs cannot be fetched from the cloud workspace. Get the audio files
