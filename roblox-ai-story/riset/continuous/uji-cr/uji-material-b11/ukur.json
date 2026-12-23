@@ -1,0 +1,50 @@
+{
+ "A_64.png": {
+  "hotspot_wajah_pct": 0.0,
+  "lum_wajah_maks": 0.709,
+  "lum_kulit_rata": 0.636,
+  "RB_kulit": 1.194,
+  "lum_dinding": 0.621,
+  "RB_dinding": 1.033,
+  "std_highpass_sweater": 0.04802,
+  "std_sweater_mentah": 0.0822
+ },
+ "B_64.png": {
+  "hotspot_wajah_pct": 0.0,
+  "lum_wajah_maks": 0.71,
+  "lum_kulit_rata": 0.639,
+  "RB_kulit": 1.2,
+  "lum_dinding": 0.721,
+  "RB_dinding": 1.026,
+  "std_highpass_sweater": 0.05926,
+  "std_sweater_mentah": 0.0947
+ },
+ "B_16.png": {
+  "hotspot_wajah_pct": 0.0,
+  "lum_wajah_maks": 0.716,
+  "lum_kulit_rata": 0.639,
+  "RB_kulit": 1.201,
+  "lum_dinding": 0.721,
+  "RB_dinding": 1.026,
+  "std_highpass_sweater": 0.05786,
+  "std_sweater_mentah": 0.0943
+ },
+ "hotspot_A": {
+  "px": 204977,
+  "lum_maks": 0.774,
+  "p50": 0.715,
+  "p99": 0.766,
+  "kontras_kilap_p99_p50": 0.051,
+  "pct_lum_gt_092": 0.0,
+  "pct_gt_p50_plus_010": 0.0
+ },
+ "hotspot_B": {
+  "px": 236616,
+  "lum_maks": 0.741,
+  "p50": 0.718,
+  "p99": 0.737,
+  "kontras_kilap_p99_p50": 0.019,
+  "pct_lum_gt_092": 0.0,
+  "pct_gt_p50_plus_010": 0.0
+ }
+}
