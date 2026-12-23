@@ -403,6 +403,8 @@ Larangan:
 
 ### 9.3 Dua kerangka contoh (premis original, bukan dari 48 video)
 
+**Catatan 23 Des 2026: kedua contoh di bawah ditandai terlalu dekat dengan premis yang sudah ada (Full Moon ≈ inti R6Rants "Secrets Turn To MICE"; Bells = kata judul Rilo "Ninth BELL" + "sorry" ala Gneef "Sorry ⚡️"). Jangan dipakai; contoh pengganti di `PLAYBOOK.md` §16.4.**
+
 **Contoh A — "Bells 🔔"** (hook kategori lahir/syarat; twist RF + BT; penutup ironi + callback). Durasi target 160 dtk.
 | beat | dtk | kata | isi (EN contoh, ditulis baru) |
 |---|---|---|---|

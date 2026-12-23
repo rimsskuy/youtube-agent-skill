@@ -1,6 +1,6 @@
 # Riset berkelanjutan (continuous)
 
-Folder ini diisi oleh sesi riset yang berjalan terus. Penomoran video: C1, C2, … (tidak bentrok dengan V1–V38 dan TT1–TT20 di `riset/`). Data tren Virlo memakai VL1, VL2. Nomor berikutnya: C36 / CT13 / CI4 / CR14 / W18 / VL3.
+Folder ini diisi oleh sesi riset yang berjalan terus. Penomoran video: C1, C2, … (tidak bentrok dengan V1–V38 dan TT1–TT20 di `riset/`). Data tren Virlo memakai VL1, VL2. Nomor berikutnya: C42 / CT13 / CI4 / CR14 / W18 / VL3.
 
 | File | Isi |
 |---|---|
@@ -22,8 +22,13 @@ Folder ini diisi oleh sesi riset yang berjalan terus. Penomoran video: C1, C2, �
 | `uji-cr/` | Bukti uji: render realisme blockout vs 6 lapis, pendaratan Arka prompted vs directed, skrip bpy |
 | `audit-2026-12-22/analisis-naskah-45-rilo.md` | Analisis 45 naskah Rilo: fase "In This Town" → "<Benda> World", fitur video ≥ 1 jt, varian G-U (PLAYBOOK §15.8) |
 | `audit-2026-12-22/kandidat-kanal-baru.md` | 8 kanal viral baru untuk batch berikutnya (C36+), angka vidIQ belum dicek |
+| `audit-2026-12-22/studi-grafis-6-video.md` | Studi frame kita sendiri, 6 Short (Gneef ×2, Rilo, SensBlox, Blocko, VoidCast; 8 frame per video): ukuran caption (tengah 63–70%, x-height 2,2–2,7%, putih polos 5/6), frame 0, render/cahaya/grade per kanal, rasio 3:4 di 2 video, perangkat visual, konflik dengan STYLE_GUIDE §6/§16/§17 → STYLE_GUIDE §18 |
+| `audit-2026-12-22/studi-shader-tekstur-6-video.md` | 34 frame close-up dari 6 Short yang sama: shader/material per kanal (Blender Cycles vs Roblox Studio Future), tekstur kain/batu/air, GI, AO, DOF, bloom, kepadatan prop, ekspresi; resep Principled BSDF + Three.js; 10 konflik → STYLE_GUIDE §19, QUALITY_SETTINGS (KULIT/RAMBUT/RAJUT/LANTAI_DALAM) |
+| `audit-2026-12-22/analisis-jokes-hook-orisinalitas.md` | 100 transkrip dibaca baris per baris: 472 lelucon berkode (kepadatan, posisi, tipe, korelasi, 15 terbaik), tipe hook vs views + 10 hook terbaik, narasi dari teks (panjang kalimat, "you", tempo per desil, jeda), 48 premis Gneef berlabel baru/campuran/daur, tanda tangan 4 kanal, risiko salinan, 8 uji premis, skor cakupan → PLAYBOOK §16 |
+| `audit-2026-12-22/jh/` | Data dan skrip analisis di atas: `jokes.tsv` (id, m:ss, tipe, kutipan), `premis.tsv` (id, judul, premis, trope, label), `hooks.json`, skrip `parse.py`, `stats.py`, `sec1.py`, `sec2.py`, `sec4.py`, `sec4b.py`, `gneef.py`, `rilo.py`, `hooks_dump.py` |
+| `audit-2026-12-22/kanal-baru-c36-c41.md` | C36–C41: 18 transkrip kanal baru (Blocko, VoidCast, Peter, ToasterRants, cannonanimates, Unlucky Guy): tabel per video dengan kolom lelucon, pola lintas kanal (durasi 2:01–2:55 vs 45–55 dtk, wpm, pembuka, "You see," 10/18, twist, callback 11/15, CTA 5/18, format orang ketiga) |
 | `AUDIT-2026-12-22.md` | Audit semua riset 19–22 Des: nilai per bagian, status verifikasi tiap sumber, koreksi, dan yang di luar jangkauan |
-| `transkrip/` | C1–C32, C34 (48/48 Short Gneef), C35 (45/45 Short Rilo; 2 kompilasi panjang tidak ditranskrip karena berisi ulang Short yang sama), CT1–CT12, CI1, CR1–CR13, T1–T2. Short cerita = transkrip penuh per segmen; tutorial panjang (C21–C28, C32, T1–T2) = catatan parafrase bercap waktu dengan angka persis. C33 = hanya header (video dihapus). CI2 = video yang sama dengan CT5 (pakai transkrip CT5). CI3 tidak ada transkrip (Instagram tidak menyediakan, versi TikTok tidak ditemukan tanpa login) |
+| `transkrip/` | C1–C32, C34 (48/48 Short Gneef), C35 (45/45 Short Rilo; 2 kompilasi panjang tidak ditranskrip karena berisi ulang Short yang sama), C36–C41 (18 Short kanal baru: Blocko 4, VoidCast 5, Peter 3, ToasterRants 2, cannonanimates 2, Unlucky Guy 2), CT1–CT12, CI1, CR1–CR13, T1–T2. Short cerita = transkrip penuh per segmen; tutorial panjang (C21–C28, C32, T1–T2) = catatan parafrase bercap waktu dengan angka persis. C33 = hanya header (video dihapus). CI2 = video yang sama dengan CT5 (pakai transkrip CT5). CI3 tidak ada transkrip (Instagram tidak menyediakan, versi TikTok tidak ditemukan tanpa login) |
 
 Cara ukur sama dengan `riset/cmp/metrics.py` dan PR #3 (gerak 24×24 luma, cut > 28, waktu kata ASR).
 
@@ -44,3 +49,5 @@ Batch 8 ditanam ke `PLAYBOOK.md` §14, `STYLE_GUIDE.md` §15, dan `skills/yt-rob
 Batch 9 ditanam ke `PLAYBOOK.md` §15, `STYLE_GUIDE.md` §16, dan `skills/yt-roblox-story/SKILL.md` (checklist batch 9).
 
 Batch 10 ditanam ke `PLAYBOOK.md` §15 (Format G v2, ditulis ulang) dan koreksi silang di §8.3/§8.4/§8.7/§8.8/§10.1/§10.2/§10.4/§10.5/§12.4/§13.1/§13.2/§13.3/§14.3, `STYLE_GUIDE.md` §17 (baru) + §12.2/§16, `QUALITY_SETTINGS.md` (catatan batch 10), `riset/NASKAH.md` §1/§5/§7/§8, `riset/NARASI_INTONASI.md` §8 (baru), dan `skills/yt-roblox-story/SKILL.md` (checklist batch 10).
+
+Batch 11 (23 Des siang: humor/hook/orisinalitas 100 transkrip, kanal baru C36–C41, studi grafis 6 video) ditanam ke `PLAYBOOK.md` §16 (baru) + koreksi salinan di §15 (beat = fungsi, contoh Bells/Full Moon ditandai), `STYLE_GUIDE.md` §18 (baru) + koreksi §6/§16/§17.1/§17.4, `QUALITY_SETTINGS.md` (catatan batch 11, caption A/B terukur), `riset/NASKAH.md` §1/§8, dan `skills/yt-roblox-story/SKILL.md` (checklist batch 11).
