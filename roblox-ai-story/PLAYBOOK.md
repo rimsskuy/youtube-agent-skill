@@ -617,6 +617,13 @@ Aturan di bawah ini **tetap berlaku untuk format asalnya**; di Format G diganti 
 - **Akhir (§12.4, §13.1 ketukan 10):** akhir hangat atau "kelemahan menyelamatkan semua orang" bukan syarat. 16/48 berakhir buruk untuk narator dan penutup ironi + gelap 23/48, termasuk hit terbesar (Tangled 21,3 jt, Spinning 18,5 jt). Batasnya tetap §8.11.
 - **CTA (§8.8 butir 6, NASKAH §7):** Format G tanpa CTA (Gneef 0/48; W11 juga melarang CTA di format In-this-town). CTA bertema tetap opsi untuk format pendek, seri bersambung, dan Part 1.
 
+### 15.8 Varian G-U "Underdog World" (dari 45 transkrip Rilo, opsional, belum wajib)
+Sumber: `riset/continuous/audit-2026-12-22/analisis-naskah-45-rilo.md` (coding satu pembaca, 4 dari 7 video ≥ 1 jt baru berumur < 7 hari; jadikan wajib hanya bila video "World" bertahan ≥ 14 hari).
+- Rilo "<Benda> World" (5 video, 16–22 Des): median 701 kata, 166 dtk, 262 wpm; 5/5 "In this world" + "You see," di 3,7–8,5 dtk; narator ("aku") masuk di kalimat 2–4 (2–4% durasi) sebagai satu-satunya yang punya kelainan; 3–5 lelucon deadpan; 4/5 berakhir kemenangan di depan orang yang dulu meremehkan.
+- Video Rilo ≥ 1 jt vs sisanya: narator masuk median 3% vs 14% (arah sama dengan sinyal terkuat di Gneef); taruhan nyawa 3/7 vs 19/20; tidak ada hit yang berakhir gelap. Twist Rilo median 70% (Gneef 61%), tipe dominan "aturan ditafsir ulang" (25/45), pengkhianatan jarang (5/45).
+- Pakai G-U bila premisnya kelainan narator dalam dunia fantasi hangat: narator boleh masuk di kalimat 2 (target ≤ 5%), orang dipertaruhkan boleh diganti desa/suku, twist 53–75%, nada gelap tidak wajib, tempo ≥ 245 wpm.
+- Judul "<Benda> World" median 1,99 jt (n = 8) vs "In This Town…" 92 rb (n = 25) vs "The X…" 62 rb (n = 12): korelasi bercampur waktu dan momentum kanal, bukan bukti.
+
 ## Sumber dan keterbatasan
 
 Riset 19–23 Des 2026 (§8–§15): sumber per batch ada di `riset/continuous/` (C1–C35, CT1–CT12, CI1–CI3, CR1–CR13, T1–T2, W1–W17, VL1–VL2, CH1) dan transkripnya di `riset/continuous/transkrip/`. Status verifikasi tiap sumber, koreksi, dan apa yang tidak bisa diverifikasi: `riset/continuous/AUDIT-2026-12-22.md`.

@@ -20,6 +20,8 @@ Folder ini diisi oleh sesi riset yang berjalan terus. Penomoran video: C1, C2, �
 | `audit-2026-12-22/cara-produksi-web.md` | Riset web cara produksi kanal top "In this town/world": pipeline, suara, caption, kamera, editing, musik, naskah, upload; legenda ✓/? per klaim; daftar konflik dan klaim pemasaran (sumber S1–S4 = W10–W13) |
 | `contoh-naskah-4-langkah-arka.md` | Naskah Arka sebelum/sesudah 4 langkah CR4 |
 | `uji-cr/` | Bukti uji: render realisme blockout vs 6 lapis, pendaratan Arka prompted vs directed, skrip bpy |
+| `audit-2026-12-22/analisis-naskah-45-rilo.md` | Analisis 45 naskah Rilo: fase "In This Town" → "<Benda> World", fitur video ≥ 1 jt, varian G-U (PLAYBOOK §15.8) |
+| `audit-2026-12-22/kandidat-kanal-baru.md` | 8 kanal viral baru untuk batch berikutnya (C36+), angka vidIQ belum dicek |
 | `AUDIT-2026-12-22.md` | Audit semua riset 19–22 Des: nilai per bagian, status verifikasi tiap sumber, koreksi, dan yang di luar jangkauan |
 | `transkrip/` | C1–C32, C34 (48/48 Short Gneef), C35 (45/45 Short Rilo; 2 kompilasi panjang tidak ditranskrip karena berisi ulang Short yang sama), CT1–CT12, CI1, CR1–CR13, T1–T2. Short cerita = transkrip penuh per segmen; tutorial panjang (C21–C28, C32, T1–T2) = catatan parafrase bercap waktu dengan angka persis. C33 = hanya header (video dihapus). CI2 = video yang sama dengan CT5 (pakai transkrip CT5). CI3 tidak ada transkrip (Instagram tidak menyediakan, versi TikTok tidak ditemukan tanpa login) |
 
