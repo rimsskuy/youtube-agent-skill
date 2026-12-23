@@ -185,7 +185,7 @@ Sumber: W10 (skill terbuka yang mengukur 20 Short "In this town" 18–36 jt fram
 
 ### 17.1 Potongan dan transisi
 - Shot median **1,4 dtk** (p10 0,65 · p25 0,97 · p75 1,88 · p90 2,4), ±40 cut per menit; dua video referensi lebih cepat (median 0,8–0,88 dtk). Cut di kata narasi (sama dengan §12.1), hard cut.
-- Belokan besar (twist, pembalikan): **flash putih** (naik 2–3 frame, tahan 0,2 dtk). **Tidak pernah fade hitam**, tanpa dissolve. Wipe di dalam dunia (pintu, tubuh lewat lensa) boleh untuk menyembunyikan cut.
+- Belokan besar (twist, pembalikan): **flash putih (opsional; 0/4 video terukur memakainya, lihat §20)** (naik 2–3 frame, tahan 0,2 dtk). **Tidak pernah fade hitam**, tanpa dissolve. Wipe di dalam dunia (pintu, tubuh lewat lensa) boleh untuk menyembunyikan cut.
 - Hook: **frame 0 sudah di tengah whip dengan roll −14…−32°**, kabur, mapan dalam 3–5 frame; caption muncul di frame 0 (terukur di 4/6 video kanal top, jadi target, §18.2); hard cut pertama di 1,5–2,0 dtk (cocok dengan aturan "maksimal satu cut dalam 1,5 dtk pertama").
 - Dilarang di W10: shot diam, ease Bezier, DOF kuat, slow-mo/speed ramp/freeze, dissolve, emoji, overlay UI.
 - Konflik: §16 menulis "shot berganti tiap 1–3 dtk" untuk Format G (diamati dari 3 frame per video, kasar). **Default Format G sekarang: median ±1,4 dtk dengan p25–p75 0,97–1,88 dtk**, satu kalimat per shot (8,6 kata ≈ 1,9 dtk; kalimat panjang dipecah jadi 2 shot). Format E/F tetap §5 (0,9–1,6 dtk).
@@ -370,6 +370,26 @@ Sumber: `riset/continuous/audit-2026-12-22/studi-shader-tekstur-6-video.md` (Gne
 | §10.2 albedo dinding 0,35 | Hanya adegan malam satu lampu; interior siang 0,6–0,7. |
 | §17.3 Cycles 16 sampel bounce 6/3/2 | Wide shot tetap; close-up kain 64 sampel, bounce 8/4/4 (uji waktu dulu). |
 
+## 20. Panjang shot, gerak kamera, animasi caption terukur (23 Des 2026)
+
+Sumber: `riset/continuous/audit-2026-12-22/ukur-shot-caption-4-video.md` + log mentah `shot/` (Gneef Sorry, Blocko Slowpoke, SensBlox Ocean, VoidCast Sorry×10; 360p, 0,5× (0,25× di detik awal Gneef), satu frame tiap 0,13–0,35 dtk video; 30 dtk awal + jendela twist 6–8 dtk; 96 shot). Batas tepi shot ±0,2 dtk; potongan atau pop < 0,23 dtk bisa terlewat.
+
+| | Gneef Sorry | Blocko Slowpoke | SensBlox Ocean | VoidCast Sorry×10 |
+|---|---|---|---|---|
+| Shot di 30 dtk awal | 29 | 24 | 18 | 25 |
+| Median shot (rentang) | 1,00 (0,50–1,75) | 1,18 (0,70–2,05) | 1,68 (0,35–3,40) | 1,10 (0,50–2,00) |
+| Median shot di jendela twist | 0,8 | ±0,6 | ±0,5 | ±0,75 |
+| Shot dengan kamera bergerak | 72% | 67% | 94% | 60% |
+
+Aturan (menggantikan angka lama di §5, §13.1, §17.1, §6 bila berbeda):
+1. **Shot median 1,1 dtk**; sebagian besar 0,8–1,4 dtk; shot tokoh maks 2,0 dtk. Shot 2–3,4 dtk hanya untuk drone/crane pembuka dan satu push pelan menjelang twist.
+2. **Pola twist (3/4 video):** satu push pelan 1,6–2,7 dtk → 2–3 potongan 0,3–0,65 dtk tepat di kata aksi (benturan, wajah, benda) → wide ≥0,9 dtk. Flash putih opsional.
+3. **Semua potongan hard cut** (0 dissolve, 0 fade, 0 flash di 96 shot). Potongan jatuh di kata baru, biasanya kata pertama klausa.
+4. **Kamera:** ≥60% shot bergerak (push-in pelan paling umum; SensBlox drone/crane). Shot diam boleh bila ada gerak besar di dalam frame (puing, kerumunan, efek). 1–2 push-in cepat per 30 dtk.
+5. **Caption:** satu kata, muncul penuh di frame pertamanya, ganti tiap 0,2–0,35 dtk, tanpa animasi terlihat di 4/4; posisi ±68% dari atas. Default kita jadi ganti kata polos; pop 140 ms jadi opsi A/B. Kata bunyi (BOOM, CRASH) kapital dan ditahan ±0,9 dtk.
+6. Campuran shot: MS terbanyak, lalu WS, CU, dan 1–4 insert benda per 30 dtk (±1 insert per kalimat).
+7. Frame 0: kamera sudah bergerak di 4/4; whip miring ±25° hanya Gneef (opsional).
+
 ## 1. Format cerita (hook & struktur)
 
 **Hook utama: "In this world / In this town..."** Satu aturan aneh yang mengubah kehidupan normal.
@@ -455,7 +475,7 @@ Proporsi avatar Roblox klasik (R6):
 
 ## 5. Kamera & editing
 
-- **Ganti shot setiap 1,0–1,4 detik** (horor maksimal 1,5). Video top terukur 0,75–1,47 detik per shot. Angka lama 2,4 detik terbukti terlalu lambat. Variasi: wide → close-up → sudut rendah → over-the-shoulder → wide. Kamera jangan diam.
+- **Ganti shot setiap 1,0–1,4 detik** (diukur ulang 23 Des, §20: median 1,1 dtk, sebagian besar 0,8–1,4, tokoh maks 2,0) (horor maksimal 1,5). Video top terukur 0,75–1,47 detik per shot. Angka lama 2,4 detik terbukti terlalu lambat. Variasi: wide → close-up → sudut rendah → over-the-shoulder → wide. Kamera jangan diam.
 - Karakter selalu bergerak. Isi frame dengan banyak karakter (kerumunan, warga) supaya dunia terasa hidup.
 - Tokoh utama punya **kostum maskot** yang sama di setiap episode.
 - Sudut rendah dan close-up wajah untuk emosi. Kamera tracking untuk aksi.
@@ -476,7 +496,7 @@ Proporsi avatar Roblox klasik (R6):
 
 - **Satu kata per layar, di tengah**, dengan font tebal, outline hitam, dan shadow. (Archivo Black 76 pt lama diganti QUALITY_SETTINGS "Teks Remotion": Montserrat 900; ukuran terukur kanal top dan alternatif A/B di §18.1.)
 - Kata kunci berwarna **kuning** `#FFD700`. Dialog karakter lain memakai warna sendiri (Nenek: pink).
-- Animasi pop: skala 75% → 108% → 100% dalam 140 ms.
+- Animasi pop: skala 75% → 108% → 100% dalam 140 ms. (§20: 0/4 video terukur memperlihatkan pop; default kini ganti kata polos, pop jadi opsi A/B.)
 - ~~Hook ditaruh di bagian atas ("IN THIS WORLD...") selama 3 detik pertama.~~ Opsional, hanya untuk A/B: 0/6 video kanal top yang kita ukur memakai teks hook di atas (§18.6). Hook default = gambar frame 0 + caption kata pertama.
 - Gaya alternatif untuk horor (Bellhollow): 2–3 kata HURUF KAPITAL dengan kata kunci kuning, misalnya "IN **THIS** TOWN".
 - Kartu penutup: layar digelapkan 60%, pertanyaan CTA, dan "PART 2?".
