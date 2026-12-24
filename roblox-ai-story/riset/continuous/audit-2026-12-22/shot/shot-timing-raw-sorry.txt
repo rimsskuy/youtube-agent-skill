@@ -1,0 +1,38 @@
+SORRY EuOvHh3rUIw raw log. Times = video s, computed from screenshot file timestamps (0.25x for 0-1.25, then 0.5x). Resolution 0.13 s (0.25x) / 0.23 s (0.5x).
+0.00 frame0 (paused at seek 0): whip, roll ~-25deg, blurred, caption "in" already. By 0.03 (first played frame) settled.
+S1 0.00-~1.70 WS sign "NEVER SAY SORRY" low-ish angle; continuous push-in + slight crane up (sign grows ~15%, drifts up). words in this world there's only one rule never (each ~0.13-0.3s). Caption: 1 word lowercase white, black outline+drop shadow, ~3.8% frame h cap, centre ~68%. No size change between first and later frames of a word (no pop >=0.13s).
+S2 ~1.70-~2.50 MS old man with crate (eyes shut, angry), slight push-in. words never say sorry. CUT on word "never"(2nd) start.
+S3 ~2.50-~3.95 MS two-shot woman bumps man, crate; slight drift. words you see you say sorry someone. Rainbow "SORRY!" speech graphic pops beside woman at "sorry" (3.55), stays.
+S4 ~3.95- WS lower angle, red beam from woman to man, camera pulled back + tilted up (sign top visible). word someone.
+NOTE: between batches (pause/play key latency) ~0.9 s video unobserved per batch; anchored with player time display. 
+S4 ~3.95-~5.45 WS low angle two-shot, red beam woman->man, slow push-in. words someone(…)with them
+S5 ~5.45-~6.00 MS closer/side angle IMPACT: white sparkle lines, motion blur, shake ~0.4 s. words becomes yours. (cut on word "becomes")
+S6 ~6.00-~7.60 MS frontal low, old man healed, arms up, woman with bandages; slow push-in. words yours it and healed
+S7 ~7.60- interior bedroom night, mom asleep bed, dad holding product box "SafeWorks THE SORRY LOCK" (prop insert in shot), static-ish. words so was
+S7 ~7.60-~8.75 WS bedroom night (warm lamp, cool window), dad w/ box, static/slight drift. words so was my
+S8 ~8.75-~9.75 MS dad holding SafeWord "THE SORRY LOCK" box (box = prop insert in frame), clear push-in (~+25%). words parents me safe word. cut on "parents"
+S9 ~9.75-~10.55 high angle onto baby in crib (back of head), near static. words it's tiny chip. cut on "it's"
+S10 ~10.55-~11.50 MCU boy, hand points to ear, slight push. words right behind your ear. cut on "right"
+S11 ~11.50-~13.25 MS boy at kitchen table, face decal changes (smile -> open red mouth "sorry"), slow push. words your mouth ever starts say sorry sorry
+S12 ~13.25- CU low angle, boy grimace, foreground bowl, camera shake slight. words click your
+S12 ~13.25-~14.50 CU low angle boy grimace (face decal swap at "click"), bowl foreground, slight shake. words click your shut
+S13 ~14.50-~15.50 MS dad at table, smirk decal, slow push. words your parents the remote
+S14 ~15.50-~16.30 MCU dad, window bg, wink decal, push-in. words just case that's
+S15 ~16.30-~17.30 INSERT low angle SafeWord box on top of fridge, slight tilt/push. words what box says anyway
+S16 ~17.30-~18.55 WS graveyard "LOVING MOTHER" tombstone, dad + small kid, near-static. words anyway mom died when little
+S17 ~18.55-~19.70 WS dining room, pendant lamp, clock; static. words so it's me my dad
+S18 ~19.70- WS high angle house exterior, dad builder on roof, ladder. words dad builds
+[hole ~20.1-20.6] S19 ~20.4-~21.95 WS frontal house, worker on roof, dad on ground gets hit (white impact lines + shake at "never"), static camera otherwise. words and dad never never sorry sorry
+S20 ~21.95-~22.70 MCU worker on roof, yellow helmet, push-in. words not once not
+S21 ~22.70-~23.20 MS street, worker walks + grey-haired lady, slight follow. words to anyone
+S22 ~23.20-~24.10 WS bedroom (night picture, moon), boy on bed with box, slow push. words me me me mornings
+S23 ~24.10-~25.40 MS closer boy on bed grimace, push-in. words wake with sprained wrist
+S24 ~25.40-~26.00 MCU side angle boy grimace (window), static. words cracked rib
+S25 ~26.00-~26.60 CU boy sad, sweat/tear drop decal, slight push. words a cold
+S26 ~26.60- ECU/very close crop on bandaged arm+face (crash-push or cut). words I caught
+S26 ~26.60-~27.05 ECU bandaged arm (crash push-in from S25? continuous framing change, looks like crash push) words I caught
+[hole ~27.05-27.35]
+S27 ~27.35-~28.10 OTS boy back-of-head foreground, dad in kitchen, static. words it's growing pains
+S28 ~28.10-~29.10 MS frontal boy on bed, shocked decal, slight push. words until one I up
+S29 ~29.10-~30.05 MS side angle boy, palm gash shown to camera, red open mouth, push-in. words gash across palm palm
+S30 ~30.05- INSERT bloody bandage in trash bin, boy foreground edge, static. words bloody bandage in

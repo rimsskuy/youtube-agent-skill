@@ -1,0 +1,2238 @@
+{
+ "total": 136.098,
+ "words": [
+  {
+   "w": "In",
+   "a": 0.0,
+   "b": 0.208,
+   "sent": "In this town, there's a monster that only moves when someone sleeps."
+  },
+  {
+   "w": "this",
+   "a": 0.208,
+   "b": 0.536,
+   "sent": "In this town, there's a monster that only moves when someone sleeps."
+  },
+  {
+   "w": "town,",
+   "a": 0.536,
+   "b": 0.863,
+   "sent": "In this town, there's a monster that only moves when someone sleeps."
+  },
+  {
+   "w": "there's",
+   "a": 0.863,
+   "b": 1.31,
+   "sent": "In this town, there's a monster that only moves when someone sleeps."
+  },
+  {
+   "w": "a",
+   "a": 1.31,
+   "b": 1.458,
+   "sent": "In this town, there's a monster that only moves when someone sleeps."
+  },
+  {
+   "w": "monster",
+   "a": 1.458,
+   "b": 1.964,
+   "sent": "In this town, there's a monster that only moves when someone sleeps."
+  },
+  {
+   "w": "that",
+   "a": 1.964,
+   "b": 2.292,
+   "sent": "In this town, there's a monster that only moves when someone sleeps."
+  },
+  {
+   "w": "only",
+   "a": 2.292,
+   "b": 2.619,
+   "sent": "In this town, there's a monster that only moves when someone sleeps."
+  },
+  {
+   "w": "moves",
+   "a": 2.619,
+   "b": 3.006,
+   "sent": "In this town, there's a monster that only moves when someone sleeps."
+  },
+  {
+   "w": "when",
+   "a": 3.006,
+   "b": 3.334,
+   "sent": "In this town, there's a monster that only moves when someone sleeps."
+  },
+  {
+   "w": "someone",
+   "a": 3.334,
+   "b": 3.84,
+   "sent": "In this town, there's a monster that only moves when someone sleeps."
+  },
+  {
+   "w": "sleeps.",
+   "a": 3.84,
+   "b": 4.286,
+   "sent": "In this town, there's a monster that only moves when someone sleeps."
+  },
+  {
+   "w": "So",
+   "a": 4.773,
+   "b": 5.007,
+   "sent": "So nobody here has slept in eleven years."
+  },
+  {
+   "w": "nobody",
+   "a": 5.007,
+   "b": 5.507,
+   "sent": "So nobody here has slept in eleven years."
+  },
+  {
+   "w": "here",
+   "a": 5.507,
+   "b": 5.873,
+   "sent": "So nobody here has slept in eleven years."
+  },
+  {
+   "w": "has",
+   "a": 5.873,
+   "b": 6.173,
+   "sent": "So nobody here has slept in eleven years."
+  },
+  {
+   "w": "slept",
+   "a": 6.173,
+   "b": 6.607,
+   "sent": "So nobody here has slept in eleven years."
+  },
+  {
+   "w": "in",
+   "a": 6.607,
+   "b": 6.84,
+   "sent": "So nobody here has slept in eleven years."
+  },
+  {
+   "w": "eleven",
+   "a": 6.84,
+   "b": 7.34,
+   "sent": "So nobody here has slept in eleven years."
+  },
+  {
+   "w": "years.",
+   "a": 7.34,
+   "b": 7.773,
+   "sent": "So nobody here has slept in eleven years."
+  },
+  {
+   "w": "The",
+   "a": 8.274,
+   "b": 8.515,
+   "sent": "The bakery stays open all night."
+  },
+  {
+   "w": "bakery",
+   "a": 8.515,
+   "b": 8.917,
+   "sent": "The bakery stays open all night."
+  },
+  {
+   "w": "stays",
+   "a": 8.917,
+   "b": 9.265,
+   "sent": "The bakery stays open all night."
+  },
+  {
+   "w": "open",
+   "a": 9.265,
+   "b": 9.559,
+   "sent": "The bakery stays open all night."
+  },
+  {
+   "w": "all",
+   "a": 9.559,
+   "b": 9.8,
+   "sent": "The bakery stays open all night."
+  },
+  {
+   "w": "night.",
+   "a": 9.8,
+   "b": 10.149,
+   "sent": "The bakery stays open all night."
+  },
+  {
+   "w": "School",
+   "a": 10.556,
+   "b": 10.867,
+   "sent": "School starts at three in the morning."
+  },
+  {
+   "w": "starts",
+   "a": 10.867,
+   "b": 11.178,
+   "sent": "School starts at three in the morning."
+  },
+  {
+   "w": "at",
+   "a": 11.178,
+   "b": 11.323,
+   "sent": "School starts at three in the morning."
+  },
+  {
+   "w": "three",
+   "a": 11.323,
+   "b": 11.592,
+   "sent": "School starts at three in the morning."
+  },
+  {
+   "w": "in",
+   "a": 11.592,
+   "b": 11.737,
+   "sent": "School starts at three in the morning."
+  },
+  {
+   "w": "the",
+   "a": 11.737,
+   "b": 11.923,
+   "sent": "School starts at three in the morning."
+  },
+  {
+   "w": "morning.",
+   "a": 11.923,
+   "b": 12.275,
+   "sent": "School starts at three in the morning."
+  },
+  {
+   "w": "Even",
+   "a": 12.739,
+   "b": 13.031,
+   "sent": "Even the mayor's dog drinks coffee."
+  },
+  {
+   "w": "the",
+   "a": 13.031,
+   "b": 13.27,
+   "sent": "Even the mayor's dog drinks coffee."
+  },
+  {
+   "w": "mayor's",
+   "a": 13.27,
+   "b": 13.669,
+   "sent": "Even the mayor's dog drinks coffee."
+  },
+  {
+   "w": "dog",
+   "a": 13.669,
+   "b": 13.909,
+   "sent": "Even the mayor's dog drinks coffee."
+  },
+  {
+   "w": "drinks",
+   "a": 13.909,
+   "b": 14.308,
+   "sent": "Even the mayor's dog drinks coffee."
+  },
+  {
+   "w": "coffee.",
+   "a": 14.308,
+   "b": 14.707,
+   "sent": "Even the mayor's dog drinks coffee."
+  },
+  {
+   "w": "My",
+   "a": 15.306,
+   "b": 15.536,
+   "sent": "My name is Bimo. I'm twelve years old. And I'm the only kid in town who still yawns."
+  },
+  {
+   "w": "name",
+   "a": 15.536,
+   "b": 15.898,
+   "sent": "My name is Bimo. I'm twelve years old. And I'm the only kid in town who still yawns."
+  },
+  {
+   "w": "is",
+   "a": 15.898,
+   "b": 16.128,
+   "sent": "My name is Bimo. I'm twelve years old. And I'm the only kid in town who still yawns."
+  },
+  {
+   "w": "Bimo.",
+   "a": 16.128,
+   "b": 16.49,
+   "sent": "My name is Bimo. I'm twelve years old. And I'm the only kid in town who still yawns."
+  },
+  {
+   "w": "I'm",
+   "a": 16.49,
+   "b": 16.72,
+   "sent": "My name is Bimo. I'm twelve years old. And I'm the only kid in town who still yawns."
+  },
+  {
+   "w": "twelve",
+   "a": 16.72,
+   "b": 17.214,
+   "sent": "My name is Bimo. I'm twelve years old. And I'm the only kid in town who still yawns."
+  },
+  {
+   "w": "years",
+   "a": 17.214,
+   "b": 17.642,
+   "sent": "My name is Bimo. I'm twelve years old. And I'm the only kid in town who still yawns."
+  },
+  {
+   "w": "old.",
+   "a": 17.642,
+   "b": 17.938,
+   "sent": "My name is Bimo. I'm twelve years old. And I'm the only kid in town who still yawns."
+  },
+  {
+   "w": "And",
+   "a": 17.938,
+   "b": 18.234,
+   "sent": "My name is Bimo. I'm twelve years old. And I'm the only kid in town who still yawns."
+  },
+  {
+   "w": "I'm",
+   "a": 18.234,
+   "b": 18.464,
+   "sent": "My name is Bimo. I'm twelve years old. And I'm the only kid in town who still yawns."
+  },
+  {
+   "w": "the",
+   "a": 18.464,
+   "b": 18.76,
+   "sent": "My name is Bimo. I'm twelve years old. And I'm the only kid in town who still yawns."
+  },
+  {
+   "w": "only",
+   "a": 18.76,
+   "b": 19.122,
+   "sent": "My name is Bimo. I'm twelve years old. And I'm the only kid in town who still yawns."
+  },
+  {
+   "w": "kid",
+   "a": 19.122,
+   "b": 19.418,
+   "sent": "My name is Bimo. I'm twelve years old. And I'm the only kid in town who still yawns."
+  },
+  {
+   "w": "in",
+   "a": 19.418,
+   "b": 19.648,
+   "sent": "My name is Bimo. I'm twelve years old. And I'm the only kid in town who still yawns."
+  },
+  {
+   "w": "town",
+   "a": 19.648,
+   "b": 20.01,
+   "sent": "My name is Bimo. I'm twelve years old. And I'm the only kid in town who still yawns."
+  },
+  {
+   "w": "who",
+   "a": 20.01,
+   "b": 20.306,
+   "sent": "My name is Bimo. I'm twelve years old. And I'm the only kid in town who still yawns."
+  },
+  {
+   "w": "still",
+   "a": 20.306,
+   "b": 20.734,
+   "sent": "My name is Bimo. I'm twelve years old. And I'm the only kid in town who still yawns."
+  },
+  {
+   "w": "yawns.",
+   "a": 20.734,
+   "b": 21.162,
+   "sent": "My name is Bimo. I'm twelve years old. And I'm the only kid in town who still yawns."
+  },
+  {
+   "w": "Grandma",
+   "a": 21.688,
+   "b": 22.118,
+   "sent": "Grandma says the monster lives in the old clock tower."
+  },
+  {
+   "w": "says",
+   "a": 22.118,
+   "b": 22.396,
+   "sent": "Grandma says the monster lives in the old clock tower."
+  },
+  {
+   "w": "the",
+   "a": 22.396,
+   "b": 22.623,
+   "sent": "Grandma says the monster lives in the old clock tower."
+  },
+  {
+   "w": "monster",
+   "a": 22.623,
+   "b": 23.053,
+   "sent": "Grandma says the monster lives in the old clock tower."
+  },
+  {
+   "w": "lives",
+   "a": 23.053,
+   "b": 23.382,
+   "sent": "Grandma says the monster lives in the old clock tower."
+  },
+  {
+   "w": "in",
+   "a": 23.382,
+   "b": 23.559,
+   "sent": "Grandma says the monster lives in the old clock tower."
+  },
+  {
+   "w": "the",
+   "a": 23.559,
+   "b": 23.786,
+   "sent": "Grandma says the monster lives in the old clock tower."
+  },
+  {
+   "w": "old",
+   "a": 23.786,
+   "b": 24.014,
+   "sent": "Grandma says the monster lives in the old clock tower."
+  },
+  {
+   "w": "clock",
+   "a": 24.014,
+   "b": 24.343,
+   "sent": "Grandma says the monster lives in the old clock tower."
+  },
+  {
+   "w": "tower.",
+   "a": 24.343,
+   "b": 24.671,
+   "sent": "Grandma says the monster lives in the old clock tower."
+  },
+  {
+   "w": "One",
+   "a": 25.116,
+   "b": 25.408,
+   "sent": "One hundred forty-four steps up."
+  },
+  {
+   "w": "hundred",
+   "a": 25.408,
+   "b": 25.959,
+   "sent": "One hundred forty-four steps up."
+  },
+  {
+   "w": "forty-four",
+   "a": 25.959,
+   "b": 26.64,
+   "sent": "One hundred forty-four steps up."
+  },
+  {
+   "w": "steps",
+   "a": 26.64,
+   "b": 27.062,
+   "sent": "One hundred forty-four steps up."
+  },
+  {
+   "w": "up.",
+   "a": 27.062,
+   "b": 27.289,
+   "sent": "One hundred forty-four steps up."
+  },
+  {
+   "w": "Nobody",
+   "a": 27.703,
+   "b": 28.117,
+   "sent": "Nobody climbs it."
+  },
+  {
+   "w": "climbs",
+   "a": 28.117,
+   "b": 28.532,
+   "sent": "Nobody climbs it."
+  },
+  {
+   "w": "it.",
+   "a": 28.532,
+   "b": 28.725,
+   "sent": "Nobody climbs it."
+  },
+  {
+   "w": "The",
+   "a": 29.243,
+   "b": 29.584,
+   "sent": "The clock stopped at two seventeen, and nobody knows why. Every night the siren goes weeoo, weeoo."
+  },
+  {
+   "w": "clock",
+   "a": 29.584,
+   "b": 30.077,
+   "sent": "The clock stopped at two seventeen, and nobody knows why. Every night the siren goes weeoo, weeoo."
+  },
+  {
+   "w": "stopped",
+   "a": 30.077,
+   "b": 30.721,
+   "sent": "The clock stopped at two seventeen, and nobody knows why. Every night the siren goes weeoo, weeoo."
+  },
+  {
+   "w": "at",
+   "a": 30.721,
+   "b": 30.987,
+   "sent": "The clock stopped at two seventeen, and nobody knows why. Every night the siren goes weeoo, weeoo."
+  },
+  {
+   "w": "two",
+   "a": 30.987,
+   "b": 31.328,
+   "sent": "The clock stopped at two seventeen, and nobody knows why. Every night the siren goes weeoo, weeoo."
+  },
+  {
+   "w": "seventeen,",
+   "a": 31.328,
+   "b": 32.124,
+   "sent": "The clock stopped at two seventeen, and nobody knows why. Every night the siren goes weeoo, weeoo."
+  },
+  {
+   "w": "and",
+   "a": 32.124,
+   "b": 32.465,
+   "sent": "The clock stopped at two seventeen, and nobody knows why. Every night the siren goes weeoo, weeoo."
+  },
+  {
+   "w": "nobody",
+   "a": 32.465,
+   "b": 33.033,
+   "sent": "The clock stopped at two seventeen, and nobody knows why. Every night the siren goes weeoo, weeoo."
+  },
+  {
+   "w": "knows",
+   "a": 33.033,
+   "b": 33.526,
+   "sent": "The clock stopped at two seventeen, and nobody knows why. Every night the siren goes weeoo, weeoo."
+  },
+  {
+   "w": "why.",
+   "a": 33.526,
+   "b": 33.867,
+   "sent": "The clock stopped at two seventeen, and nobody knows why. Every night the siren goes weeoo, weeoo."
+  },
+  {
+   "w": "Every",
+   "a": 33.867,
+   "b": 34.36,
+   "sent": "The clock stopped at two seventeen, and nobody knows why. Every night the siren goes weeoo, weeoo."
+  },
+  {
+   "w": "night",
+   "a": 34.36,
+   "b": 34.853,
+   "sent": "The clock stopped at two seventeen, and nobody knows why. Every night the siren goes weeoo, weeoo."
+  },
+  {
+   "w": "the",
+   "a": 34.853,
+   "b": 35.194,
+   "sent": "The clock stopped at two seventeen, and nobody knows why. Every night the siren goes weeoo, weeoo."
+  },
+  {
+   "w": "siren",
+   "a": 35.194,
+   "b": 35.687,
+   "sent": "The clock stopped at two seventeen, and nobody knows why. Every night the siren goes weeoo, weeoo."
+  },
+  {
+   "w": "goes",
+   "a": 35.687,
+   "b": 36.104,
+   "sent": "The clock stopped at two seventeen, and nobody knows why. Every night the siren goes weeoo, weeoo."
+  },
+  {
+   "w": "weeoo,",
+   "a": 36.104,
+   "b": 36.597,
+   "sent": "The clock stopped at two seventeen, and nobody knows why. Every night the siren goes weeoo, weeoo."
+  },
+  {
+   "w": "weeoo.",
+   "a": 36.597,
+   "b": 37.089,
+   "sent": "The clock stopped at two seventeen, and nobody knows why. Every night the siren goes weeoo, weeoo."
+  },
+  {
+   "w": "That",
+   "a": 37.513,
+   "b": 37.861,
+   "sent": "That means stay awake."
+  },
+  {
+   "w": "means",
+   "a": 37.861,
+   "b": 38.273,
+   "sent": "That means stay awake."
+  },
+  {
+   "w": "stay",
+   "a": 38.273,
+   "b": 38.621,
+   "sent": "That means stay awake."
+  },
+  {
+   "w": "awake.",
+   "a": 38.621,
+   "b": 39.033,
+   "sent": "That means stay awake."
+  },
+  {
+   "w": "My",
+   "a": 39.565,
+   "b": 39.731,
+   "sent": "My best friend Max sells energy drinks at school."
+  },
+  {
+   "w": "best",
+   "a": 39.731,
+   "b": 39.992,
+   "sent": "My best friend Max sells energy drinks at school."
+  },
+  {
+   "w": "friend",
+   "a": 39.992,
+   "b": 40.347,
+   "sent": "My best friend Max sells energy drinks at school."
+  },
+  {
+   "w": "Max",
+   "a": 40.347,
+   "b": 40.56,
+   "sent": "My best friend Max sells energy drinks at school."
+  },
+  {
+   "w": "sells",
+   "a": 40.56,
+   "b": 40.868,
+   "sent": "My best friend Max sells energy drinks at school."
+  },
+  {
+   "w": "energy",
+   "a": 40.868,
+   "b": 41.223,
+   "sent": "My best friend Max sells energy drinks at school."
+  },
+  {
+   "w": "drinks",
+   "a": 41.223,
+   "b": 41.578,
+   "sent": "My best friend Max sells energy drinks at school."
+  },
+  {
+   "w": "at",
+   "a": 41.578,
+   "b": 41.744,
+   "sent": "My best friend Max sells energy drinks at school."
+  },
+  {
+   "w": "school.",
+   "a": 41.744,
+   "b": 42.099,
+   "sent": "My best friend Max sells energy drinks at school."
+  },
+  {
+   "w": "Fifty",
+   "a": 42.434,
+   "b": 42.754,
+   "sent": "Fifty cents a can."
+  },
+  {
+   "w": "cents",
+   "a": 42.754,
+   "b": 43.073,
+   "sent": "Fifty cents a can."
+  },
+  {
+   "w": "a",
+   "a": 43.073,
+   "b": 43.196,
+   "sent": "Fifty cents a can."
+  },
+  {
+   "w": "can.",
+   "a": 43.196,
+   "b": 43.417,
+   "sent": "Fifty cents a can."
+  },
+  {
+   "w": "He",
+   "a": 43.892,
+   "b": 44.125,
+   "sent": "He has sold eleven thousand cans."
+  },
+  {
+   "w": "has",
+   "a": 44.125,
+   "b": 44.425,
+   "sent": "He has sold eleven thousand cans."
+  },
+  {
+   "w": "sold",
+   "a": 44.425,
+   "b": 44.791,
+   "sent": "He has sold eleven thousand cans."
+  },
+  {
+   "w": "eleven",
+   "a": 44.791,
+   "b": 45.291,
+   "sent": "He has sold eleven thousand cans."
+  },
+  {
+   "w": "thousand",
+   "a": 45.291,
+   "b": 45.925,
+   "sent": "He has sold eleven thousand cans."
+  },
+  {
+   "w": "cans.",
+   "a": 45.925,
+   "b": 46.291,
+   "sent": "He has sold eleven thousand cans."
+  },
+  {
+   "w": "My",
+   "a": 46.792,
+   "b": 46.989,
+   "sent": "My neighbor Mrs. Kim hasn't blinked since Tuesday."
+  },
+  {
+   "w": "neighbor",
+   "a": 46.989,
+   "b": 47.523,
+   "sent": "My neighbor Mrs. Kim hasn't blinked since Tuesday."
+  },
+  {
+   "w": "Mrs.",
+   "a": 47.523,
+   "b": 47.777,
+   "sent": "My neighbor Mrs. Kim hasn't blinked since Tuesday."
+  },
+  {
+   "w": "Kim",
+   "a": 47.777,
+   "b": 48.03,
+   "sent": "My neighbor Mrs. Kim hasn't blinked since Tuesday."
+  },
+  {
+   "w": "hasn't",
+   "a": 48.03,
+   "b": 48.396,
+   "sent": "My neighbor Mrs. Kim hasn't blinked since Tuesday."
+  },
+  {
+   "w": "blinked",
+   "a": 48.396,
+   "b": 48.874,
+   "sent": "My neighbor Mrs. Kim hasn't blinked since Tuesday."
+  },
+  {
+   "w": "since",
+   "a": 48.874,
+   "b": 49.24,
+   "sent": "My neighbor Mrs. Kim hasn't blinked since Tuesday."
+  },
+  {
+   "w": "Tuesday.",
+   "a": 49.24,
+   "b": 49.718,
+   "sent": "My neighbor Mrs. Kim hasn't blinked since Tuesday."
+  },
+  {
+   "w": "Nobody",
+   "a": 50.297,
+   "b": 50.743,
+   "sent": "Nobody has ever seen the monster move."
+  },
+  {
+   "w": "has",
+   "a": 50.743,
+   "b": 51.01,
+   "sent": "Nobody has ever seen the monster move."
+  },
+  {
+   "w": "ever",
+   "a": 51.01,
+   "b": 51.336,
+   "sent": "Nobody has ever seen the monster move."
+  },
+  {
+   "w": "seen",
+   "a": 51.336,
+   "b": 51.663,
+   "sent": "Nobody has ever seen the monster move."
+  },
+  {
+   "w": "the",
+   "a": 51.663,
+   "b": 51.93,
+   "sent": "Nobody has ever seen the monster move."
+  },
+  {
+   "w": "monster",
+   "a": 51.93,
+   "b": 52.435,
+   "sent": "Nobody has ever seen the monster move."
+  },
+  {
+   "w": "move.",
+   "a": 52.435,
+   "b": 52.762,
+   "sent": "Nobody has ever seen the monster move."
+  },
+  {
+   "w": "We",
+   "a": 53.14,
+   "b": 53.305,
+   "sent": "We only see the footprints."
+  },
+  {
+   "w": "only",
+   "a": 53.305,
+   "b": 53.565,
+   "sent": "We only see the footprints."
+  },
+  {
+   "w": "see",
+   "a": 53.565,
+   "b": 53.778,
+   "sent": "We only see the footprints."
+  },
+  {
+   "w": "the",
+   "a": 53.778,
+   "b": 53.99,
+   "sent": "We only see the footprints."
+  },
+  {
+   "w": "footprints.",
+   "a": 53.99,
+   "b": 54.533,
+   "sent": "We only see the footprints."
+  },
+  {
+   "w": "Every",
+   "a": 55.07,
+   "b": 55.419,
+   "sent": "Every morning, new footprints in the snow."
+  },
+  {
+   "w": "morning,",
+   "a": 55.419,
+   "b": 55.874,
+   "sent": "Every morning, new footprints in the snow."
+  },
+  {
+   "w": "new",
+   "a": 55.874,
+   "b": 56.115,
+   "sent": "Every morning, new footprints in the snow."
+  },
+  {
+   "w": "footprints",
+   "a": 56.115,
+   "b": 56.732,
+   "sent": "Every morning, new footprints in the snow."
+  },
+  {
+   "w": "in",
+   "a": 56.732,
+   "b": 56.919,
+   "sent": "Every morning, new footprints in the snow."
+  },
+  {
+   "w": "the",
+   "a": 56.919,
+   "b": 57.161,
+   "sent": "Every morning, new footprints in the snow."
+  },
+  {
+   "w": "snow.",
+   "a": 57.161,
+   "b": 57.455,
+   "sent": "Every morning, new footprints in the snow."
+  },
+  {
+   "w": "And",
+   "a": 57.93,
+   "b": 58.326,
+   "sent": "And every year, they get a little bigger."
+  },
+  {
+   "w": "every",
+   "a": 58.326,
+   "b": 58.897,
+   "sent": "And every year, they get a little bigger."
+  },
+  {
+   "w": "year,",
+   "a": 58.897,
+   "b": 59.38,
+   "sent": "And every year, they get a little bigger."
+  },
+  {
+   "w": "they",
+   "a": 59.38,
+   "b": 59.864,
+   "sent": "And every year, they get a little bigger."
+  },
+  {
+   "w": "get",
+   "a": 59.864,
+   "b": 60.259,
+   "sent": "And every year, they get a little bigger."
+  },
+  {
+   "w": "a",
+   "a": 60.259,
+   "b": 60.479,
+   "sent": "And every year, they get a little bigger."
+  },
+  {
+   "w": "little",
+   "a": 60.479,
+   "b": 61.138,
+   "sent": "And every year, they get a little bigger."
+  },
+  {
+   "w": "bigger.",
+   "a": 61.138,
+   "b": 61.797,
+   "sent": "And every year, they get a little bigger."
+  },
+  {
+   "w": "Then",
+   "a": 62.154,
+   "b": 62.511,
+   "sent": "Then one night, the power plant explodes."
+  },
+  {
+   "w": "one",
+   "a": 62.511,
+   "b": 62.804,
+   "sent": "Then one night, the power plant explodes."
+  },
+  {
+   "w": "night,",
+   "a": 62.804,
+   "b": 63.226,
+   "sent": "Then one night, the power plant explodes."
+  },
+  {
+   "w": "the",
+   "a": 63.226,
+   "b": 63.519,
+   "sent": "Then one night, the power plant explodes."
+  },
+  {
+   "w": "power",
+   "a": 63.519,
+   "b": 63.941,
+   "sent": "Then one night, the power plant explodes."
+  },
+  {
+   "w": "plant",
+   "a": 63.941,
+   "b": 64.363,
+   "sent": "Then one night, the power plant explodes."
+  },
+  {
+   "w": "explodes.",
+   "a": 64.363,
+   "b": 64.981,
+   "sent": "Then one night, the power plant explodes."
+  },
+  {
+   "w": "No",
+   "a": 65.205,
+   "b": 65.442,
+   "sent": "No lights."
+  },
+  {
+   "w": "lights.",
+   "a": 65.442,
+   "b": 65.949,
+   "sent": "No lights."
+  },
+  {
+   "w": "No",
+   "a": 66.201,
+   "b": 66.456,
+   "sent": "No music."
+  },
+  {
+   "w": "music.",
+   "a": 66.456,
+   "b": 66.93,
+   "sent": "No music."
+  },
+  {
+   "w": "No",
+   "a": 67.451,
+   "b": 67.768,
+   "sent": "No TV."
+  },
+  {
+   "w": "TV.",
+   "a": 67.768,
+   "b": 68.086,
+   "sent": "No TV."
+  },
+  {
+   "w": "Just",
+   "a": 68.476,
+   "b": 68.876,
+   "sent": "Just dark, quiet, and warm. People start falling asleep in the streets."
+  },
+  {
+   "w": "dark,",
+   "a": 68.876,
+   "b": 69.276,
+   "sent": "Just dark, quiet, and warm. People start falling asleep in the streets."
+  },
+  {
+   "w": "quiet,",
+   "a": 69.276,
+   "b": 69.748,
+   "sent": "Just dark, quiet, and warm. People start falling asleep in the streets."
+  },
+  {
+   "w": "and",
+   "a": 69.748,
+   "b": 70.075,
+   "sent": "Just dark, quiet, and warm. People start falling asleep in the streets."
+  },
+  {
+   "w": "warm.",
+   "a": 70.075,
+   "b": 70.475,
+   "sent": "Just dark, quiet, and warm. People start falling asleep in the streets."
+  },
+  {
+   "w": "People",
+   "a": 70.475,
+   "b": 71.02,
+   "sent": "Just dark, quiet, and warm. People start falling asleep in the streets."
+  },
+  {
+   "w": "start",
+   "a": 71.02,
+   "b": 71.493,
+   "sent": "Just dark, quiet, and warm. People start falling asleep in the streets."
+  },
+  {
+   "w": "falling",
+   "a": 71.493,
+   "b": 72.111,
+   "sent": "Just dark, quiet, and warm. People start falling asleep in the streets."
+  },
+  {
+   "w": "asleep",
+   "a": 72.111,
+   "b": 72.656,
+   "sent": "Just dark, quiet, and warm. People start falling asleep in the streets."
+  },
+  {
+   "w": "in",
+   "a": 72.656,
+   "b": 72.91,
+   "sent": "Just dark, quiet, and warm. People start falling asleep in the streets."
+  },
+  {
+   "w": "the",
+   "a": 72.91,
+   "b": 73.237,
+   "sent": "Just dark, quiet, and warm. People start falling asleep in the streets."
+  },
+  {
+   "w": "streets.",
+   "a": 73.237,
+   "b": 73.855,
+   "sent": "Just dark, quiet, and warm. People start falling asleep in the streets."
+  },
+  {
+   "w": "One",
+   "a": 74.468,
+   "b": 74.808,
+   "sent": "One by one. Weeoo, weeoo."
+  },
+  {
+   "w": "by",
+   "a": 74.808,
+   "b": 75.072,
+   "sent": "One by one. Weeoo, weeoo."
+  },
+  {
+   "w": "one.",
+   "a": 75.072,
+   "b": 75.412,
+   "sent": "One by one. Weeoo, weeoo."
+  },
+  {
+   "w": "Weeoo,",
+   "a": 75.412,
+   "b": 75.903,
+   "sent": "One by one. Weeoo, weeoo."
+  },
+  {
+   "w": "weeoo.",
+   "a": 75.903,
+   "b": 76.394,
+   "sent": "One by one. Weeoo, weeoo."
+  },
+  {
+   "w": "The",
+   "a": 76.845,
+   "b": 77.049,
+   "sent": "The footprints come closer."
+  },
+  {
+   "w": "footprints",
+   "a": 77.049,
+   "b": 77.571,
+   "sent": "The footprints come closer."
+  },
+  {
+   "w": "come",
+   "a": 77.571,
+   "b": 77.82,
+   "sent": "The footprints come closer."
+  },
+  {
+   "w": "closer.",
+   "a": 77.82,
+   "b": 78.16,
+   "sent": "The footprints come closer."
+  },
+  {
+   "w": "Max",
+   "a": 78.692,
+   "b": 78.921,
+   "sent": "Max falls asleep on his energy drinks."
+  },
+  {
+   "w": "falls",
+   "a": 78.921,
+   "b": 79.253,
+   "sent": "Max falls asleep on his energy drinks."
+  },
+  {
+   "w": "asleep",
+   "a": 79.253,
+   "b": 79.635,
+   "sent": "Max falls asleep on his energy drinks."
+  },
+  {
+   "w": "on",
+   "a": 79.635,
+   "b": 79.814,
+   "sent": "Max falls asleep on his energy drinks."
+  },
+  {
+   "w": "his",
+   "a": 79.814,
+   "b": 80.043,
+   "sent": "Max falls asleep on his energy drinks."
+  },
+  {
+   "w": "energy",
+   "a": 80.043,
+   "b": 80.426,
+   "sent": "Max falls asleep on his energy drinks."
+  },
+  {
+   "w": "drinks.",
+   "a": 80.426,
+   "b": 80.808,
+   "sent": "Max falls asleep on his energy drinks."
+  },
+  {
+   "w": "Mrs.",
+   "a": 81.239,
+   "b": 81.543,
+   "sent": "Mrs. Kim finally blinks, and her eyes stay closed."
+  },
+  {
+   "w": "Kim",
+   "a": 81.543,
+   "b": 81.848,
+   "sent": "Mrs. Kim finally blinks, and her eyes stay closed."
+  },
+  {
+   "w": "finally",
+   "a": 81.848,
+   "b": 82.424,
+   "sent": "Mrs. Kim finally blinks, and her eyes stay closed."
+  },
+  {
+   "w": "blinks,",
+   "a": 82.424,
+   "b": 82.932,
+   "sent": "Mrs. Kim finally blinks, and her eyes stay closed."
+  },
+  {
+   "w": "and",
+   "a": 82.932,
+   "b": 83.236,
+   "sent": "Mrs. Kim finally blinks, and her eyes stay closed."
+  },
+  {
+   "w": "her",
+   "a": 83.236,
+   "b": 83.541,
+   "sent": "Mrs. Kim finally blinks, and her eyes stay closed."
+  },
+  {
+   "w": "eyes",
+   "a": 83.541,
+   "b": 83.914,
+   "sent": "Mrs. Kim finally blinks, and her eyes stay closed."
+  },
+  {
+   "w": "stay",
+   "a": 83.914,
+   "b": 84.286,
+   "sent": "Mrs. Kim finally blinks, and her eyes stay closed."
+  },
+  {
+   "w": "closed.",
+   "a": 84.286,
+   "b": 84.794,
+   "sent": "Mrs. Kim finally blinks, and her eyes stay closed."
+  },
+  {
+   "w": "Now",
+   "a": 85.343,
+   "b": 85.636,
+   "sent": "Now I'm the last one awake."
+  },
+  {
+   "w": "I'm",
+   "a": 85.636,
+   "b": 85.865,
+   "sent": "Now I'm the last one awake."
+  },
+  {
+   "w": "the",
+   "a": 85.865,
+   "b": 86.158,
+   "sent": "Now I'm the last one awake."
+  },
+  {
+   "w": "last",
+   "a": 86.158,
+   "b": 86.517,
+   "sent": "Now I'm the last one awake."
+  },
+  {
+   "w": "one",
+   "a": 86.517,
+   "b": 86.811,
+   "sent": "Now I'm the last one awake."
+  },
+  {
+   "w": "awake.",
+   "a": 86.811,
+   "b": 87.235,
+   "sent": "Now I'm the last one awake."
+  },
+  {
+   "w": "My",
+   "a": 87.73,
+   "b": 87.987,
+   "sent": "My eyes burn."
+  },
+  {
+   "w": "eyes",
+   "a": 87.987,
+   "b": 88.39,
+   "sent": "My eyes burn."
+  },
+  {
+   "w": "burn.",
+   "a": 88.39,
+   "b": 88.794,
+   "sent": "My eyes burn."
+  },
+  {
+   "w": "I",
+   "a": 89.017,
+   "b": 89.162,
+   "sent": "I bite my tongue."
+  },
+  {
+   "w": "bite",
+   "a": 89.162,
+   "b": 89.483,
+   "sent": "I bite my tongue."
+  },
+  {
+   "w": "my",
+   "a": 89.483,
+   "b": 89.687,
+   "sent": "I bite my tongue."
+  },
+  {
+   "w": "tongue.",
+   "a": 89.687,
+   "b": 90.124,
+   "sent": "I bite my tongue."
+  },
+  {
+   "w": "I",
+   "a": 90.6,
+   "b": 90.714,
+   "sent": "I run to the clock tower."
+  },
+  {
+   "w": "run",
+   "a": 90.714,
+   "b": 90.919,
+   "sent": "I run to the clock tower."
+  },
+  {
+   "w": "to",
+   "a": 90.919,
+   "b": 91.079,
+   "sent": "I run to the clock tower."
+  },
+  {
+   "w": "the",
+   "a": 91.079,
+   "b": 91.285,
+   "sent": "I run to the clock tower."
+  },
+  {
+   "w": "clock",
+   "a": 91.285,
+   "b": 91.581,
+   "sent": "I run to the clock tower."
+  },
+  {
+   "w": "tower.",
+   "a": 91.581,
+   "b": 91.878,
+   "sent": "I run to the clock tower."
+  },
+  {
+   "w": "I",
+   "a": 92.237,
+   "b": 92.37,
+   "sent": "I count every step to stay awake."
+  },
+  {
+   "w": "count",
+   "a": 92.37,
+   "b": 92.716,
+   "sent": "I count every step to stay awake."
+  },
+  {
+   "w": "every",
+   "a": 92.716,
+   "b": 93.061,
+   "sent": "I count every step to stay awake."
+  },
+  {
+   "w": "step",
+   "a": 93.061,
+   "b": 93.354,
+   "sent": "I count every step to stay awake."
+  },
+  {
+   "w": "to",
+   "a": 93.354,
+   "b": 93.54,
+   "sent": "I count every step to stay awake."
+  },
+  {
+   "w": "stay",
+   "a": 93.54,
+   "b": 93.832,
+   "sent": "I count every step to stay awake."
+  },
+  {
+   "w": "awake.",
+   "a": 93.832,
+   "b": 94.178,
+   "sent": "I count every step to stay awake."
+  },
+  {
+   "w": "Forty.",
+   "a": 94.567,
+   "b": 95.076,
+   "sent": "Forty."
+  },
+  {
+   "w": "Ninety.",
+   "a": 95.429,
+   "b": 95.948,
+   "sent": "Ninety."
+  },
+  {
+   "w": "One",
+   "a": 96.323,
+   "b": 96.555,
+   "sent": "One hundred forty-four."
+  },
+  {
+   "w": "hundred",
+   "a": 96.555,
+   "b": 96.994,
+   "sent": "One hundred forty-four."
+  },
+  {
+   "w": "forty-four.",
+   "a": 96.994,
+   "b": 97.535,
+   "sent": "One hundred forty-four."
+  },
+  {
+   "w": "At",
+   "a": 98.043,
+   "b": 98.226,
+   "sent": "At the top, there's a bed."
+  },
+  {
+   "w": "the",
+   "a": 98.226,
+   "b": 98.461,
+   "sent": "At the top, there's a bed."
+  },
+  {
+   "w": "top,",
+   "a": 98.461,
+   "b": 98.696,
+   "sent": "At the top, there's a bed."
+  },
+  {
+   "w": "there's",
+   "a": 98.696,
+   "b": 99.088,
+   "sent": "At the top, there's a bed."
+  },
+  {
+   "w": "a",
+   "a": 99.088,
+   "b": 99.218,
+   "sent": "At the top, there's a bed."
+  },
+  {
+   "w": "bed.",
+   "a": 99.218,
+   "b": 99.453,
+   "sent": "At the top, there's a bed."
+  },
+  {
+   "w": "A",
+   "a": 99.943,
+   "b": 100.12,
+   "sent": "A tiny bed."
+  },
+  {
+   "w": "tiny",
+   "a": 100.12,
+   "b": 100.508,
+   "sent": "A tiny bed."
+  },
+  {
+   "w": "bed.",
+   "a": 100.508,
+   "b": 100.826,
+   "sent": "A tiny bed."
+  },
+  {
+   "w": "Exactly",
+   "a": 101.213,
+   "b": 101.834,
+   "sent": "Exactly my size."
+  },
+  {
+   "w": "my",
+   "a": 101.834,
+   "b": 102.09,
+   "sent": "Exactly my size."
+  },
+  {
+   "w": "size.",
+   "a": 102.09,
+   "b": 102.491,
+   "sent": "Exactly my size."
+  },
+  {
+   "w": "With",
+   "a": 102.878,
+   "b": 103.128,
+   "sent": "With my old blue blanket on it."
+  },
+  {
+   "w": "my",
+   "a": 103.128,
+   "b": 103.287,
+   "sent": "With my old blue blanket on it."
+  },
+  {
+   "w": "old",
+   "a": 103.287,
+   "b": 103.492,
+   "sent": "With my old blue blanket on it."
+  },
+  {
+   "w": "blue",
+   "a": 103.492,
+   "b": 103.742,
+   "sent": "With my old blue blanket on it."
+  },
+  {
+   "w": "blanket",
+   "a": 103.742,
+   "b": 104.128,
+   "sent": "With my old blue blanket on it."
+  },
+  {
+   "w": "on",
+   "a": 104.128,
+   "b": 104.287,
+   "sent": "With my old blue blanket on it."
+  },
+  {
+   "w": "it.",
+   "a": 104.287,
+   "b": 104.446,
+   "sent": "With my old blue blanket on it."
+  },
+  {
+   "w": "The",
+   "a": 104.9,
+   "b": 105.115,
+   "sent": "The one I lost when I was six."
+  },
+  {
+   "w": "one",
+   "a": 105.115,
+   "b": 105.33,
+   "sent": "The one I lost when I was six."
+  },
+  {
+   "w": "I",
+   "a": 105.33,
+   "b": 105.449,
+   "sent": "The one I lost when I was six."
+  },
+  {
+   "w": "lost",
+   "a": 105.449,
+   "b": 105.711,
+   "sent": "The one I lost when I was six."
+  },
+  {
+   "w": "when",
+   "a": 105.711,
+   "b": 105.974,
+   "sent": "The one I lost when I was six."
+  },
+  {
+   "w": "I",
+   "a": 105.974,
+   "b": 106.093,
+   "sent": "The one I lost when I was six."
+  },
+  {
+   "w": "was",
+   "a": 106.093,
+   "b": 106.308,
+   "sent": "The one I lost when I was six."
+  },
+  {
+   "w": "six.",
+   "a": 106.308,
+   "b": 106.522,
+   "sent": "The one I lost when I was six."
+  },
+  {
+   "w": "The",
+   "a": 107.006,
+   "b": 107.248,
+   "sent": "The clock still says two seventeen."
+  },
+  {
+   "w": "clock",
+   "a": 107.248,
+   "b": 107.597,
+   "sent": "The clock still says two seventeen."
+  },
+  {
+   "w": "still",
+   "a": 107.597,
+   "b": 107.947,
+   "sent": "The clock still says two seventeen."
+  },
+  {
+   "w": "says",
+   "a": 107.947,
+   "b": 108.242,
+   "sent": "The clock still says two seventeen."
+  },
+  {
+   "w": "two",
+   "a": 108.242,
+   "b": 108.484,
+   "sent": "The clock still says two seventeen."
+  },
+  {
+   "w": "seventeen.",
+   "a": 108.484,
+   "b": 109.048,
+   "sent": "The clock still says two seventeen."
+  },
+  {
+   "w": "That's",
+   "a": 109.566,
+   "b": 110.123,
+   "sent": "That's the minute I was born."
+  },
+  {
+   "w": "the",
+   "a": 110.123,
+   "b": 110.509,
+   "sent": "That's the minute I was born."
+  },
+  {
+   "w": "minute",
+   "a": 110.509,
+   "b": 111.152,
+   "sent": "That's the minute I was born."
+  },
+  {
+   "w": "I",
+   "a": 111.152,
+   "b": 111.366,
+   "sent": "That's the minute I was born."
+  },
+  {
+   "w": "was",
+   "a": 111.366,
+   "b": 111.752,
+   "sent": "That's the minute I was born."
+  },
+  {
+   "w": "born.",
+   "a": 111.752,
+   "b": 112.223,
+   "sent": "That's the minute I was born."
+  },
+  {
+   "w": "Weeoo,",
+   "a": 112.451,
+   "b": 112.86,
+   "sent": "Weeoo, weeoo."
+  },
+  {
+   "w": "weeoo.",
+   "a": 112.86,
+   "b": 113.269,
+   "sent": "Weeoo, weeoo."
+  },
+  {
+   "w": "Behind",
+   "a": 113.639,
+   "b": 114.098,
+   "sent": "Behind me, I hear footsteps."
+  },
+  {
+   "w": "me,",
+   "a": 114.098,
+   "b": 114.312,
+   "sent": "Behind me, I hear footsteps."
+  },
+  {
+   "w": "I",
+   "a": 114.312,
+   "b": 114.464,
+   "sent": "Behind me, I hear footsteps."
+  },
+  {
+   "w": "hear",
+   "a": 114.464,
+   "b": 114.8,
+   "sent": "Behind me, I hear footsteps."
+  },
+  {
+   "w": "footsteps.",
+   "a": 114.8,
+   "b": 115.442,
+   "sent": "Behind me, I hear footsteps."
+  },
+  {
+   "w": "Small",
+   "a": 115.819,
+   "b": 116.241,
+   "sent": "Small footsteps."
+  },
+  {
+   "w": "footsteps.",
+   "a": 116.241,
+   "b": 116.922,
+   "sent": "Small footsteps."
+  },
+  {
+   "w": "Exactly",
+   "a": 117.282,
+   "b": 117.915,
+   "sent": "Exactly my size."
+  },
+  {
+   "w": "my",
+   "a": 117.915,
+   "b": 118.175,
+   "sent": "Exactly my size."
+  },
+  {
+   "w": "size.",
+   "a": 118.175,
+   "b": 118.584,
+   "sent": "Exactly my size."
+  },
+  {
+   "w": "I",
+   "a": 119.101,
+   "b": 119.219,
+   "sent": "I turn around."
+  },
+  {
+   "w": "turn",
+   "a": 119.219,
+   "b": 119.477,
+   "sent": "I turn around."
+  },
+  {
+   "w": "around.",
+   "a": 119.477,
+   "b": 119.83,
+   "sent": "I turn around."
+  },
+  {
+   "w": "The",
+   "a": 120.375,
+   "b": 120.627,
+   "sent": "The monster is wearing my pajamas."
+  },
+  {
+   "w": "monster",
+   "a": 120.627,
+   "b": 121.103,
+   "sent": "The monster is wearing my pajamas."
+  },
+  {
+   "w": "is",
+   "a": 121.103,
+   "b": 121.299,
+   "sent": "The monster is wearing my pajamas."
+  },
+  {
+   "w": "wearing",
+   "a": 121.299,
+   "b": 121.775,
+   "sent": "The monster is wearing my pajamas."
+  },
+  {
+   "w": "my",
+   "a": 121.775,
+   "b": 121.97,
+   "sent": "The monster is wearing my pajamas."
+  },
+  {
+   "w": "pajamas.",
+   "a": 121.97,
+   "b": 122.446,
+   "sent": "The monster is wearing my pajamas."
+  },
+  {
+   "w": "And",
+   "a": 122.789,
+   "b": 123.001,
+   "sent": "And it's yawning."
+  },
+  {
+   "w": "it's",
+   "a": 123.001,
+   "b": 123.213,
+   "sent": "And it's yawning."
+  },
+  {
+   "w": "yawning.",
+   "a": 123.213,
+   "b": 123.613,
+   "sent": "And it's yawning."
+  },
+  {
+   "w": "That's",
+   "a": 124.157,
+   "b": 124.488,
+   "sent": "That's when I finally understand."
+  },
+  {
+   "w": "when",
+   "a": 124.488,
+   "b": 124.768,
+   "sent": "That's when I finally understand."
+  },
+  {
+   "w": "I",
+   "a": 124.768,
+   "b": 124.895,
+   "sent": "That's when I finally understand."
+  },
+  {
+   "w": "finally",
+   "a": 124.895,
+   "b": 125.328,
+   "sent": "That's when I finally understand."
+  },
+  {
+   "w": "understand.",
+   "a": 125.328,
+   "b": 125.913,
+   "sent": "That's when I finally understand."
+  },
+  {
+   "w": "It",
+   "a": 126.33,
+   "b": 126.499,
+   "sent": "It doesn't move when the town sleeps."
+  },
+  {
+   "w": "doesn't",
+   "a": 126.499,
+   "b": 126.859,
+   "sent": "It doesn't move when the town sleeps."
+  },
+  {
+   "w": "move",
+   "a": 126.859,
+   "b": 127.124,
+   "sent": "It doesn't move when the town sleeps."
+  },
+  {
+   "w": "when",
+   "a": 127.124,
+   "b": 127.388,
+   "sent": "It doesn't move when the town sleeps."
+  },
+  {
+   "w": "the",
+   "a": 127.388,
+   "b": 127.605,
+   "sent": "It doesn't move when the town sleeps."
+  },
+  {
+   "w": "town",
+   "a": 127.605,
+   "b": 127.869,
+   "sent": "It doesn't move when the town sleeps."
+  },
+  {
+   "w": "sleeps.",
+   "a": 127.869,
+   "b": 128.23,
+   "sent": "It doesn't move when the town sleeps."
+  },
+  {
+   "w": "It",
+   "a": 128.58,
+   "b": 128.787,
+   "sent": "It moves when I sleep."
+  },
+  {
+   "w": "moves",
+   "a": 128.787,
+   "b": 129.172,
+   "sent": "It moves when I sleep."
+  },
+  {
+   "w": "when",
+   "a": 129.172,
+   "b": 129.498,
+   "sent": "It moves when I sleep."
+  },
+  {
+   "w": "I",
+   "a": 129.498,
+   "b": 129.646,
+   "sent": "It moves when I sleep."
+  },
+  {
+   "w": "sleep.",
+   "a": 129.646,
+   "b": 130.03,
+   "sent": "It moves when I sleep."
+  },
+  {
+   "w": "And",
+   "a": 130.439,
+   "b": 130.703,
+   "sent": "And right now, my eyes are closing."
+  },
+  {
+   "w": "right",
+   "a": 130.703,
+   "b": 131.083,
+   "sent": "And right now, my eyes are closing."
+  },
+  {
+   "w": "now,",
+   "a": 131.083,
+   "b": 131.346,
+   "sent": "And right now, my eyes are closing."
+  },
+  {
+   "w": "my",
+   "a": 131.346,
+   "b": 131.551,
+   "sent": "And right now, my eyes are closing."
+  },
+  {
+   "w": "eyes",
+   "a": 131.551,
+   "b": 131.873,
+   "sent": "And right now, my eyes are closing."
+  },
+  {
+   "w": "are",
+   "a": 131.873,
+   "b": 132.137,
+   "sent": "And right now, my eyes are closing."
+  },
+  {
+   "w": "closing.",
+   "a": 132.137,
+   "b": 132.634,
+   "sent": "And right now, my eyes are closing."
+  },
+  {
+   "w": "The",
+   "a": 133.195,
+   "b": 133.443,
+   "sent": "The last thing I hear is Grandma whispering"
+  },
+  {
+   "w": "last",
+   "a": 133.443,
+   "b": 133.745,
+   "sent": "The last thing I hear is Grandma whispering"
+  },
+  {
+   "w": "thing",
+   "a": 133.745,
+   "b": 134.102,
+   "sent": "The last thing I hear is Grandma whispering"
+  },
+  {
+   "w": "I",
+   "a": 134.102,
+   "b": 134.24,
+   "sent": "The last thing I hear is Grandma whispering"
+  },
+  {
+   "w": "hear",
+   "a": 134.24,
+   "b": 134.542,
+   "sent": "The last thing I hear is Grandma whispering"
+  },
+  {
+   "w": "is",
+   "a": 134.542,
+   "b": 134.735,
+   "sent": "The last thing I hear is Grandma whispering"
+  },
+  {
+   "w": "Grandma",
+   "a": 134.735,
+   "b": 135.202,
+   "sent": "The last thing I hear is Grandma whispering"
+  },
+  {
+   "w": "whispering",
+   "a": 135.202,
+   "b": 135.834,
+   "sent": "The last thing I hear is Grandma whispering"
+  }
+ ],
+ "groups": [
+  {
+   "text": "In this town, there's a monster that only moves when someone sleeps.",
+   "a": 0.0,
+   "b": 4.286
+  },
+  {
+   "text": "So nobody here has slept in eleven years.",
+   "a": 4.773,
+   "b": 7.773
+  },
+  {
+   "text": "The bakery stays open all night.",
+   "a": 8.274,
+   "b": 10.149
+  },
+  {
+   "text": "School starts at three in the morning.",
+   "a": 10.556,
+   "b": 12.275
+  },
+  {
+   "text": "Even the mayor's dog drinks coffee.",
+   "a": 12.739,
+   "b": 14.707
+  },
+  {
+   "text": "My name is Bimo. I'm twelve years old. And I'm the only kid in town who still yawns.",
+   "a": 15.306,
+   "b": 21.162
+  },
+  {
+   "text": "Grandma says the monster lives in the old clock tower.",
+   "a": 21.688,
+   "b": 24.671
+  },
+  {
+   "text": "One hundred forty-four steps up.",
+   "a": 25.116,
+   "b": 27.289
+  },
+  {
+   "text": "Nobody climbs it.",
+   "a": 27.703,
+   "b": 28.725
+  },
+  {
+   "text": "The clock stopped at two seventeen, and nobody knows why. Every night the siren goes weeoo, weeoo.",
+   "a": 29.243,
+   "b": 37.089
+  },
+  {
+   "text": "That means stay awake.",
+   "a": 37.513,
+   "b": 39.033
+  },
+  {
+   "text": "My best friend Max sells energy drinks at school.",
+   "a": 39.565,
+   "b": 42.099
+  },
+  {
+   "text": "Fifty cents a can.",
+   "a": 42.434,
+   "b": 43.417
+  },
+  {
+   "text": "He has sold eleven thousand cans.",
+   "a": 43.892,
+   "b": 46.291
+  },
+  {
+   "text": "My neighbor Mrs. Kim hasn't blinked since Tuesday.",
+   "a": 46.792,
+   "b": 49.718
+  },
+  {
+   "text": "Nobody has ever seen the monster move.",
+   "a": 50.297,
+   "b": 52.762
+  },
+  {
+   "text": "We only see the footprints.",
+   "a": 53.14,
+   "b": 54.533
+  },
+  {
+   "text": "Every morning, new footprints in the snow.",
+   "a": 55.07,
+   "b": 57.455
+  },
+  {
+   "text": "And every year, they get a little bigger.",
+   "a": 57.93,
+   "b": 61.797
+  },
+  {
+   "text": "Then one night, the power plant explodes.",
+   "a": 62.154,
+   "b": 64.981
+  },
+  {
+   "text": "No lights.",
+   "a": 65.205,
+   "b": 65.949
+  },
+  {
+   "text": "No music.",
+   "a": 66.201,
+   "b": 66.93
+  },
+  {
+   "text": "No TV.",
+   "a": 67.451,
+   "b": 68.086
+  },
+  {
+   "text": "Just dark, quiet, and warm. People start falling asleep in the streets.",
+   "a": 68.476,
+   "b": 73.855
+  },
+  {
+   "text": "One by one. Weeoo, weeoo.",
+   "a": 74.468,
+   "b": 76.394
+  },
+  {
+   "text": "The footprints come closer.",
+   "a": 76.845,
+   "b": 78.16
+  },
+  {
+   "text": "Max falls asleep on his energy drinks.",
+   "a": 78.692,
+   "b": 80.808
+  },
+  {
+   "text": "Mrs. Kim finally blinks, and her eyes stay closed.",
+   "a": 81.239,
+   "b": 84.794
+  },
+  {
+   "text": "Now I'm the last one awake.",
+   "a": 85.343,
+   "b": 87.235
+  },
+  {
+   "text": "My eyes burn.",
+   "a": 87.73,
+   "b": 88.794
+  },
+  {
+   "text": "I bite my tongue.",
+   "a": 89.017,
+   "b": 90.124
+  },
+  {
+   "text": "I run to the clock tower.",
+   "a": 90.6,
+   "b": 91.878
+  },
+  {
+   "text": "I count every step to stay awake.",
+   "a": 92.237,
+   "b": 94.178
+  },
+  {
+   "text": "Forty.",
+   "a": 94.567,
+   "b": 95.076
+  },
+  {
+   "text": "Ninety.",
+   "a": 95.429,
+   "b": 95.948
+  },
+  {
+   "text": "One hundred forty-four.",
+   "a": 96.323,
+   "b": 97.535
+  },
+  {
+   "text": "At the top, there's a bed.",
+   "a": 98.043,
+   "b": 99.453
+  },
+  {
+   "text": "A tiny bed.",
+   "a": 99.943,
+   "b": 100.826
+  },
+  {
+   "text": "Exactly my size.",
+   "a": 101.213,
+   "b": 102.491
+  },
+  {
+   "text": "With my old blue blanket on it.",
+   "a": 102.878,
+   "b": 104.446
+  },
+  {
+   "text": "The one I lost when I was six.",
+   "a": 104.9,
+   "b": 106.522
+  },
+  {
+   "text": "The clock still says two seventeen.",
+   "a": 107.006,
+   "b": 109.048
+  },
+  {
+   "text": "That's the minute I was born.",
+   "a": 109.566,
+   "b": 112.223
+  },
+  {
+   "text": "Weeoo, weeoo.",
+   "a": 112.451,
+   "b": 113.269
+  },
+  {
+   "text": "Behind me, I hear footsteps.",
+   "a": 113.639,
+   "b": 115.442
+  },
+  {
+   "text": "Small footsteps.",
+   "a": 115.819,
+   "b": 116.922
+  },
+  {
+   "text": "Exactly my size.",
+   "a": 117.282,
+   "b": 118.584
+  },
+  {
+   "text": "I turn around.",
+   "a": 119.101,
+   "b": 119.83
+  },
+  {
+   "text": "The monster is wearing my pajamas.",
+   "a": 120.375,
+   "b": 122.446
+  },
+  {
+   "text": "And it's yawning.",
+   "a": 122.789,
+   "b": 123.613
+  },
+  {
+   "text": "That's when I finally understand.",
+   "a": 124.157,
+   "b": 125.913
+  },
+  {
+   "text": "It doesn't move when the town sleeps.",
+   "a": 126.33,
+   "b": 128.23
+  },
+  {
+   "text": "It moves when I sleep.",
+   "a": 128.58,
+   "b": 130.03
+  },
+  {
+   "text": "And right now, my eyes are closing.",
+   "a": 130.439,
+   "b": 132.634
+  },
+  {
+   "text": "The last thing I hear is Grandma whispering",
+   "a": 133.195,
+   "b": 135.834
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+# T2 RandomAI — "How to Make Viral “In This Town” Roblox Animations With Claude AI" — uIqUz_-RrlQ — 349,185 views, 6,054 likes, Nov 23 2026, 8:53
+# Catatan (parafrase) dari transkrip YouTube.
+- 0:07 klaim: satu channel "In this town" meraup >107 juta view dalam 7 hari; semua videonya struktur sama: satu kota, satu aturan aneh, satu anak yang melanggarnya + animasi 3D bagus + efek suara pantas.
+- 0:34–1:30 contoh Short buatannya (≈56 dtk): "In this town, every time you tell a lie, you shrink 1 inch forever."
+  Struktur: 3 contoh lucu (guru, Finn, wali kota di cangkir teh) → ayah = orang terkecil di kota → anak malu, jalan 10 langkah di depan → titik balik: satu potong ayam, ayah bilang "sudah makan" dan menyusut; kulkas kosong → montase kebohongan pengorbanan ayah, refrein "1 inch" diulang tiap kebohongan ("I'm not tired. 1 in. I don't need a new coat. 1 in. ...") → "Now I know where every inch came from" → anak memanggul ayah ke sekolah: "he's the biggest man I've ever known. And I didn't shrink."
+  Pola: refrein satu-kata yang berubah dari lucu ("Shrunk.") jadi sedih ("1 in."); kalimat terakhir memakai aturan dengan makna baru (tidak menyusut = itu bukan bohong).
+- 2:57 tiga bagian produksi: (1) animasi, (2) teks/motion graphics (caption, infografis), (3) audio.
+- 3:12 & 7:13 suara khas "Roblox": suara AI dinaikkan KECEPATAN dan PITCH-nya (mis. ffmpeg); suara normal terasa "tidak sama".
+- 3:52–5:17 pipeline: Blender untuk aset (karakter, rumah), three.js untuk gerak & kamera; animasi+render di Blender saja 3–4 jam render + 2 jam animasi untuk 1 menit, hybrid ≈30 mnt animasi + 30 mnt render (3–4× lebih cepat). Sama dengan jalur kita (roblox-3d-video: Blender bpy → GLB → Three.js → Remotion → ffmpeg).
+- 5:48 kalibrasi kualitas: beri screenshot video viral sebagai referensi, minta adegan uji 4 detik, iterasi beberapa jam, lalu SIMPAN pengaturan kualitas agar video berikutnya konsisten (kita sudah: QUALITY_SETTINGS.md + sampel 4 dtk).
+- 6:57 caption animasi pakai Remotion.
+- 8:11 SFX dan musik latar dibuat lewat kode.
+- Promosi komunitas berbayar diabaikan; tidak ada yang diunduh/dipasang.

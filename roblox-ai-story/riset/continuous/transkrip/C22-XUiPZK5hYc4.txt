@@ -1,0 +1,45 @@
+# C22 Lumenstick Studio — "YouTube Demonetized Animation Channels? Here's Why" — XUiPZK5hYc4 — 119,352 views, 1,775 likes, Dec 4 2026, 20:24 (dibaca 22 Des 2026; channel 13K subscribers)
+# Catatan (parafrase, bukan salinan) dari transkrip YouTube; angka disalin persis.
+- 0:00 channel yang dibahas mulai September 2021; 4 tahun, 224 video, >1,5 miliar views; 25 November mencapai 1 juta subscriber dan minggu yang sama YouTube mencabut seluruh uang iklannya, juga semua channel tim yang sama. Nama (transkrip otomatis "Anka"; deskripsi: onca).
+- 0:25 isinya: cerita animasi ROBLOX buatan tim nyata yang bahkan merekrut animator (formulir lamaran di channel); ±5 upload/minggu; hampir 70 juta views dalam 7 hari terakhir.
+- 0:41 mereka menawarkan menukar Gold Play Button dengan percakapan 5 menit dengan manusia di YouTube (deskripsi: dilaporkan Wisevoter/TalkEsport, kata-kata postingan X tidak dikonfirmasi).
+- 0:54 yang juga kena: animator storytime, channel stick figure, kartun AI, bahkan seniman yang menggambar tiap frame dengan tangan selama 4 tahun.
+- 1:10 janji video: aturan kata per kata, 7 hal untuk dilakukan, cara banding.
+- 1:25 hasil pencarian "demonetized": "Demonetized again", "I reverse engineered YouTube's channel review", "My channel was demonetized for inauthentic content", video onca 1 hari 45.000 views; "storytime animation might be cooked" 268.000 views; animator Yon Tunes (Juli): jawaban bisa 2 minggu, tak bisa menghasilkan.
+- 2:14 contoh terkuat: Sydney the Songcat, Nathan Little, animasi tangan 4 tahun, didemonetisasi April karena inauthentic content tanpa strike/peringatan/penjelasan video mana.
+- 2:31 15 Juli 2025 YouTube mengganti nama kebijakan "repetitious content" menjadi "inauthentic content"; dinyatakan selalu tidak layak dibayar.
+- 2:47 Juli tahun ini (2026) dipecah 3: generic/repetitive; unsatisfying/off-putting; persona AI di topik sensitif (dokter palsu). Dua pertama yang memukul animasi. (Sumber "Tubefilter" tidak disebut di transkrip.)
+- 3:00 generic/repetitive = terlihat dibuat dengan template; contoh YouTube: slideshow gambar, "templated story lines", teks bergulir dengan narasi minim, dan "characters are put in the same situation over and over again with the same outcome".
+- 3:24 channel stick figure: tokoh sama, ruangan sama, twist sejenis di akhir, suara sama, caption sama → bagi kreator itu brand, bagi sistem review bisa persis template.
+- 3:36 kategori 2: tanpa busur naratif/progresi logis; video tanpa awal-tengah-akhir sekarang masalah uang, bukan cuma kualitas.
+- 3:52 Alasan 1: gaya terlihat buatan mesin (konsistensi tokoh/latar/format = ciri template); yang membuat channel tumbuh bisa membuatnya ditandai.
+- 4:14 Alasan 2: klon — saat satu gaya meledak muncul 100 salinan; contoh Ricks Clips (stick figure, puluhan juta views per Short); ribuan channel dengan alat AI sama membuat seluruh gaya tampak produksi massal, termasuk yang asli.
+- 4:42 Ricks Clips berhenti posting; checker gratis bilang "Not monetized"; vidIQ: total views turun 8,6 juta dalam seminggu; kreator jujur bahwa checker bisa tidak akurat untuk channel Shorts.
+- 5:34 Alasan 3: mesin membuat keputusan pertama. Desember tahun lalu gelombang channel Roblox dan Minecraft kehilangan monetisasi semalam, ditandai "harmful content involving minors" (transkrip: "miners"); banding ditolak otomatis seketika.
+- 5:54 kreator ALS yang memakai salinan AI suaranya sendiri juga kena; dipulihkan 2 hari kemudian setelah viral. Sistem melihat pola, bukan apakah kamu menggambar tiap frame.
+- 6:17 Alasan 4: channel terkait ikut jatuh — semua channel yang terhubung ke onca kena; dua channel lama (Extremeify, Hard Clipped) yang sudah menang banding dibalik berbulan-bulan kemudian; satu akun/profil pembayaran = satu review bisa memukul semua.
+- 6:42 Alasan 5: Made for Kids lebih ketat; prinsip kualitas tambahan: sulit diikuti (tanpa awal-tengah-akhir), penggunaan aneh tokoh anak; channel kaiju dan kartun anak ikut kena.
+- 7:08 hambatan masuk hilang: dulu butuh skill (gambar, rigging, timing, editing), sekarang skill Claude $15 atau $29/bulan, suara AI gratis, satu prompt; Sept 2025 Veo masuk Shorts gratis; Januari CEO YouTube: >1 juta channel memakai alat AI YouTube setiap hari; kursus menjanjikan "$2,000 in 90 days".
+- 8:03 niche banjir: stick figure sama, dunia 3D sama, struktur cerita sama, suara sama oleh ribuan channel sekaligus. Kapwing (transkrip "Capang") membuat akun baru: dari 500 Shorts pertama ±1 dari 5 AI slop.
+- 8:52 perhatian dibagi lebih banyak channel → views per video turun bahkan untuk channel bagus; perlombaan upload 3×/hari → saling menyalin lebih cepat → video makin seragam, persis yang dicari YouTube.
+- 9:28 jutaan upload/hari → mesin memeriksa pertama dan menilai pola → channel gambar tangan bisa masuk ember yang sama dengan content farm.
+- 9:46 tanpa filter: semua cerita salinan dari salinan, penonton pergi, pengiklan ikut, tarif iklan turun, kreator asli kalah dari channel 50 upload/hari.
+- 10:13 dua level: (1) demonetisasi, video tetap tayang tapi tak dibayar; (2) penghapusan channel sebagai spam (community guidelines). Screen Culture dan KH Studio (trailer film AI palsu) dulu kehilangan uang lalu dihapus. Januari: setelah Kapwing memeringkat channel AI slop terbesar, 16 kena sekaligus (±35 juta subs, 4,7 miliar views), 11 dihapus, 5 semua videonya dihapus.
+- 11:06 makalah peneliti Google: sistem mencari KELOMPOK channel yang memakai ulang template AI yang sama; ±130.000 channel ditutup dalam 6 bulan di platform video besar (tak menyebut YouTube). Kalau channel mirip seribu channel lain, sistem melihat kelompoknya.
+- 11:34 demonetisasi = peringatan, ban = langkah berikutnya; YouTube tidak melarang video AI, ia mencabut uang.
+- 11:54 twist: makin banjir, makin bernilai hal manusiawi — suara, opini, cerita sendiri.
+- 12:18 4 mitos: (1) AI = demonetisasi → salah, yang dilarang tampak produksi massal; "The tool isn't the test. The template is." (2) ganti judul/thumbnail cukup → salah, reviewer melihat video; 10 judul di cerita sama tetap cerita sama 10×. (3) hapus video lama → salah (merugikan saat banding). (4) channel kecil aman → salah, semua diperiksa saat mendaftar monetisasi.
+- 13:14 mulai 1 Februari 2027 menurut Cartoon Brew: channel baru butuh 20 juta qualified Shorts views dalam 90 hari untuk YPP via Shorts (dua kali lipat); anggota lama perlu 10 juta qualified views tiap 90 hari untuk tetap dibayar dari Shorts feed; qualified views bisa lebih rendah dari yang terlihat.
+- 13:50 Langkah 1: tiap video cerita berbeda; kebijakan YouTube: seri dengan tokoh yang sama BOLEH asal tiap video punya alur, fokus, atau konsep berbeda; intro/outro sama boleh; yang tidak boleh situasi sama dengan hasil sama. Tes: "If I described this video in one sentence, would it sound like my last 10 videos?" → ganti cerita, bukan judul.
+- 14:22 formula vs template: Depth Theory (10 video, 3,4 juta views seminggu), judul & thumbnail berpola sama tapi topik/fakta/cerita beda. Formula mengulang kemasan, template mengulang isi; "Formulas grow channels. Templates get them flagged."
+- 14:46 Langkah 2: awal-tengah-akhir (setup, masalah, bayaran) = busur naratif yang diminta kebijakan + menjaga retensi.
+- 15:10 Langkah 3: masukkan dirimu (suara, opini, lelucon, sudut pandang); channel Monumental didemonetisasi lalu dimonetisasi lagi.
+- 15:39 Langkah 4: audit seperti reviewer: tema utama, video paling banyak ditonton, video terbaru, About; tulis About yang menyebut siapa membuat channel dan bagaimana.
+- 16:05 Langkah 5: simpan bukti proses (file proyek, storyboard, naskah, rekaman suara); sesekali Short behind-the-scenes.
+- 16:19 Langkah 6: hati-hati channel tambahan; klon/channel kedua bisa dinilai bersama; jangan re-upload video sama lintas channel (reused content dinilai per channel).
+- 16:41 Langkah 7: jangan hanya AdSense — sponsor, membership, produk, kursus, Patreon.
+- 17:08 banding: dijadwalkan suspend → 7 hari untuk banding; sudah suspend → 21 hari. Jangan hapus video sebelum banding. Video banding boleh: < 5 menit, unlisted, link channel di 30 detik pertama; bahas channel secara keseluruhan; tunjukkan file proyek/gambar/timeline/rekaman suara.
+- 17:52 rencana video banding 5 bagian: siapa kamu + channel dalam 1 kalimat; cara satu video dibuat dengan file asli; 3 video dan beda ceritanya; apa yang diubah; permintaan sopan. Tanpa marah.
+- 18:28 YouTube menjawab dalam 14 hari; menang → kembali dalam 30 hari; kalah → daftar ulang 90 hari setelah keputusan. Go public dengan sopan (onca minta penonton tag YouTube di X; kreator ALS dipulihkan 2 hari).
+- 18:55 tes 5 pertanyaan: bisa membedakan 5 video terakhir dari ringkasan 1 kalimat? setup-masalah-bayaran? ada yang hanya aku bisa buat? About menyebut manusia? masih ada penghasilan jika AdSense berhenti? 5/5 aman; 3–4 perbaiki minggu ini; ≤2 mulai dari langkah 1 dan 2.
+- 19:52 penutup: bagi mesin channel yang mengulang diri tampak seperti pabrik; buat jelas ada manusia di balik tiap video: cerita berbeda, akhir nyata, suara sendiri, bukti proses, rencana cadangan.

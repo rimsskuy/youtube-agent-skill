@@ -1,0 +1,11 @@
+superclaudee, 74 dtk, caption satu kata huruf kecil di tengah-bawah (y≈0.70), ganti tiap ~0,4 dtk; sebagian kata terlewat di antara sampel:
+0.0 claude code [can] build much [better] games, if [you] hand it [these] 10 free github repos.
+5.8 one. jolt physics. [the] physics engine used [in] horizon forbidden west [and] death stranding 2. [stuff] collides [and] falls like [the] real world.
+15.7 two. [terrain] 3d for godot. [sculpt] mountains, [paint] the ground, scatter trees [and] grass.
+22.0 three. effekseer. explosions, spells, [hit] sparks right inside your engine.
+28.3 four. godot voxel. worlds [you] can dig and blow [up], with caves [and] tunnels that [you] can explore.
+36.0 five. recast navigation. [enemies that] find [their way] around levels and crowds [that] move without bumping into [each] other.
+43.7 and 5 more. [material] maker for textures. [ozz] animation for characters. [mesh]optimizer to [make] 3d models load faster. [fast]noise lite [for] endless procedural terrain. and bgfx, [to build your] own [renderer].
+58.1 give these [to] claude code [and it] stops guessing and [starts] building like [a] real game studio.
+63.6 comment game and [I'll] send all 10 links. follow super claudee [or] get lost [in] your feed. we [post] ai tech videos like this every day.
+Visual: dunia blok gaya Roblox (karakter kotak, maskot kotak oranye), langit cerah, label papan judul tiap repo.

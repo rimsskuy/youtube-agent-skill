@@ -1,0 +1,24 @@
+# C28 Higgsfield AI — "I Made Viral NEW AI Animation Videos Using Claude (FREE Skill)" — GrFez9F0TF4 — 480,339 views, 6,735 likes, Nov 27 2026, 10:49 (dibaca 22 Des 2026; channel 615K subscribers)
+# Catatan (parafrase, bukan salinan) dari transkrip YouTube; angka disalin persis. Catatan: video ini promosi produk Higgsfield (diskon 75%, kredit).
+- 0:00 klaim: alur termudah dan termurah untuk membuat Short seperti ini dalam <10 menit + rumus yang viral.
+- 0:19 memakai Claude dengan konektor vidIQ untuk statistik channel; Short animasi menghasilkan ">10K a month" bahkan untuk channel yang baru mulai beberapa bulan.
+- 0:40 contoh: menurut vidIQ satu channel $20.000/bulan dari Shorts dengan 4 upload/minggu, baru mulai jutaan views bulan lalu; niche edukasi; beberapa video 35 juta views.
+- 0:57 klaim: Shorts membayar "around 12 cents per thousand views" → ±$4.000 dari satu video 60 detik (bandingkan C27 yang memakai $0,03–0,06).
+- 1:17 prompt: "Which faceless channels keep hitting 10 million views or more, and what do they have in common?" → 3 gaya visual menang: animasi 3D, 8-bit, tokoh 2D di dunia 3D.
+- 1:44 3 topik channel faceless termonetisasi: (1) sains, terutama biologi dan psikologi (kasus nyata/eksperimen memberi cerita); (2) cara kerja benda (kenapa benda dibuat begitu; contoh: satu video 43 juta views dalam 10 hari ≈ $2.400; lainnya 30 juta dalam 20 hari ≈ $2.500); (3) sejarah. Semua evergreen (tidak tergantung berita/tren) dan masuk kategori edukasi (video panjang ±$10 per 1.000 views); Short bisa ditautkan ke video panjang lewat "related video".
+- 2:44 "using the same visual style doesn't mean telling the same stories."; tiap topik punya gaya visual yang cocok.
+- 3:16 Claude membandingkan video faceless sukses lintas 3 gaya → struktur → 50 naskah siap pakai + skill penulis naskah (gratis).
+- 3:43 video pertama: sejarah, gaya 2D-di-3D; minta 5 ide sejarah, masing-masing naskah lengkap 61 detik. Juga sains untuk 3D ("What if you were the last person on Earth?") dan cara kerja untuk 8-bit ("Why airplane windows have rounded corners"). Untuk sains/psikologi: beri situasi spesifik untuk dibayangkan (eksperimen nyata atau pertanyaan "what if").
+- 4:23 sebelum memilih ide: minta vidIQ menilai topik dan menyarankan sudut yang lebih kuat/alternatif; "The more ideas you test, the faster your views grow."
+- 4:46 contoh naskah sejarah: "Four British warships, over a thousand sailors, gone in a single night." … tukang kayu desa John Harrison, jam, "The astronomers laughed so hard their wigs fell off." … "The Earth turns one degree every four minutes."
+- 5:14 tanpa software 3D: aset 3D dari Higgsfield, Claude menganimasikan tokoh dan kamera dengan kode. Prompt polos "Make stickmen in 3D world" hasilnya jelek → gaya ditulis sebagai ATURAN: tokoh tetap datar dan selalu menghadap kamera; semua lain 3D nyata; "The light, the shadows, and the blur hit the characters too. That's why they look like they're actually in that world."; "the camera never stops moving."
+- 5:47 Higgsfield dihubungkan ke Claude lewat MCP + skill; "I also describe the emotions and ask for varied delivery, a rehook roughly every 10 seconds."; satu permintaan mencakup suara, SFX, caption; GPT Image untuk kostum/wig/topi/kertas; kepala, tangan, 14 ekspresi wajah digambar dengan kode.
+- 6:19 gaya 8-bit: cukup beri naskah baru + permintaan pertama dan "Adapt this for the 8-bit style"; tanpa generasi gambar sama sekali, tiap piksel kode. Contoh naskah pesawat jet 1952–1954, Arnold Hall menenggelamkan badan pesawat di tangki air.
+- 7:18 gaya 3D penuh: dulu berminggu-minggu di software 3D; sekarang alur sama. Contoh: "Every human on Earth just vanished. Except you. And no, you won't starve. What kills you is much dumber." … "I still paid. I'm not an animal." … listrik ±3 hari.
+- 8:03 satu cerita + voice-over jadi bisa dipakai ulang di gaya lain ("adapt the video to another style").
+- 8:45 aturan 1: dibayar dari Shorts butuh "1,000 subscribers and 10 million views in 90 days"; satu channel melewati 10 juta dalam ±1,5 hari dengan 4 upload/minggu.
+- 9:03 aturan 2: Short sekitar satu menit; "Every single one of their viral videos is 61 seconds or longer, while all the ones that flopped are only 30 seconds."; pola sama di channel lain; channel itu baru 3 minggu.
+- 9:24 aturan 3: lokasi penonton penting; tarif berbeda per geografi.
+- 9:30 label AI "doesn't limit your views or your money. What YouTube actually cuts is copy-paste content."; buat video sendiri, edukatif, jangan re-upload.
+- 9:40 biaya 3 Short: 1.200 kredit Higgsfield + langganan Claude (promo diskon 75% sampai akhir November).
+- 10:01 butuh pengujian, konsistensi, iterasi; "judge your channel by 10 videos, not one"; posting juga ke TikTok, Instagram, Facebook.

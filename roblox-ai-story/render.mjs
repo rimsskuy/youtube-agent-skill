@@ -21,8 +21,9 @@ const browser = await puppeteer.launch({
 const page = await browser.newPage();
 page.on('console', m => console.log('[page]', m.text()));
 page.on('pageerror', e => console.log('[pageerror]', e.message));
-await page.setViewport({ width: 720, height: 1280 });
-await page.goto('http://localhost:8765/index.html');
+const VW = +(process.env.W || 720);   // sword.html renders natively at ?w=VW (2160 = 4K master)
+await page.setViewport({ width: VW, height: Math.round(VW * 16 / 9) });
+await page.goto(`http://localhost:8765/${process.env.PAGE || 'index.html'}?w=${VW}`);
 await page.waitForFunction('window.ready === true', { timeout: 60000 });
 let tl = null;
 if (tlFile) { tl = JSON.parse(fs.readFileSync(tlFile, 'utf8')); await page.evaluate(o => window.setTL(o), tl); }
@@ -35,7 +36,7 @@ if (out === 'stills') {
   for (const t of times) { const d = await grab(t); fs.writeFileSync(`stills/t${t.toFixed(1)}.jpg`, Buffer.from(d.split(',')[1], 'base64')); console.log('still', t); }
 } else {
   const start = +s0; const n = Math.round((total - start) * fps);
-  const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', String(fps), '-c:v', 'mjpeg', '-i', '-', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18', '-pix_fmt', 'yuv420p', out], { stdio: ['pipe', 'inherit', 'inherit'] });
+  const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', String(fps), '-c:v', 'mjpeg', '-i', '-', '-c:v', 'libx264', '-preset', process.env.PRESET || 'veryfast', '-crf', process.env.CRF || '18', '-pix_fmt', 'yuv420p', out], { stdio: ['pipe', 'inherit', 'inherit'] });
   const t0 = Date.now();
   for (let i = 0; i < n; i++) {
     const d = await grab(start + i / fps);

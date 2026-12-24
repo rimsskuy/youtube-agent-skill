@@ -1,0 +1,11 @@
+# Peti harta gaya Roblox untuk set "In this world"
+wood = (0.55, 0.36, 0.2)
+chest = box(1.2, 0.8, 0.6, z0=0) | bevel(all, 0.04, segs=2) | mat("kayu", color=wood, roughness=0.75)
+lid = box(1.24, 0.84, 0.18, z0=0.6) | bevel(all, 0.05, segs=2) | mat("kayu_tutup", color=(0.5, 0.32, 0.18), roughness=0.7)
+bandL = box(0.08, 0.86, 0.8, z0=0) | move(-0.4, 0, 0) | mat("besi", color=(0.75, 0.62, 0.25), metallic=0.9, roughness=0.35)
+bandR = box(0.08, 0.86, 0.8, z0=0) | move(0.4, 0, 0) | mat("besi2", color=(0.75, 0.62, 0.25), metallic=0.9, roughness=0.35)
+lock = box(0.16, 0.06, 0.2, z0=0.48) | move(0, -0.44, 0) | mat("gembok", color=(0.9, 0.78, 0.3), metallic=1, roughness=0.25)
+# Lampu meja (lampu praktis 6-lapis)
+base = cyl(0.12, 0.03, z0=0) | mat("hitam", color=(0.08, 0.08, 0.09), metallic=0.6, roughness=0.3) | move(1.4, 0, 0)
+arm = cyl(0.015, 0.42, z0=0.03) | move(1.4, 0, 0) | mat("lengan", color=(0.1, 0.1, 0.1), metallic=0.7, roughness=0.3)
+shade = cone(0.14, 0.05, 0.14, z0=0.42) | move(1.4, 0, 0) | mat("kap", color=(0.95, 0.7, 0.3), roughness=0.5, emissive=(1.0, 0.7, 0.35))

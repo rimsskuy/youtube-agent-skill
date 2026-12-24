@@ -1,0 +1,13 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>html,body{margin:0;background:#000;overflow:hidden}canvas{display:block}</style>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script>
+</head><body>
+<script type="module">
+// ?faces -> export expression decals only; otherwise the character-sheet renderer
+if (location.search.includes('faces')) {
+  const { bimoFace, FACES } = await import('./mascot.js');
+  window.faces = Object.fromEntries(FACES.map(e => [e, bimoFace(e === 'cry' ? 'sad' : e, { tear: e === 'cry' }).image.toDataURL('image/png')]));
+} else await import('./mascot-sheet.js');
+</script>
+</body></html>

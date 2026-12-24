@@ -1,0 +1,7 @@
+aishift.id, 76 dtk, subtitle kalimat penuh kecil putih di bawah (y≈0.84), tiap kalimat ~1,8-3,6 dtk:
+0.0 AI gratisan dari Cina ini baru aja nyaingin Claude di tes memori. Terus, buat apa lo masih bayar langganan AI setiap bulan? Apalagi, AI yang satu ini bahkan bisa lo pake tanpa koneksi internet.
+12.6 Kenalin, ini Qwen4, AI terbaru buatan Alibaba. Dalam salah satu pengujian memori yang dilakukan oleh Hindsight, Claude Haiku 5.5 berhasil dapetin skor 88,5%. Sedangkan Qwen4, dengan bantuan model pendamping yang sama, berhasil dapetin 90,5%.
+30.6 Tapi, gimana caranya AI secanggih ini bisa jalan tanpa internet? Kalau biasanya setiap pertanyaan lo dikirim ke server perusahaan AI buat diproses, Qwen4 justru bisa lo download dan jalanin langsung di laptop lo sendiri. Artinya, lo bisa nulis, ngerangkum dokumen, sampai ngoding, tanpa harus bayar setiap kali lo bertanya.
+50.4 Kedengerannya terlalu bagus buat jadi kenyataan, kan? Nah, di sinilah masalahnya. Bahkan versi yang udah dikompres jadi 3-bit pun, dengan bantuan SSD, masih butuh sekitar 18 GB RAM buat bisa jalan.
+63.0 Kalau laptop lo kuat, lo bisa langsung cobain gratis lewat Unsloth Desktop. Jadi, lo lebih milih bayar langganan AI setiap bulan, atau sekalian nabung buat upgrade laptop? Kita buat konten seputar AI, follow kita untuk update lainnya.
+Struktur: hook pertanyaan provokatif → kenalan → angka uji → "tapi gimana" → kenapa penting → "terlalu bagus? di sinilah masalahnya" (head fake) → CTA pilihan A/B (memancing komentar).

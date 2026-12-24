@@ -1,0 +1,25 @@
+SLOWPOKE iFfrPSpYHaY 0.5x. video t ~= (real - 02:06:50.375)*0.5 + 0.1 (display 0:00 -> 0:01 at 52.0 real)
+S1 0.0-~1.45 MS two-shot kid+mom on doorstep, dial belts (4 / $), camera trucks right/low (kid slides out left), words (in) this town everybody is
+S2 ~1.45-~3.3 MS kid walking toward camera on sidewalk, camera leads backward (follow), dial "10" red. words born speed dial on their belt belt
+S3 ~3.3-~4.45 MS grandma walking/running, blue dial "1", camera leads, motion blur on start. words 1 to 10 10
+S4 ~4.45-~5.5 MS chef with cake, dial flips blue "1"->green "$"? (dial graphic), camera leads. words see clicks clicks
+S5 ~5.5-~6.1 MS woman red hair crossing MAIN ST, camera pulls back/up quickly (continuous). words number on
+S6 ~6.1-~7.3+ WS high bakery corner, man walks away from camera foreground, static. words on how you move
+[hole 7.3-8.4]
+S7 ?-~9.0 MS kid standing on book stack, clock, sad decal, slight push. words late here
+S8 ~9.0-~9.75 OTS kid back fg, mom across room (target rug), push-in. words doesn't yell
+S9 ~9.75-~10.7 MS two-shot mom (green $) + kid on books, static. words just you up up
+S10 ~10.7-~11.7 CU kid torso dial: 2 (blue) -> 8 (orange) -> 10 (red) graphic animates per word, static. words up click click
+S11 ~11.7-~13.0 WS house front door static; kids burst out, dust puff. words i've kids shoot the
+S12 ~13.0-~14.1 MS mom in doorway holding red shoe, slight push. words with 1 shoe on
+S13 ~14.1-~15.5 MS school hallway "SPEED LIMIT 3" sign, teacher fg, kids run past, slight pan/push. words the at school is 3
+S14 ~15.5- WS "LAST DAY OF SCHOOL!" doors, kid bursts out, papers fly. word 3
+[hole 15.6-16.1]
+S14 ~15.5-~16.9 WS "LAST DAY OF SCHOOL!" doors, kids burst out with papers, kid rushes past lens (body wipe at end), static camera. words 3 school is 10
+S15 ~16.9-~18.75 MS dad pajamas at door, dial $ -> 10 graphic, slow push. words and dad does 10 a week
+S16 ~18.75-~19.4 MS low angle dad strides toward camera, camera leads. words in pajamas
+S17 ~19.4-~20.9 WS street, dad chases garbage truck, camera follows (tracking). words when hears garbage truck truck
+S18 ~20.9-~22.6 MS kid walking at camera, then crash push-in to dial CU (rusty "1" dial, cobwebs) - continuous push (possibly a cut at ~21.8). words me I'm 1 dial has stuck
+S19 ~22.6- WS front yard, kids w/ ball, kid runs at camera, static. words since day 1
+RECOMPUTED timeline (anchors: display 0:08 @08:39.4 -> t 8.4; 0:16 @10:20.5 -> 16.3; 0:24 @11:59.4 -> 24.3)
+S1 0-1.4 | S2 1.4-3.45 | S3 3.45-4.4 | S4 4.4-5.5 | S5 5.5-6.25 | S6 6.25-? (hole 7.35-8.4) | S7 ?-9.0 | S8 9.0-9.7 | S9 9.7-10.6 | S10 10.6-11.6 | S11 11.6-12.9 | S12 12.9-14.0 | S13 14.0-15.4 | S14 15.4-17.2 | S15 17.2-19.0 | S16 19.0-19.75 | S17 19.75-21.0 | S18 21.0-21.75 | S19 21.75-22.95 (push to ECU dial) | S20 22.95-24.1 yard | S21 24.1-25.75 kitchen cereal "TURTLE O's" box | S22 25.75-26.75 schoolyard "MAPLE CREEK ELEMENTARY", body wipe in | S23 26.75-27.8 back of kid "IT" sign insert | S24 27.8-29.55 MS sad, slow push | S25 29.55-30.6+ ECU dial, smile decal, push

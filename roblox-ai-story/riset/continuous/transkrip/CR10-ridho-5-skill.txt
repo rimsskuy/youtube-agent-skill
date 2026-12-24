@@ -1,0 +1,9 @@
+ridho.kreator, 71 dtk, teks narasi tertempel (per 0,45 dtk):
+0.5 5 SKILL CLAUDE WAJIB PUNYA ... [diinstal] jutaan kali [sepanjang] tahun ini.
+4.1 Nomor lima, Frontend Design, di 1,2 juta install. Pakai Claude bikin website, bikin website responsif dengan komponen desain yang kelihatan jauh lebih bagus dari desain AI yang gitu-gitu aja.
+14.4 Nomor empat, Grill Me, di 1,7 juta install. Kamu kasih tahu rencanamu, terus Claude bakal nanya sampai nggak ada celah yang tersisa (penghitung "Celah tersisa: 4..1", lalu "Nggak ada celah ✓"), [sampai] paham utuh maumu (paham 100%) sebelum bikin apa pun.
+25.6 Nomor tiga, lagi viral banget tiga bulan terakhir, HyperFrames, di 1,9 juta install. Claude bisa bikin video lewat coding, lengkap dengan caption, narasi, dan animasinya, sampai jadi satu video utuh. (layar: timeline Caption / Narasi / Animasi)
+37.8 Nomor dua, Agent [Browser] dari Vercel. Claude [buka] browser beneran, klik sana-sini, isi formulir, [ambil] data dari [web] buat kamu. Yang ini udah lebih dari 2 juta+ install.
+48.6 Dan nomor satu, Find Skills, hampir 5 juta install. Jadi [kalau] ada kerjaan, [kamu] minta Claude pakai skill ini buat nyari skill yang udah ada. Dia [nemuin] yang paling cocok sama alur kerjamu, terus langsung diinstal buat kamu.
+60.8 Kalau [mau] tips AI kayak gini lagi, follow akun ini, dan komen "Claude AI" buat dapetin kelima skill-nya. (layar akhir: daftar skill dengan sumber github: vercel-labs/agent-browser 2,1 juta, find-skills 4,8 juta)
+[ ] = kata samar/tertutup di frame.

@@ -1,0 +1,36 @@
+# C21 Amariq Studio — "How to Make Viral 3D Roblox Shorts Using Claude (Free Skill), No Blender" — Mx8CFgM8EM4 — 1,122 views, 25 likes, Dec 11 2026, 8:05 (dibaca 22 Des 2026; channel 70.2K subscribers)
+# Catatan (parafrase, bukan salinan) dari transkrip YouTube; angka disalin persis.
+- 0:00 pembuka: kiri = Short >4 juta views dari channel 2,4 juta subscriber; kanan = buatan Claude. Bab deskripsi: "A 4.2M view Short, and mine".
+- 0:09 tanpa Blender, tanpa aplikasi animasi.
+- 0:11 channel yang ditiru = Gneef (transkrip otomatis menulis "Geneif"): tokoh balok kecil, kota cerah, setiap Short dibuka satu aturan aneh; contoh "in this world, you shrink every time you lie".
+- 0:22 angka Short teratas: 36 juta, 35 juta, 33 juta. Banyak peniru membangun di Blender dan menunggu berjam-jam; satu orang bilang 1 menit 47 detik butuh hampir 2,5 jam render.
+- 0:35 skill Claude gratis di GitHub, install satu baris, jalan di komputer sendiri; tidak menjual apa pun.
+- 0:47 triknya: setiap frame digambar kode (orang, rumah, langit, kamera) → satu Short render dalam beberapa menit, bukan jam.
+- 1:03 "stay for step four, the voice" — di situ hampir semua tiruan terdengar salah.
+- 1:12–1:50 Short contoh (promise → shorter): "In this world, every promise you break makes you shorter." … Leo "almost 7 feet" … "Well, except one time when he was six on the playground swings" … pinky promise ke Mia … hari pernikahan "he shrunk three whole feet. Everyone gasped." … Mia mengangkat kelingking: "I kept mine." (naskah lengkap ada di file batch 5, cocok kata per kata dengan panel).
+- 1:51 suara dari ElevenLabs; sisanya (tokoh, set, kamera, caption, musik, SFX) disusun Claude di Mac Mini. Nama skill: blockcast.
+- 2:09 Claude memandu langkah demi langkah dan berhenti menunggu "okay" setelah tiap langkah.
+- 2:18 jalan di Claude Code (tab Code di aplikasi desktop), bukan chat biasa; Mac atau Linux; tidak di HP.
+- 2:35 Langkah 1 install: buka tab Code, pilih folder, tempel baris install dari GitHub, lalu ketik "use the blockcast skill to make a short"; skill memeriksa komputer.
+- 2:54 yang dipasang: remotion + three.js (mesin video + 3D), ffmpeg, model ucapan kecil offline, paket gratis langit + tekstur nyata (rumput, bata, genteng) "so the towns don't look like plastic".
+- 3:17 Langkah 2 aturan: "this is the whole video" (kalimat ini tentang ATURAN). Ambil hal yang dilakukan orang setiap hari (bohong, janji) dan ikat ke sesuatu yang terlihat: menyusut, menyala, menua.
+- 3:32 butuh satu orang yang paling ekstrem terhadap aturan + satu momen kecil masa kecil yang kembali di saat terburuk.
+- 3:40 skill mencari YouTube dulu agar tidak memilih aturan yang sudah dipakai channel besar, lalu menawarkan 3 judul; untuk tes keluar "every time you make someone smile, you glow".
+- 3:54 Langkah 3 naskah, "always the same shape": aturan → dua contoh cepat dengan biaya makin besar → orangnya → "well, except one time" + kilas balik → bayaran saat aturan meledak di depan semua orang → satu kalimat terakhir pendek yang membalik semuanya.
+- 4:12 hanya ±150 kata → di bawah 45 detik; ditulis dengan kata sendiri, tidak menyalin naskah channel.
+- 4:23 Langkah 4 suara: kebanyakan orang ambil suara apa saja, dipercepat sedikit, "it just sounds off".
+- 4:40 diukur: narator channel ini sekitar 230 Hz, ±250 kata/menit. Skill mengambil suara storyteller normal, pitch ×1,6, speed ×1,25.
+- 4:58 skill memberi tahu biaya dulu; Short-nya ±900 kredit ElevenLabs (transkrip otomatis: "about 911 Labs credits"; deskripsi: "about 900 credits"); atau rekam sendiri. Waktu setiap kata didapat.
+- 5:14 Langkah 5 shot: satu dunia kecil per adegan (jalan, rumah, kamar tidur, taman bermain); setiap tokoh punya rambut, baju, wajah sendiri.
+- 5:28 setiap cut jatuh di kata yang diucapkan: saat suara bilang "shrank", ia menyusut tepat di kata itu dan "minus 3 ft" muncul.
+- 5:35 shot baru sekitar tiap 1,5 detik, sama dengan channel besar.
+- 5:43 sebelum render: still beberapa shot pertama, tanya "Is this the look?"; lalu cek setiap frame (wajah terpotong di atas, orang tersembunyi di balik tiang) dan diperbaiki.
+- 5:56 Langkah 6 suara/musik: satu lagu quirky untuk aturan + contoh, piano lembut mulai kilas balik; cek seberapa banyak energi lagu duduk di wilayah suara narator agar musik tak menenggelamkan narator.
+- 6:11 SFX di kata yang sama dengan aksi: jatuh kartun saat menyusut, squeak saat pop-up, gasp kerumunan.
+- 6:21 Langkah 7 render: Short-nya selesai ±1 menit di Mac Mini (vs 2,5 jam tadi); cek frame berkedip; salinan kecil untuk ditonton di HP.
+- 6:36 Langkah 8: menulis judul, deskripsi, komentar tersemat; ditonton lalu diunggah sendiri.
+- 6:44 hanya meremake cerita Gneef untuk uji kualitas, kata dan tokoh sendiri; "Please don't copy other channels. YouTube doesn't pay for copied or mass-produced stuff."
+- 7:00 Short kedua: sesi Claude baru hanya dengan skill, aturan sendiri, selesai dari awal sampai akhir ±31 menit.
+- 7:07–7:50 naskah glow: "+5 watts", "60 watts", Owen "the darkest guy in town", "Not once. Well, except one time", umur 7, payung kuning, Lily; 20 tahun kemudian festival lentera; "a thousand watts"; "Everyone gasped. It was Lily. Sorry I was late."
+- 7:51 penutup: link di deskripsi, minta komentar aturan mana yang dibuat dulu.
+# Deskripsi: "Key facts (from the channel page, 9 Dec 2026) … Gneef: 2.41M subscribers, top Shorts 36M, 35M and 33M views." Musik & SFX: Epidemic Sound.

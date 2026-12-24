@@ -1,0 +1,61 @@
+<!doctype html>
+<!-- Viewer QC Arka (praktik CR5): semua pose, ekspresi, dan klip directed di satu layar, putar 360° dengan seret mouse.
+     Jalankan dari folder roblox-ai-story: `npx http-server -p 8080` lalu buka http://localhost:8080/mc-arka/viewer.html -->
+<html><head><meta charset="utf-8"><title>Arka viewer</title>
+<style>
+html,body{margin:0;background:#111827;color:#e5e7eb;font:14px system-ui;overflow:hidden}
+#ui{position:fixed;left:10px;top:10px;max-width:340px;display:flex;flex-wrap:wrap;gap:6px}
+#ui h3{width:100%;margin:6px 0 0;font-size:12px;color:#9ca3af;text-transform:uppercase}
+button{background:#1f2937;color:#e5e7eb;border:1px solid #374151;border-radius:6px;padding:4px 8px;cursor:pointer}
+button.on{background:#2a9d98;border-color:#2a9d98;color:#06201f}
+canvas{display:block}
+</style>
+<script type="importmap">{"imports":{"three":"../node_modules/three/build/three.module.js","three/addons/":"../node_modules/three/examples/jsm/"}}</script>
+</head><body><div id="ui"></div>
+<script type="module">
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+import { makeArka, ARKA_POSES, FACES } from './arka.js';
+import { pose } from '../charlib.js';
+import { landing, anticipation, followThrough } from '../directed.js';
+
+const r = new THREE.WebGLRenderer({ antialias: true }); r.setPixelRatio(devicePixelRatio); r.setSize(innerWidth, innerHeight);
+r.shadowMap.enabled = true; r.toneMapping = THREE.AgXToneMapping; document.body.appendChild(r.domElement);
+const scene = new THREE.Scene(); scene.background = new THREE.Color('#111827');
+const cam = new THREE.PerspectiveCamera(35, innerWidth / innerHeight, 0.1, 100); cam.position.set(4, 4, 11);
+const ctl = new OrbitControls(cam, r.domElement); ctl.target.set(0, 2.6, 0); ctl.update();
+scene.add(new THREE.HemisphereLight('#bcd4ff', '#2a2420', 0.6));
+const key = new THREE.DirectionalLight('#ffe2c4', 2.4); key.position.set(-4, 8, 6); key.castShadow = true; scene.add(key);
+const rim = new THREE.DirectionalLight('#8fb4ff', 1.6); rim.position.set(4, 5, -6); scene.add(rim);
+const floor = new THREE.Mesh(new THREE.CircleGeometry(6, 64), new THREE.MeshStandardMaterial({ color: '#1e293b', roughness: 0.35 }));
+floor.rotation.x = -Math.PI / 2; floor.receiveShadow = true; scene.add(floor);
+
+const arka = await makeArka(); scene.add(arka);
+const ui = document.getElementById('ui');
+let clip = null, t0 = 0, spin = false;
+const group = (title, items, fn) => { const h = document.createElement('h3'); h.textContent = title; ui.appendChild(h);
+  for (const it of items) { const b = document.createElement('button'); b.textContent = it; b.onclick = () => { [...ui.querySelectorAll('button')].forEach(x => x.classList.remove('on')); b.classList.add('on'); fn(it); }; ui.appendChild(b); } };
+group('Pose', Object.keys(ARKA_POSES), k => { clip = null; pose(arka, ARKA_POSES[k]); });
+group('Ekspresi (26)', FACES, f => arka.setFace(f));
+group('Klip directed', ['walk', 'jump-land', 'punch'], k => { clip = k; t0 = performance.now(); });
+group('Kamera', ['putar 360°'], () => { spin = !spin; });
+
+const ft = followThrough({ stiffness: 140, damping: 7 });
+const L = landing({ fps: 60, height: 3, fallFrames: 24 });
+const p = arka.userData;
+r.setAnimationLoop(() => {
+  const t = (performance.now() - t0) / 1000;
+  if (clip === 'walk') pose(arka, { walk: 1, phase: t * Math.PI * 2 });
+  if (clip === 'jump-land') {                              // antisipasi 8 frame -> jatuh satu gravitasi -> squash 15% tahan 7 -> jongkok 1 dtk -> bangkit
+    const f = (t * 60) % 180; const a = anticipation(f, { antiF: 8 });
+    const s = f < 8 ? { y: 0, sy: 1 + a, sx: 1 - a / 2 } : L.at(f - 8);
+    arka.position.y = s.y; arka.scale.set(s.sx, s.sy, s.sx);
+    const lag = ft.step(s.y, 1 / 60); if (p.hair) p.hair.rotation.x = lag * 0.15;   // follow-through rambut
+  }
+  if (clip === 'punch') { const f = (t * 60) % 60; const back = f < 15 ? -Math.sin(f / 15 * Math.PI / 2) : f < 21 ? -1 + (f - 15) / 6 * 2.6 : f < 30 ? 1.6 : 1.6 * (1 - Math.min(1, (f - 30) / 18));
+    pose(arka, { armR: -back, face: 'determined' }); }
+  if (spin) arka.rotation.y += 0.01;
+  r.render(scene, cam);
+});
+addEventListener('resize', () => { cam.aspect = innerWidth / innerHeight; cam.updateProjectionMatrix(); r.setSize(innerWidth, innerHeight); });
+</script></body></html>
